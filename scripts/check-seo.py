@@ -12,6 +12,7 @@ import xml.etree.ElementTree as ET
 BASE = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:3100').rstrip('/')
 SITE = 'https://move-to-switzerland.com'
 LOCALES = {p.stem for p in (Path(__file__).resolve().parents[1] / 'src/messages').glob('*.json')}
+GUIDE_DATES = {g['slug']: g.get('updated', g['date']) for g in json.loads((Path(__file__).resolve().parents[1] / 'src/content/guides/content.json').read_text())}
 
 
 def fetch(path, host=None):
@@ -106,8 +107,10 @@ def check_page(url):
             if schema.get('@type') == 'Article' and schema.get('citation'):
                 if '/insights/' in path:
                     expected_date = '2026-09-10' if path.startswith('/en/') else '2026-09-11'
+                elif path.startswith('/en/guides/'):
+                    expected_date = GUIDE_DATES[path.rsplit('/', 1)[1]]
                 else:
-                    expected_date = '2026-09-10' if path.startswith('/en/guides/') or path == '/en/renting-in-switzerland' else '2026-09-08'
+                    expected_date = '2026-09-10' if path == '/en/renting-in-switzerland' else '2026-09-08'
                 assert schema['dateModified'] == expected_date, 'incorrect revision date'
                 assert schema['author']['url'].endswith('/about'), 'missing author context'
                 assert all(source in page.links for source in schema['citation']), 'sources absent from visible links'
@@ -138,7 +141,9 @@ for entry in entries:
     locale, _, suffix = path.lstrip('/').partition('/')
     relative = '/' + suffix if suffix else ''
     date = entry.find('{*}lastmod')
-    if relative in revision['paths']:
+    if relative.startswith('/guides/'):
+        assert date is not None and date.text == GUIDE_DATES[relative.rsplit('/', 1)[1]], 'incorrect guide sitemap revision'
+    elif relative in revision['paths']:
         assert date is not None and date.text == revision.get('pathDates', {}).get(relative, revision['localeDates'][locale]), 'incorrect stored sitemap revision'
     else:
         assert date is None, 'unexpected sitemap revision for unchanged content'

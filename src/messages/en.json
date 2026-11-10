@@ -1551,7 +1551,7 @@
       "from-denmark": {
         "slug": "from-denmark",
         "audience": "Danish founders and families",
-        "title": "Move to Switzerland from Denmark",
+        "title": "Moving to Switzerland from Denmark",
         "description": "A practical path for Danish entrepreneurs, investors, and families comparing Swiss residency, tax, banking, schools, and settlement.",
         "metaDescription": "Relocation advisory for Danish entrepreneurs and families moving to Switzerland. Compare cantons, permits, tax, banking, schools, and settlement.",
         "startingPoint": "Denmark",
@@ -1580,7 +1580,7 @@
       "from-uae": {
         "slug": "from-uae",
         "audience": "UAE residents and post-exit founders",
-        "title": "Move to Switzerland from the UAE",
+        "title": "Moving to Switzerland from the UAE",
         "description": "A coordinated relocation route for UAE-based founders, investors, and families moving wealth, residency, schools, and governance to Switzerland.",
         "metaDescription": "Swiss relocation advisory for UAE residents, founders, and families. Coordinate permits, banking, wealth documentation, schools, and canton selection.",
         "startingPoint": "UAE",
@@ -1609,9 +1609,9 @@
       "from-uk": {
         "slug": "from-uk",
         "audience": "UK non-doms, founders, and family offices",
-        "title": "Move to Switzerland from the UK",
+        "title": "Moving to Switzerland from the UK",
         "description": "A Swiss relocation path for UK residents reviewing tax residency, family settlement, wealth governance, banking, and long-term security.",
-        "metaDescription": "Swiss relocation advisory for UK residents, founders, non-doms, and family offices moving to Switzerland. Plan residency, tax, banking, and schools.",
+        "metaDescription": "Moving to Switzerland from the UK after Brexit: plan residence permits, UK tax departure, lump-sum taxation, banking and schools with Swiss-based advisers.",
         "startingPoint": "United Kingdom",
         "likelyCantons": [
           "Geneva",
@@ -1639,7 +1639,7 @@
       "from-saudi-arabia": {
         "slug": "from-saudi-arabia",
         "audience": "Saudi founders, investors, and families",
-        "title": "Move to Switzerland from Saudi Arabia",
+        "title": "Moving to Switzerland from Saudi Arabia",
         "description": "A Swiss relocation route for Saudi entrepreneurs and families coordinating residency, banking readiness, schools, housing, and canton selection.",
         "metaDescription": "Swiss relocation advisory for Saudi founders, investors, and families. Plan permits, banking, schools, tax, housing, and canton selection.",
         "startingPoint": "Saudi Arabia",
@@ -1669,7 +1669,7 @@
       "from-qatar": {
         "slug": "from-qatar",
         "audience": "Qatar-based private clients",
-        "title": "Move to Switzerland from Qatar",
+        "title": "Moving to Switzerland from Qatar",
         "description": "A discreet path for Qatar-based families, executives, and investors comparing Swiss residency, private banking, schooling, and settlement.",
         "metaDescription": "Swiss relocation advisory for Qatar-based families and investors. Coordinate permits, private banking, schools, housing, and canton choice.",
         "startingPoint": "Qatar",
@@ -1699,7 +1699,7 @@
       "from-kuwait": {
         "slug": "from-kuwait",
         "audience": "Kuwaiti family offices and families",
-        "title": "Move to Switzerland from Kuwait",
+        "title": "Moving to Switzerland from Kuwait",
         "description": "A Swiss relocation and governance route for Kuwaiti families coordinating residency, banking, succession, schools, and a stable European base.",
         "metaDescription": "Swiss relocation advisory for Kuwaiti families and family offices. Plan permits, private banking, governance, schools, and settlement.",
         "startingPoint": "Kuwait",
@@ -1729,7 +1729,7 @@
       "from-singapore": {
         "slug": "from-singapore",
         "audience": "Singapore-based founders and family offices",
-        "title": "Move to Switzerland from Singapore",
+        "title": "Moving to Switzerland from Singapore",
         "description": "A route for Singapore-based entrepreneurs and family offices comparing Switzerland as a European residence, banking, governance, and lifestyle base.",
         "metaDescription": "Swiss relocation advisory for Singapore-based founders and family offices. Compare residency, tax, banking, governance, schools, and cantons.",
         "startingPoint": "Singapore",
@@ -1759,7 +1759,7 @@
       "from-hong-kong": {
         "slug": "from-hong-kong",
         "audience": "Hong Kong entrepreneurs and families",
-        "title": "Move to Switzerland from Hong Kong",
+        "title": "Moving to Switzerland from Hong Kong",
         "description": "A private Swiss relocation path for Hong Kong founders, wealth holders, and families seeking a stable European base with strong schools and banking.",
         "metaDescription": "Swiss relocation advisory for Hong Kong founders and families. Plan residency, banking, schools, tax, housing, and canton selection.",
         "startingPoint": "Hong Kong",
@@ -1789,9 +1789,9 @@
       "from-usa": {
         "slug": "from-usa",
         "audience": "US founders, executives, and families",
-        "title": "Move to Switzerland from the USA",
+        "title": "Moving to Switzerland from the USA",
         "description": "A Swiss relocation route for US-connected clients who need careful coordination around residency, advisors, banking, schools, and ongoing tax complexity.",
-        "metaDescription": "Swiss relocation advisory for US founders and families. Coordinate residency, banking, advisors, schools, tax complexity, and settlement.",
+        "metaDescription": "Moving to Switzerland from the USA: plan residence routes, US tax and reporting coordination, banking, schools and settlement with Swiss-based advisers.",
         "startingPoint": "United States",
         "likelyCantons": [
           "Zurich",
@@ -1819,7 +1819,7 @@
       "from-germany": {
         "slug": "from-germany",
         "audience": "German entrepreneurs and families",
-        "title": "Move to Switzerland from Germany",
+        "title": "Moving to Switzerland from Germany",
         "description": "A practical Swiss relocation route for German founders and families comparing residence, canton choice, business setup, schools, and cross-border timing.",
         "metaDescription": "Swiss relocation advisory for German entrepreneurs and families. Plan residency, canton choice, tax timing, business setup, schools, and settlement.",
         "startingPoint": "Germany",
@@ -1849,7 +1849,7 @@
       "from-norway": {
         "slug": "from-norway",
         "audience": "Norwegian founders and wealth holders",
-        "title": "Move to Switzerland from Norway",
+        "title": "Moving to Switzerland from Norway",
         "description": "A Swiss relocation route for Norwegian entrepreneurs, investors, and families evaluating tax residency, permits, canton choice, schools, and banking.",
         "metaDescription": "Swiss relocation advisory for Norwegian founders and families. Coordinate tax residency, permits, banking, schools, canton choice, and settlement.",
         "startingPoint": "Norway",

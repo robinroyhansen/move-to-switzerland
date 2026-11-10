@@ -6,6 +6,7 @@ import { getAdvisoryCopy } from '@/lib/advisory';
 import { serviceSlugs, type ServiceKey } from '@/lib/services';
 import type { InsightSlug } from '@/content/insights';
 import { getGrowthCopy } from '@/lib/growth-copy';
+import { guideIndex } from '@/lib/relocation-guides';
 
 export async function PlanningLinks({ locale, guides = [], services = [], destinations = false }: {
   locale: string;
@@ -30,6 +31,7 @@ export async function PlanningLinks({ locale, guides = [], services = [], destin
       <ul className="mt-5 space-y-3 text-base leading-relaxed">
         <li><NextLink href="/en/relocation-checklist" className="text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy">{growth.checklist}</NextLink></li>
         {locale === 'en' && englishResources.filter(resource => resource.path !== '/relocation-checklist').map(resource => <li key={resource.path}><NextLink href={`/en${resource.path}`} className="text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy">{resource.title}</NextLink></li>)}
+        {locale === 'en' && guideIndex.filter(guide => guide.category === 'routes').map(guide => <li key={guide.slug}><NextLink href={`/en/guides/${guide.slug}`} className="text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy">{guide.title}</NextLink></li>)}
         {links.map(({ href, name }) => (
           <li key={href}>
             <Link href={href} className="text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy">{name}</Link>

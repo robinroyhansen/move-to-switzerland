@@ -1,5 +1,5 @@
 import editorialRevision from '@/content/editorial-revision.json';
-import guideIndex from '@/content/guides/index.json';
+import { guides } from '@/lib/relocation-guides';
 import { englishResources } from '@/lib/english-resources';
 import type { MetadataRoute } from 'next';
 import { headers } from 'next/headers';
@@ -58,9 +58,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const url = `${baseUrl}/en${resource.path}`;
     entries.push({ url, alternates: { languages: { en: url } } });
   }
-  for (const guide of guideIndex) {
+  for (const guide of guides) {
     const url = `${baseUrl}/en/guides/${guide.slug}`;
-    entries.push({ url, alternates: { languages: { en: url } } });
+    entries.push({ url, alternates: { languages: { en: url } }, lastModified: guide.updated ?? guide.date });
   }
   return entries;
 }
