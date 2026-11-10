@@ -19,15 +19,16 @@ export function ServicesContent() {
     <>
       {/* Header */}
       <section className="relative overflow-hidden bg-navy pb-16 pt-32 sm:pb-20 sm:pt-36">
-        <div className="absolute inset-0 opacity-8">
-          <Image
-            src="/images/services-corporate.jpg"
-            alt=""
-            fill
-            className="object-cover"
-          />
-        </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-navy/60 to-navy" />
+        <Image
+          src="/images/services-corporate.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          quality={65}
+          priority
+          className="object-cover"
+        />
+        <div className="hero-scrim absolute inset-0" />
         <div className="relative mx-auto grid max-w-6xl gap-8 px-4 text-start sm:px-6 lg:grid-cols-[0.85fr_1.15fr] lg:items-end lg:px-8">
           <div>
             <div className="gold-line" />
@@ -38,20 +39,20 @@ export function ServicesContent() {
               {t('services.pageSubtitle')}
             </p>
           </div>
-          <div className="grid gap-3 sm:grid-cols-3">
+          <ol className="grid border-b border-text-light/15 sm:grid-cols-3 sm:gap-3 sm:border-0">
             {serviceGroups.map((group, index) => (
-              <div key={group.id} className="rounded-md border border-text-light/10 bg-text-light/[0.04] p-4">
-                <span className="font-serif text-2xl text-gold/75">{String(index + 1).padStart(2, '0')}</span>
-                <p className="mt-2 text-sm font-medium leading-snug text-text-light/78">{t(`services.groups.${group.id}`)}</p>
-                <p className="mt-1 text-xs leading-relaxed text-text-light/60">{group.keys.length} {t('services.groups.workstreams')}</p>
-              </div>
+              <li key={group.id} className="flex items-baseline gap-3 border-t border-text-light/15 py-3 sm:block sm:rounded-md sm:border sm:border-text-light/15 sm:bg-navy/60 sm:p-4">
+                <span aria-hidden="true" className="font-serif text-xl text-gold/75 sm:text-2xl">{String(index + 1).padStart(2, '0')}</span>
+                <p className="text-sm font-medium leading-snug text-text-light/78 sm:mt-2">{t(`services.groups.${group.id}`)}</p>
+                <p className="ms-auto shrink-0 text-xs leading-relaxed text-text-light/60 sm:ms-0 sm:mt-1">{group.keys.length} {t('services.groups.workstreams')}</p>
+              </li>
             ))}
-          </div>
+          </ol>
         </div>
       </section>
 
       {/* Decision flow */}
-      <section className="bg-cream py-16 sm:py-24">
+      <section className="bg-cream py-12 sm:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="space-y-12">
             {serviceGroups.map((group, groupIndex) => (
@@ -69,9 +70,9 @@ export function ServicesContent() {
                       <Link
                         key={key}
                         href={`/services/${serviceSlugs[key]}`}
-                        className="group grid gap-4 p-5 transition-colors hover:bg-cream/55 sm:p-6 md:grid-cols-[48px_1fr_auto] md:items-center"
+                        className="group grid grid-cols-[2.75rem_minmax(0,1fr)] gap-x-4 gap-y-1 p-5 transition-colors hover:bg-cream/55 sm:p-6 md:grid-cols-[48px_1fr_auto] md:items-center md:gap-4"
                       >
-                        <div className="flex h-12 w-12 items-center justify-center rounded-md bg-cream">
+                        <div className="flex h-11 w-11 items-center justify-center rounded-md bg-cream md:h-12 md:w-12">
                           <svg
                             className="h-6 w-6 text-gold transition-colors duration-300 group-hover:text-gold-dark"
                             fill="none"
@@ -83,7 +84,7 @@ export function ServicesContent() {
                           </svg>
                         </div>
                         <div className="min-w-0">
-                          <div className="mb-2 flex flex-wrap items-center gap-2">
+                          <div className="mb-2 hidden flex-wrap items-center gap-2 md:flex">
                             <span className="rounded-full border border-gold/20 px-2.5 py-1 text-[0.7rem] font-medium leading-snug text-gold">
                               {String(index + 1).padStart(2, '0')}
                             </span>
@@ -94,11 +95,11 @@ export function ServicesContent() {
                           <h3 className="font-serif text-xl font-semibold leading-snug text-navy transition-colors group-hover:text-gold">
                             {t(`services.items.${key}.title`)}
                           </h3>
-                          <p className="mt-2 text-sm font-light leading-relaxed text-charcoal/65">
+                          <p className="mt-2 text-sm leading-relaxed text-charcoal/65">
                             {t(`services.items.${key}.description`)}
                           </p>
                         </div>
-                        <span className="inline-flex min-h-11 items-center text-sm font-medium text-gold">
+                        <span className="col-start-2 inline-flex min-h-11 items-center text-sm font-medium text-gold md:col-start-auto">
                           {t('services.learnMore')}
                           <svg className="ms-1.5 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 rtl:group-hover:-translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />

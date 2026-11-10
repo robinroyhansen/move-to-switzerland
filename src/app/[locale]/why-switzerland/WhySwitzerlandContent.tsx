@@ -17,7 +17,7 @@ function EditorialSection({ sectionKey, bg, t }: SectionProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Title block */}
         <ScrollReveal>
-          <div className="text-center mb-16 sm:mb-20">
+          <div className="mb-10 text-center sm:mb-20">
             <div className="gold-line-center" />
             <h2 className={`font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold mb-4 luxury-heading ${isNavy ? 'text-white' : 'text-navy'}`}>
               {t(`whySwitzerlandPage.${sectionKey}.title`)}
@@ -29,15 +29,15 @@ function EditorialSection({ sectionKey, bg, t }: SectionProps) {
         </ScrollReveal>
 
         {/* Stats row */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 sm:gap-16 mb-16 sm:mb-20">
+        <div className={`mx-auto mb-10 grid max-w-3xl grid-cols-1 border-b sm:mb-20 sm:max-w-none sm:grid-cols-3 sm:gap-16 sm:border-0 ${isNavy ? 'border-text-light/15' : 'border-navy/10'}`}>
           {[1, 2, 3].map((n) => (
             <ScrollReveal key={n} delay={n * 120}>
-              <div className="text-center">
-                <div className="text-3xl sm:text-4xl md:text-5xl font-serif text-gold font-bold mb-1 tracking-wide luxury-heading">
+              <div className={`grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] items-baseline gap-x-5 border-t py-4 text-start sm:block sm:border-0 sm:py-0 sm:text-center ${isNavy ? 'border-text-light/15' : 'border-navy/10'}`}>
+                <div className="font-serif text-2xl font-bold leading-tight text-gold luxury-heading sm:mb-1 sm:text-4xl sm:tracking-wide md:text-5xl">
                   {t(`whySwitzerlandPage.${sectionKey}.stat${n}`)}
                 </div>
-                <div className="stat-underline visible" />
-                <p className={`text-sm leading-relaxed mt-3 max-w-[220px] mx-auto ${isNavy ? 'text-text-light/40' : 'text-charcoal/50'}`}>
+                <div className="stat-underline visible hidden sm:block" />
+                <p className={`text-sm leading-relaxed sm:mx-auto sm:mt-3 sm:max-w-[220px] ${isNavy ? 'text-text-light/40' : 'text-charcoal/50'}`}>
                   {t(`whySwitzerlandPage.${sectionKey}.stat${n}Label`)}
                 </p>
               </div>
@@ -48,10 +48,10 @@ function EditorialSection({ sectionKey, bg, t }: SectionProps) {
         {/* Editorial paragraphs */}
         <ScrollReveal>
           <div className="max-w-3xl mx-auto space-y-6">
-            <p className={`text-base sm:text-lg leading-relaxed font-light ${isNavy ? 'text-text-light/60' : 'text-charcoal/60'}`}>
+            <p className={`text-base sm:text-lg leading-relaxed ${isNavy ? 'text-text-light/60' : 'text-charcoal/60'}`}>
               {t(`whySwitzerlandPage.${sectionKey}.p1`)}
             </p>
-            <p className={`text-base sm:text-lg leading-relaxed font-light ${isNavy ? 'text-text-light/60' : 'text-charcoal/60'}`}>
+            <p className={`text-base sm:text-lg leading-relaxed ${isNavy ? 'text-text-light/60' : 'text-charcoal/60'}`}>
               {t(`whySwitzerlandPage.${sectionKey}.p2`)}
             </p>
           </div>
@@ -77,41 +77,34 @@ export function WhySwitzerlandContent() {
   return (
     <>
       {/* Hero */}
-      <section className="relative min-h-[70vh] flex items-center justify-center bg-navy overflow-hidden">
-        <div className="absolute inset-0">
-          <Image
-            src="/images/hero-swiss-alps.jpg"
-            alt="Swiss Alps"
-            fill
-            className="object-cover opacity-20"
-            priority
-            quality={85}
-          />
-        </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-navy/60 via-navy/40 to-navy" />
+      <section className="relative flex min-h-[34rem] items-center justify-center overflow-hidden bg-navy sm:min-h-[70vh]">
+        <Image
+          src="/images/hero-swiss-alps.jpg"
+          alt="Swiss Alps"
+          fill
+          sizes="100vw"
+          className="object-cover"
+          priority
+          quality={65}
+        />
+        <div className="hero-scrim-even absolute inset-0" />
 
-        <div className="relative z-10 max-w-4xl mx-auto px-4 text-center pt-20">
+        <div className="relative z-10 mx-auto max-w-4xl px-4 pb-12 pt-28 text-center">
           <ScrollReveal>
-            <div className="inline-block mb-8 px-5 py-2 border border-gold/20 rounded-full">
+            <div className="mb-7 inline-block rounded-full border border-gold/40 px-5 py-2">
               <span className="text-gold text-xs font-medium leading-snug sm:tracking-[0.16em] sm:uppercase">
                 {t('whySwitzerlandPage.hero.badge')}
               </span>
             </div>
-            <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white font-semibold leading-[1.1] mb-8 luxury-heading">
+            <h1 className="font-serif text-[2.75rem] sm:text-5xl md:text-6xl lg:text-7xl text-white font-semibold leading-[1.08] mb-6 luxury-heading">
               {t('whySwitzerlandPage.hero.title')}
             </h1>
-            <p className="text-lg sm:text-xl text-text-light/60 max-w-2xl mx-auto leading-relaxed font-light">
+            <p className="mx-auto max-w-2xl text-lg leading-relaxed text-text-light/90 sm:text-xl">
               {t('whySwitzerlandPage.hero.subtitle')}
             </p>
           </ScrollReveal>
         </div>
 
-        {/* Scroll indicator */}
-        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
-          <svg className="w-5 h-5 text-gold/40" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-          </svg>
-        </div>
       </section>
 
       {/* Trust strip */}
@@ -120,7 +113,7 @@ export function WhySwitzerlandContent() {
           <p className="text-xs font-medium leading-relaxed text-text-light/75 sm:tracking-[0.16em] sm:uppercase">
             {(t.raw('whySwitzerlandPage.trustStrip') as string[]).map((item, index) => (
               <span key={item}>
-                {index > 0 && <span className="inline-block mx-4 w-1 h-1 rounded-full bg-gold/30 align-middle" />}
+                {index > 0 && <span className="mx-3 inline-block h-1 w-1 rounded-full bg-gold/50 align-middle sm:mx-4" />}
                 {item}
               </span>
             ))}

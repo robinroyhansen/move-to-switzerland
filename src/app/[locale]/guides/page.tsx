@@ -26,10 +26,10 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
           <p className="text-sm font-semibold text-gold">The relocation guide library</p>
           <h1 className="mt-5 font-serif text-5xl font-semibold leading-[1.08] text-text-light sm:text-6xl">Find the place.<br />Plan the everyday.</h1>
           <p className="mt-7 max-w-xl text-lg leading-8 text-text-light/85">Compare cantons and communities, work through school choices and prepare the practical details of your move.</p>
-          <nav aria-label="Browse guide topics" className="mt-8 flex flex-wrap gap-x-6 gap-y-4 text-sm text-text-light">
-            <a className="underline decoration-gold underline-offset-4" href="#directory-cantons">Cantons</a>
-            <a className="underline decoration-gold underline-offset-4" href="#directory-comparisons">Local comparisons</a>
-            <a className="underline decoration-gold underline-offset-4" href="#directory-planning">Family and arrival</a>
+          <nav aria-label="Browse guide topics" className="mt-6 flex flex-wrap gap-x-6 text-sm text-text-light">
+            <a className="inline-flex min-h-11 items-center underline decoration-gold underline-offset-4" href="#directory-cantons">Cantons</a>
+            <a className="inline-flex min-h-11 items-center underline decoration-gold underline-offset-4" href="#directory-comparisons">Local comparisons</a>
+            <a className="inline-flex min-h-11 items-center underline decoration-gold underline-offset-4" href="#directory-planning">Family and arrival</a>
           </nav>
         </div>
         <div className="relative aspect-[4/3] overflow-hidden rounded-sm">

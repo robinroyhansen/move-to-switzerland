@@ -83,15 +83,16 @@ export function CantonsContent() {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden bg-navy pb-16 pt-32 sm:pb-20 sm:pt-36">
-        <div className="absolute inset-0 opacity-8">
-          <Image
-            src="/images/hero-swiss-alps.jpg"
-            alt=""
-            fill
-            className="object-cover"
-          />
-        </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-navy/60 to-navy" />
+        <Image
+          src="/images/hero-swiss-alps.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          quality={65}
+          priority
+          className="object-cover"
+        />
+        <div className="hero-scrim absolute inset-0" />
         <div className="relative mx-auto max-w-5xl px-4 text-start sm:px-6 lg:px-8">
           <div className="gold-line" />
           <h1 className="mb-5 font-serif text-4xl font-semibold text-white luxury-heading sm:text-5xl lg:text-6xl">
@@ -257,7 +258,7 @@ export function CantonsContent() {
                               href={schoolLinks[canton][index]}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="group inline-flex items-start gap-1.5 leading-relaxed transition-colors hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+                              className="group inline-flex min-h-11 items-center gap-1.5 leading-relaxed underline decoration-navy/15 underline-offset-4 transition-colors hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
                             >
                               <span>{school}</span>
                               <svg

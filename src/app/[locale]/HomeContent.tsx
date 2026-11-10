@@ -38,14 +38,17 @@ export function HomeContent({
           alt="Swiss Alps and lake landscape"
           fill
           sizes="100vw"
-          className="object-cover opacity-50"
+          className="object-cover object-[30%_center] lg:object-center"
           priority
           quality={65}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-navy/65 via-navy/65 to-navy" />
+        <div className="hero-scrim absolute inset-0" />
         <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-10 pt-24 sm:px-6 sm:pb-16 sm:pt-32 lg:px-8">
           <div className="max-w-2xl">
-            <p className="mb-5 text-sm font-medium text-gold">{homeCopy.heroBadge}</p>
+            <p className="mb-5 flex items-center gap-3 text-sm font-medium text-gold">
+              <span aria-hidden="true" className="h-px w-8 bg-gold/70" />
+              {homeCopy.heroBadge}
+            </p>
             <h1 className="luxury-heading mb-5 max-w-2xl font-serif text-[2.75rem] font-semibold leading-[1.05] text-white sm:text-6xl lg:text-7xl">
               {homeCopy.heroTitle}
             </h1>
@@ -70,7 +73,7 @@ export function HomeContent({
                 <span aria-hidden="true" className="rtl:rotate-180">↗</span>
               </ConversionLink>
             </div>
-            <dl className="mt-7 grid grid-cols-2 gap-x-5 gap-y-3 border-t border-text-light/20 pt-5">
+            <dl className="mt-8 grid grid-cols-2 gap-x-5 gap-y-4 border-t border-text-light/25 pt-5">
               {homeCopy.heroProof.map((item) => (
                 <div key={item.label}>
                   <dt className="text-xs leading-relaxed text-text-light/70">{item.label}</dt>
@@ -107,11 +110,11 @@ export function HomeContent({
             ))}
           </ol>
           <div className="mt-8 grid items-start gap-x-10 lg:grid-cols-2">
-            <details className="border-y border-navy/15 py-4">
-              <summary className="cursor-pointer font-medium leading-relaxed text-navy">
-                {homeCopy.planTitle}<span className="ms-2 text-sm font-normal text-charcoal/75">{homeCopy.planPeriod}</span>
+            <details className="border-y border-navy/15">
+              <summary className="py-4 font-medium leading-relaxed text-navy">
+                <span>{homeCopy.planTitle}<span className="ms-2 text-sm font-normal text-charcoal/75">{homeCopy.planPeriod}</span></span>
               </summary>
-              <ol className="mt-5 space-y-4">
+              <ol className="mt-1 space-y-4">
                 {homeCopy.planRows.map(([number, title, text]) => (
                   <li key={number} className="flex gap-4">
                     <span aria-hidden="true" className="text-sm text-gold-dark">{number}</span>
@@ -122,12 +125,12 @@ export function HomeContent({
                   </li>
                 ))}
               </ol>
-              <p className="mt-5 max-w-[65ch] text-sm leading-relaxed text-charcoal/75">{homeCopy.planFooter}</p>
+              <p className="mt-5 max-w-[65ch] pb-5 text-sm leading-relaxed text-charcoal/75">{homeCopy.planFooter}</p>
             </details>
-            <details className="border-b border-navy/15 py-4 lg:border-t">
-              <summary className="cursor-pointer font-medium leading-relaxed text-navy">{homeCopy.signalsTitle}</summary>
-              <p className="mt-5 text-sm leading-relaxed text-charcoal/75">{homeCopy.signalsText}</p>
-              <ul className="mt-4 list-disc space-y-2 ps-5 text-sm leading-relaxed text-charcoal/75">
+            <details className="border-b border-navy/15 lg:border-t">
+              <summary className="py-4 font-medium leading-relaxed text-navy">{homeCopy.signalsTitle}</summary>
+              <p className="mt-1 text-sm leading-relaxed text-charcoal/75">{homeCopy.signalsText}</p>
+              <ul className="mt-4 list-disc space-y-2 pb-5 ps-5 text-sm leading-relaxed text-charcoal/75 marker:text-gold-dark">
                 {homeCopy.signals.map((signal) => <li key={signal}>{signal}</li>)}
               </ul>
             </details>
@@ -147,7 +150,7 @@ export function HomeContent({
           <dl className="grid grid-cols-2 gap-x-6 gap-y-5 sm:gap-x-10">
             {statsKeys.map((key) => (
               <div key={key} className="border-t border-text-light/20 pt-4">
-                <dt className="font-serif text-2xl font-semibold text-text-light">{t(`whySwitzerland.stats.${key}.value`)}</dt>
+                <dt className="font-serif text-3xl font-semibold leading-none text-gold sm:text-4xl">{t(`whySwitzerland.stats.${key}.value`)}</dt>
                 <dd className="mt-2 text-sm leading-relaxed text-text-light/85">{t(`whySwitzerland.stats.${key}.label`)}</dd>
               </div>
             ))}
@@ -184,7 +187,7 @@ export function HomeContent({
       </section>
 
       {/* Every country and specialist route stays directly discoverable. */}
-      <section className="bg-cream" style={sectionSpacing}>
+      <section className="border-y border-navy/10 bg-white" style={sectionSpacing}>
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-7 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-2xl">
@@ -202,11 +205,11 @@ export function HomeContent({
                   href={`/relocation/${path.slug}` as `/relocation/${string}`}
                   eventName="relocation_path_click"
                   eventParams={{ path: path.slug }}
-                  className="group flex min-h-20 items-center justify-between gap-4 py-4"
+                  className="group flex min-h-16 items-center justify-between gap-4 py-3 sm:min-h-20 sm:py-4"
                 >
                   <div>
-                    <p className="text-xs leading-relaxed text-charcoal/75">{path.audience}</p>
-                    <h3 className="mt-1 font-serif text-xl font-semibold leading-snug text-navy transition-colors group-hover:text-gold-dark">{path.title}</h3>
+                    <h3 className="font-serif text-lg font-semibold leading-snug text-navy transition-colors group-hover:text-gold-dark sm:text-xl">{path.title}</h3>
+                    <p className="mt-0.5 text-xs leading-relaxed text-charcoal/75">{path.audience}</p>
                   </div>
                   <span aria-hidden="true" className="shrink-0 text-gold-dark rtl:rotate-180">↗</span>
                 </ConversionLink>
@@ -228,23 +231,23 @@ export function HomeContent({
           </div>
           <div className="grid gap-x-12 md:grid-cols-2">
             {profileKeys.map((key) => (
-              <details key={key} className="border-t border-text-light/20 py-5">
-                <summary className="cursor-pointer font-serif text-xl font-semibold leading-snug text-text-light">{t(`clients.profiles.${key}.title`)}</summary>
-                <p className="mt-4 text-sm text-gold">{t(`clients.profiles.${key}.age`)}</p>
+              <details key={key} className="border-t border-text-light/20">
+                <summary className="py-5 font-serif text-xl font-semibold leading-snug text-text-light">{t(`clients.profiles.${key}.title`)}</summary>
+                <p className="text-sm text-gold">{t(`clients.profiles.${key}.age`)}</p>
                 <p className="mt-3 max-w-[65ch] text-sm leading-relaxed text-text-light/85">{t(`clients.profiles.${key}.description`)}</p>
-                <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-xs text-text-light/85">
-                  {(t.raw(`clients.profiles.${key}.tags`) as string[]).map((tag) => <li key={tag}>{tag}</li>)}
+                <ul className="mt-4 flex flex-wrap gap-2 pb-6 text-xs text-text-light/85">
+                  {(t.raw(`clients.profiles.${key}.tags`) as string[]).map((tag) => <li key={tag} className="rounded-full border border-text-light/20 px-3 py-1">{tag}</li>)}
                 </ul>
               </details>
             ))}
           </div>
-          <Link href="/case-studies" className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-gold underline underline-offset-4">
+          <Link href="/case-studies" className="mt-6 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-gold underline underline-offset-4">
             {t('nav.caseStudies')}<span aria-hidden="true" className="rtl:rotate-180">↗</span>
           </Link>
         </div>
       </section>
 
-      <section className="bg-navy" style={sectionSpacing}>
+      <section className="bg-navy" style={{ paddingBlock: '0 clamp(2.5rem, 6vw, 5rem)' }}>
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RelocationFitQuiz quizCopy={quizCopy} />
         </div>

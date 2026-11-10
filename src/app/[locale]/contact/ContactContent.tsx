@@ -107,9 +107,9 @@ export default function ContactContent({ locale, copy, enhanced, growth }: Props
               </select>
               {errors.primaryGoal && <p id="error-primaryGoal" className="mt-2 text-sm text-red-700">{errors.primaryGoal}</p>}
             </div>
-            <details className="border-y border-navy/15 py-4">
-              <summary className="min-h-11 cursor-pointer py-2 text-sm font-medium text-navy">{growth.optional}</summary>
-              <div className="mt-5 space-y-6 pb-3">
+            <details className="border-y border-navy/15">
+              <summary className="py-4 text-sm font-medium text-navy">{growth.optional}</summary>
+              <div className="mt-2 space-y-6 pb-6">
                 {field('country', copy.labels.country, 'text', false, 'country-name')}
                 <div><label htmlFor="contact-timeline" className="text-sm font-medium text-navy">{copy.labels.timeline}</label>
                   <select id="contact-timeline" name="timeline" defaultValue="" className={inputClass}>

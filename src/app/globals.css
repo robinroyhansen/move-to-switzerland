@@ -35,6 +35,24 @@
 @theme inline {
   --font-serif: var(--font-cormorant), Georgia, 'Times New Roman', serif;
   --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  /* Gold text follows the surface it sits on; fills, borders and rules keep the brand gold. */
+  --text-color-gold: var(--gold-on-surface);
+  --text-color-gold-dark: var(--gold-on-surface);
+}
+
+/* Brand gold reaches 2.2:1 on cream, so text on light surfaces uses a darker bronze (5.4:1). */
+:root,
+[class~="bg-cream"],
+[class~="bg-white"] {
+  --gold-on-surface: #7A6131;
+}
+
+[class~="bg-navy"],
+[class~="bg-navy-dark"],
+[class~="bg-navy-light"],
+[class~="bg-navy/94"],
+[class~="bg-charcoal"] {
+  --gold-on-surface: #C5A572;
 }
 
 /* Base styles */
@@ -44,6 +62,13 @@ html {
   scroll-padding-bottom: calc(max(var(--sticky-cta-height, 0px), var(--consent-notice-height, 0px)) + 1rem);
   overflow-x: clip;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+h1, h2, h3 { text-wrap: balance; }
+p, li, dd { text-wrap: pretty; }
 
 body {
   font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
@@ -103,15 +128,72 @@ body {
 .stagger-4 { transition-delay: 0.4s; }
 .stagger-5 { transition-delay: 0.5s; }
 
-/* FAQ accordion */
-.accordion-content {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.4s ease-out, padding 0.3s ease-out;
+/* Disclosures: a gold plus that turns to a close mark replaces the browser triangle. */
+details > summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  list-style: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.accordion-content.open {
-  max-height: 500px;
+details > summary::-webkit-details-marker { display: none; }
+
+details > summary::after {
+  content: '';
+  flex: none;
+  width: 0.8125rem;
+  height: 0.8125rem;
+  margin-inline-start: auto;
+  margin-top: calc((1lh - 0.8125rem) / 2);
+  color: var(--gold-on-surface);
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 1.5px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 1.5px 100% no-repeat;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+details[open] > summary::after { transform: rotate(45deg); }
+
+@media (hover: hover) {
+  details > summary:hover { color: var(--gold-on-surface); }
+}
+
+@supports (interpolate-size: allow-keywords) {
+  @media (prefers-reduced-motion: no-preference) {
+    details { interpolate-size: allow-keywords; }
+    details::details-content {
+      block-size: 0;
+      overflow: clip;
+      transition: block-size 0.35s cubic-bezier(0.16, 1, 0.3, 1), content-visibility 0.35s allow-discrete;
+    }
+    details[open]::details-content { block-size: auto; }
+  }
+}
+
+/* Photographic heroes: the scrim keeps copy legible and leaves the landscape visible. */
+.hero-scrim {
+  background: linear-gradient(180deg, rgb(10 22 40 / 0.68) 0%, rgb(10 22 40 / 0.52) 16%, rgb(10 22 40 / 0.56) 34%, rgb(10 22 40 / 0.86) 62%, #0A1628 88%);
+}
+
+@media (min-width: 1024px) {
+  .hero-scrim {
+    background:
+      linear-gradient(180deg, rgb(10 22 40 / 0.45) 0%, rgb(10 22 40 / 0) 28%, rgb(10 22 40 / 0) 62%, rgb(10 22 40 / 0.92) 100%),
+      linear-gradient(90deg, rgb(10 22 40 / 0.95) 0%, rgb(10 22 40 / 0.82) 34%, rgb(10 22 40 / 0.3) 72%, rgb(10 22 40 / 0.12) 100%);
+  }
+
+  [dir="rtl"] .hero-scrim {
+    background:
+      linear-gradient(180deg, rgb(10 22 40 / 0.45) 0%, rgb(10 22 40 / 0) 28%, rgb(10 22 40 / 0) 62%, rgb(10 22 40 / 0.92) 100%),
+      linear-gradient(270deg, rgb(10 22 40 / 0.95) 0%, rgb(10 22 40 / 0.82) 34%, rgb(10 22 40 / 0.3) 72%, rgb(10 22 40 / 0.12) 100%);
+  }
+}
+
+/* Centred heroes and banners keep an even veil instead of a directional one. */
+.hero-scrim-even {
+  background: linear-gradient(180deg, rgb(10 22 40 / 0.7) 0%, rgb(10 22 40 / 0.78) 55%, #0A1628 100%);
 }
 
 /* Card hover lift */
@@ -310,36 +392,29 @@ a:focus-visible {
 .text-gold\/65,
 .text-gold\/70,
 .text-gold\/75 {
-  color: #C5A572 !important;
+  color: var(--gold-on-surface) !important;
 }
 
-/* Subtle section pacing so long pages do not collapse into one repeated block size. */
-main > section:not(:first-of-type):nth-of-type(2n) {
-  padding-top: clamp(4.5rem, 7vw, 7rem);
-  padding-bottom: clamp(5.25rem, 8vw, 8rem);
+/* Phones: generous desktop section padding is trimmed so pages do not open with blank screens. */
+@media (max-width: 639px) {
+  main section:is([class^="py-24"], [class*=" py-24"]) { padding-block: 4rem; }
+  main section:is([class^="py-20"], [class*=" py-20"]) { padding-block: 3.5rem; }
 }
 
-main > section:not(:first-of-type):nth-of-type(3n) {
-  padding-top: clamp(3.75rem, 6vw, 6rem);
-  padding-bottom: clamp(4.75rem, 7vw, 7rem);
+/* Subtle section pacing so long pages do not collapse into one repeated block size.
+   Applies only to sections authored with large symmetric padding; compact bands
+   (trust strips, sticky filters, link lists) keep their own spacing. */
+main > section:not(:first-of-type):is([class^="py-2"], [class*=" py-2"]):nth-of-type(2n) {
+  padding-top: clamp(3.5rem, 7vw, 7rem);
+  padding-bottom: clamp(4rem, 8vw, 8rem);
 }
 
-main > section:not(:first-of-type):nth-of-type(5n) {
-  padding-top: clamp(6rem, 9vw, 9rem);
-  padding-bottom: clamp(4rem, 6vw, 6.5rem);
+main > section:not(:first-of-type):is([class^="py-2"], [class*=" py-2"]):nth-of-type(3n) {
+  padding-top: clamp(3.25rem, 6vw, 6rem);
+  padding-bottom: clamp(3.75rem, 7vw, 7rem);
 }
 
-main > div > section:not(:first-of-type):nth-of-type(2n) {
-  padding-top: clamp(4.5rem, 7vw, 7rem);
-  padding-bottom: clamp(5.25rem, 8vw, 8rem);
-}
-
-main > div > section:not(:first-of-type):nth-of-type(3n) {
-  padding-top: clamp(3.75rem, 6vw, 6rem);
-  padding-bottom: clamp(4.75rem, 7vw, 7rem);
-}
-
-main > div > section:not(:first-of-type):nth-of-type(5n) {
-  padding-top: clamp(6rem, 9vw, 9rem);
-  padding-bottom: clamp(4rem, 6vw, 6.5rem);
+main > section:not(:first-of-type):is([class^="py-2"], [class*=" py-2"]):nth-of-type(5n) {
+  padding-top: clamp(4rem, 9vw, 9rem);
+  padding-bottom: clamp(3.5rem, 6vw, 6.5rem);
 }

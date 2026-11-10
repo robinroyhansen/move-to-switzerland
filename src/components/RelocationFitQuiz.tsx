@@ -180,25 +180,19 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
   }
 
   return (
-    <details ref={disclosureRef} id="relocation-fit" className="border-t border-text-light/20 pt-6">
-      <summary className="cursor-pointer font-serif text-3xl font-semibold leading-snug text-text-light sm:text-4xl">{quizCopy.title}</summary>
-      <p className="mt-4 max-w-[65ch] text-base leading-relaxed text-text-light/85">{quizCopy.description}</p>
-    <section className="bg-navy" style={{ paddingBlock: '2rem' }}>
+    <details ref={disclosureRef} id="relocation-fit" className="scroll-mt-24 border-y border-text-light/20">
+      <summary className="py-6">
+        <span>
+          <span className="block text-sm font-medium text-gold">{quizCopy.eyebrow}</span>
+          <span className="mt-2 block font-serif text-2xl font-semibold leading-snug text-text-light sm:text-3xl">{quizCopy.title}</span>
+        </span>
+      </summary>
+    <section className="bg-navy pb-8">
       <div className="mx-auto max-w-7xl">
-        <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
-          <div>
-            <p className="mb-4 text-xs font-medium uppercase tracking-[0.28em] text-gold">
-              {quizCopy.eyebrow}
-            </p>
-            <h2 className="luxury-heading font-serif text-3xl font-semibold text-white sm:text-4xl lg:text-5xl">
-              {quizCopy.title}
-            </h2>
-            <p className="mt-6 max-w-xl text-base font-light leading-relaxed text-text-light/68">
-              {quizCopy.description}
-            </p>
-          </div>
+        <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start lg:gap-12">
+          <p className="max-w-[65ch] text-base leading-relaxed text-text-light/85">{quizCopy.description}</p>
 
-          <div className="rounded-lg border border-gold/15 bg-text-light/[0.03] p-5 sm:p-8">
+          <div className="rounded-lg border border-gold/15 bg-text-light/[0.03] p-4 sm:p-8">
             <div className="grid gap-5 sm:grid-cols-2">
               {quizCopy.questions.map((question) => (
                 <div key={question.key}>
@@ -214,7 +208,8 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
                           key={option.value}
                           type="button"
                           onClick={() => setAnswer(question.key, option.value)}
-                          className={`rounded-full border px-4 py-2.5 text-sm font-medium transition-all duration-200 ${
+                          aria-pressed={selected}
+                          className={`min-h-11 rounded-full border px-4 py-2.5 text-sm font-medium transition-colors duration-200 ${
                             selected
                               ? 'border-gold bg-gold text-navy'
                               : 'border-text-light/20 text-text-light/72 hover:border-gold/70 hover:text-gold'
@@ -229,15 +224,15 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
               ))}
             </div>
 
-            <div className="mt-8 rounded-md bg-cream p-6 text-charcoal">
-              <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
-                <div>
+            <div className="mt-8 rounded-md bg-cream p-5 text-charcoal sm:p-6">
+              <div className="flex items-start justify-between gap-5">
+                <div className="min-w-0">
                   <p className="text-xs font-semibold uppercase tracking-[0.2em] text-navy">{quizCopy.likelyRoute}</p>
                   <h3 className="mt-3 font-serif text-2xl font-semibold text-navy">{result.title}</h3>
                   <p className="mt-3 text-sm font-light leading-relaxed text-charcoal/72">{result.summary}</p>
                 </div>
-                <div className="shrink-0 rounded-full border border-gold/25 bg-white px-5 py-4 text-center shadow-sm">
-                  <p className="font-serif text-3xl font-semibold text-navy">{fitScore}%</p>
+                <div className="shrink-0 rounded-full border border-gold/25 bg-white px-4 py-3 text-center shadow-sm sm:px-5 sm:py-4">
+                  <p className="font-serif text-2xl font-semibold text-navy sm:text-3xl">{fitScore}%</p>
                 </div>
               </div>
 
@@ -266,39 +261,43 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
                   value={name}
                   onChange={(event) => setName(event.target.value)}
                   placeholder={quizCopy.namePlaceholder}
+                  aria-label={quizCopy.namePlaceholder}
+                  autoComplete="name"
                   required
-                  className="rounded-sm border border-navy/10 bg-white px-4 py-3 text-sm text-charcoal placeholder-charcoal/30"
+                  className="min-h-12 rounded-sm border border-navy/20 bg-white px-4 py-3 text-base text-charcoal placeholder-charcoal/50 sm:text-sm"
                 />
                 <input
                   type="email"
                   value={email}
                   onChange={(event) => setEmail(event.target.value)}
                   placeholder={quizCopy.emailPlaceholder}
+                  aria-label={quizCopy.emailPlaceholder}
+                  autoComplete="email"
                   required
-                  className="rounded-sm border border-navy/10 bg-white px-4 py-3 text-sm text-charcoal placeholder-charcoal/30"
+                  className="min-h-12 rounded-sm border border-navy/20 bg-white px-4 py-3 text-base text-charcoal placeholder-charcoal/50 sm:text-sm"
                 />
                 <button
                   type="submit"
                   disabled={status === 'sending'}
-                  className="rounded-full bg-navy px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-text-light transition-colors hover:bg-navy-light disabled:opacity-50"
+                  className="min-h-12 rounded-full bg-navy px-6 py-3 text-sm font-semibold text-text-light transition-colors hover:bg-navy-light disabled:opacity-50"
                 >
                   {status === 'sending' ? quizCopy.sending : quizCopy.sendPlan}
                 </button>
               </form>
 
               {status === 'success' && (
-                <p className="mt-3 text-sm text-green-700">{quizCopy.success}</p>
+                <p role="status" className="mt-3 text-sm text-green-800">{quizCopy.success}</p>
               )}
               {status === 'error' && (
-                <p className="mt-3 text-sm text-red-700">{errorMessage}</p>
+                <p role="alert" className="mt-3 text-sm text-red-700">{errorMessage}</p>
               )}
 
-              <div className="mt-5 flex flex-wrap gap-3">
+              <div className="mt-4 flex flex-wrap gap-x-6 gap-y-1">
                 <ConversionLink
                   href="/contact"
                   eventName="quiz_full_intake_click"
                   eventParams={{ result: result.title }}
-                  className="text-sm font-semibold text-navy hover:text-gold-dark"
+                  className="inline-flex min-h-11 items-center text-sm font-semibold text-navy underline decoration-gold underline-offset-4 hover:text-gold-dark"
                 >
                   {quizCopy.fullIntake}
                 </ConversionLink>
@@ -307,7 +306,7 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
                   locale={guideLocale}
                   eventName="quiz_swiss_arrival_click"
                   eventParams={{ result: result.title }}
-                  className="text-sm font-medium text-charcoal/75 hover:text-charcoal"
+                  className="inline-flex min-h-11 items-center text-sm font-medium text-charcoal/75 underline decoration-navy/20 underline-offset-4 hover:text-charcoal"
                 >
                   {quizCopy.guide}{guideLocale !== locale && ` (${localeNames.en})`}
                 </ConversionLink>

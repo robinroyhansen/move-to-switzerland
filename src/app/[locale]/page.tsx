@@ -42,9 +42,9 @@ export default async function HomePage({ params }: Props) {
           <h2 className="font-serif text-3xl font-semibold text-navy">{advisory.labels[7]}</h2>
           <div className="mt-6">
             {faqItems.map(({ question, answer }) => (
-              <details key={question} className="border-b border-navy/10 py-4">
-                <summary className="cursor-pointer text-base font-medium leading-relaxed text-navy">{question}</summary>
-                <p className="mt-4 max-w-[72ch] text-base leading-relaxed text-charcoal/75">{answer}</p>
+              <details key={question} className="border-b border-navy/10 first:border-t">
+                <summary className="py-4 text-base font-medium leading-relaxed text-navy">{question}</summary>
+                <p className="max-w-[72ch] pb-5 text-base leading-relaxed text-charcoal/75">{answer}</p>
               </details>
             ))}
           </div>

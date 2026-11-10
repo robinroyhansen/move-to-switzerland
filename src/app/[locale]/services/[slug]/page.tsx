@@ -178,15 +178,15 @@ function ServicePageInner({ serviceKey, locale, copy }: { serviceKey: ServiceKey
                 </section>
                 <section>
                   <h2 className="mb-3 font-serif text-2xl font-semibold text-navy">{copy.labels[7]}</h2>
-                  <details className="border-b border-navy/10 py-4">
-                    <summary className="cursor-pointer font-medium text-navy">{faqs[5].question}</summary>
-                    <p className="mt-3">{copy.permitTypes} {serviceKey === 'residency' ? copy.permitSettlement : copy.permitNonEU}</p>
+                  <details className="border-y border-navy/10">
+                    <summary className="py-4 font-medium text-navy">{faqs[5].question}</summary>
+                    <p className="pb-5">{copy.permitTypes} {serviceKey === 'residency' ? copy.permitSettlement : copy.permitNonEU}</p>
                   </details>
-                  <details className="border-b border-navy/10 py-4">
-                    <summary className="cursor-pointer font-medium text-navy">{serviceKey === 'residency'
+                  <details className="border-b border-navy/10">
+                    <summary className="py-4 font-medium text-navy">{serviceKey === 'residency'
                       ? t('insights.articles.swiss-residency-permits-guide.sections.7.heading')
                       : faqs[1].question}</summary>
-                    <p className="mt-3">{serviceKey === 'residency' ? copy.permitCitizen : copy.taxEligibility}</p>
+                    <p className="pb-5">{serviceKey === 'residency' ? copy.permitCitizen : copy.taxEligibility}</p>
                   </details>
                 </section>
                 <SourceNotes copy={copy} locale={locale} sources={serviceKey === 'residency'
@@ -206,16 +206,16 @@ function ServicePageInner({ serviceKey, locale, copy }: { serviceKey: ServiceKey
           </div>
 
           {/* Service Navigation */}
-          <div className="mt-10 flex items-center justify-between">
+          <div className="mt-10 flex flex-col border-t border-navy/10 sm:flex-row sm:items-start sm:justify-between sm:gap-8 sm:border-0">
             {prevKey ? (
               <Link
                 href={`/services/${serviceSlugs[prevKey]}`}
-                className="flex items-center gap-2 text-sm text-charcoal/40 hover:text-gold transition-colors duration-300 max-w-[45%]"
+                className="flex min-h-12 items-center gap-2 border-b border-navy/10 py-3 text-sm leading-snug text-charcoal/40 transition-colors duration-300 hover:text-gold sm:max-w-[45%] sm:border-0"
               >
-                <svg className="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <svg className="h-4 w-4 flex-shrink-0 rtl:rotate-180" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 19l-7-7 7-7" />
                 </svg>
-                <span className="truncate">{t(`services.items.${prevKey}.title`)}</span>
+                <span>{t(`services.items.${prevKey}.title`)}</span>
               </Link>
             ) : (
               <div />
@@ -223,10 +223,10 @@ function ServicePageInner({ serviceKey, locale, copy }: { serviceKey: ServiceKey
             {nextKey ? (
               <Link
                 href={`/services/${serviceSlugs[nextKey]}`}
-                className="flex items-center gap-2 text-sm text-charcoal/40 hover:text-gold transition-colors duration-300 max-w-[45%] text-end"
+                className="flex min-h-12 items-center justify-end gap-2 border-b border-navy/10 py-3 text-end text-sm leading-snug text-charcoal/40 transition-colors duration-300 hover:text-gold sm:max-w-[45%] sm:border-0"
               >
-                <span className="truncate">{t(`services.items.${nextKey}.title`)}</span>
-                <svg className="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <span>{t(`services.items.${nextKey}.title`)}</span>
+                <svg className="h-4 w-4 flex-shrink-0 rtl:rotate-180" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5l7 7-7 7" />
                 </svg>
               </Link>

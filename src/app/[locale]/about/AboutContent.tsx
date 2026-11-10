@@ -46,8 +46,8 @@ export default function AboutPage() {
               {t('about.story.title')}
             </h2>
           </ScrollReveal>
-          <div className="space-y-7 text-charcoal/60 leading-relaxed font-light text-[15px]">
-            <p className="font-serif text-2xl leading-relaxed text-navy">{t('growth.experience')}</p>
+          <div className="space-y-6 text-base leading-relaxed text-charcoal/60">
+            <p className="font-serif text-2xl leading-snug text-navy sm:text-3xl">{t('growth.experience')}</p>
             <ScrollReveal delay={100}>
               <p>{t('about.story.p1')}</p>
             </ScrollReveal>
@@ -73,18 +73,19 @@ export default function AboutPage() {
       <section className="py-24 sm:py-28 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
-            <div className="text-center mb-16">
-              <div className="gold-line-center" />
+            <div className="mb-8 md:mb-16 md:text-center">
+              <div className="gold-line md:hidden" />
+              <div className="gold-line-center hidden md:block" />
               <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-navy font-semibold luxury-heading">
                 {t('about.values.title')}
               </h2>
             </div>
           </ScrollReveal>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 md:gap-8">
             {(['independence', 'confidentiality', 'depth'] as const).map((value, i) => (
               <ScrollReveal key={value} delay={i * 120}>
-                <div className="text-center p-8 sm:p-10">
-                  <div className="w-16 h-16 rounded-full bg-navy/[0.04] flex items-center justify-center mx-auto mb-7">
+                <div className="grid grid-cols-[3rem_minmax(0,1fr)] gap-x-5 border-t border-navy/10 py-6 text-start md:block md:border-0 md:p-8 md:text-center lg:p-10">
+                  <div className="row-span-2 flex h-12 w-12 items-center justify-center rounded-full bg-navy/[0.04] md:mx-auto md:mb-7 md:h-16 md:w-16">
                     {value === 'independence' && (
                       <svg className="w-7 h-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" />
@@ -101,7 +102,7 @@ export default function AboutPage() {
                       </svg>
                     )}
                   </div>
-                  <h3 className="font-serif text-lg text-navy font-semibold mb-3">
+                  <h3 className="mb-2 font-serif text-xl font-semibold text-navy md:mb-3 md:text-lg">
                     {t(`about.values.${value}.title`)}
                   </h3>
                   <p className="text-sm text-charcoal/45 leading-relaxed">
@@ -118,7 +119,7 @@ export default function AboutPage() {
       <section className="py-24 sm:py-28 bg-cream">
         <div className="max-w-6xl mx-auto px-4">
           <ScrollReveal>
-            <div className="mx-auto mb-16 max-w-3xl text-center">
+            <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-16">
               <div className="gold-line-center" />
               <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-navy font-semibold luxury-heading">
                 {t('founders.title')}
@@ -131,8 +132,8 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:gap-10">
             {(['adrian', 'robin'] as const).map((founder, i) => (
               <ScrollReveal key={founder} delay={i * 150}>
-                <div className="h-full bg-white rounded-lg p-8 sm:p-10 lg:p-12 shadow-sm border border-navy/[0.04] card-lift">
-                  <div className="relative mb-7 h-32 w-32 overflow-hidden rounded-full border border-gold/25 bg-navy/[0.06] shadow-sm">
+                <div className="h-full rounded-lg border border-navy/[0.06] bg-white p-6 shadow-sm sm:p-10 lg:p-12">
+                  <div className="relative mb-6 h-28 w-28 overflow-hidden rounded-full border border-gold/25 bg-navy/[0.06] shadow-sm sm:mb-7 sm:h-32 sm:w-32">
                     <Image
                       src={founderImages[founder]}
                       alt={t(`founders.${founder}.name`)}
@@ -147,7 +148,7 @@ export default function AboutPage() {
                   <p className="text-xs text-gold uppercase tracking-[0.2em] mb-5">
                     {t(`founders.${founder}.role`)}
                   </p>
-                  <div className="space-y-4 text-sm leading-7 text-charcoal/58">
+                  <div className="max-w-[65ch] space-y-4 text-[0.9375rem] leading-7 text-charcoal/58">
                     {getFounderBioParagraphs(founder).map((paragraph) => (
                       <p key={paragraph}>{paragraph}</p>
                     ))}
@@ -164,16 +165,16 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <ScrollReveal>
             <div className="gold-line-center" />
-            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-white font-semibold mb-16 luxury-heading">
+            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-white font-semibold mb-8 sm:mb-16 luxury-heading">
               {t('about.offices.title')}
             </h2>
           </ScrollReveal>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
+          <div className="grid grid-cols-3 gap-2.5 sm:gap-8">
             {(['zurich', 'zug', 'schwyz'] as const).map((office, i) => (
               <ScrollReveal key={office} delay={i * 120}>
-                <div className="border border-gold/15 rounded-lg p-8 sm:p-10 card-lift">
-                  <div className="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center mx-auto mb-5">
-                    <svg className="w-5 h-5 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <div className="h-full rounded-lg border border-gold/15 px-2 py-5 sm:p-10">
+                  <div className="mx-auto mb-3 flex h-9 w-9 items-center justify-center rounded-full bg-gold/10 sm:mb-5 sm:h-12 sm:w-12">
+                    <svg className="h-4 w-4 text-gold sm:h-5 sm:w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                     </svg>
@@ -181,7 +182,7 @@ export default function AboutPage() {
                   <h3 className="font-serif text-lg text-gold font-semibold">
                     {t(`about.offices.${office}`)}
                   </h3>
-                  <p className="text-xs text-text-light/30 mt-1.5 tracking-wider uppercase">
+                  <p className="mt-1.5 text-xs leading-snug text-text-light/30 tracking-wider uppercase [overflow-wrap:anywhere]">
                     {t('about.offices.country')}
                   </p>
                 </div>

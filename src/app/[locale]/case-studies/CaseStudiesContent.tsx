@@ -11,10 +11,8 @@ export async function CaseStudiesContent({ locale }: { locale: string }) {
   return (
     <>
       <section className="relative pt-36 pb-20 bg-navy overflow-hidden">
-        <div className="absolute inset-0 opacity-8">
-          <Image src="/images/cta-swiss-landscape.jpg" alt="" fill className="object-cover" />
-        </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-navy/60 to-navy" />
+        <Image src="/images/cta-swiss-landscape.jpg" alt="" fill sizes="100vw" quality={65} priority className="object-cover" />
+        <div className="hero-scrim-even absolute inset-0" />
         <div className="relative max-w-4xl mx-auto px-4 text-center">
           <div className="gold-line-center" />
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-white font-semibold mb-5 luxury-heading">
