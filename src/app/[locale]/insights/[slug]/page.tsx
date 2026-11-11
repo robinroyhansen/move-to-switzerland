@@ -175,26 +175,26 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
       <section className="pt-36 pb-16 bg-navy">
         <div className="max-w-3xl mx-auto px-4">
           {/* Breadcrumb */}
-          <nav className="mb-4 flex items-center gap-2 text-xs text-text-light/30">
+          <nav className="mb-4 flex items-center gap-2 text-xs text-text-light/65">
             <Link href="/" className="inline-flex min-h-11 shrink-0 items-center transition-colors hover:text-gold">
               {t('breadcrumb.home')}
             </Link>
             <svg className="h-3 w-3 shrink-0 rtl:rotate-180" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5l7 7-7 7" />
             </svg>
             <Link href="/insights" className="inline-flex min-h-11 shrink-0 items-center transition-colors hover:text-gold">
               {t('breadcrumb.insights')}
             </Link>
             <svg className="h-3 w-3 shrink-0 rtl:rotate-180" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5l7 7-7 7" />
             </svg>
-            <span className="text-text-light/50 truncate">{t(`articles.${slug}.title`)}</span>
+            <span className="text-text-light/65 truncate">{t(`articles.${slug}.title`)}</span>
           </nav>
 
           <div className="flex items-center gap-3 mb-6">
-            <span className="text-xs text-text-light/30">{t(`articles.${slug}.date`)}</span>
+            <span className="text-xs text-text-light/65">{t(`articles.${slug}.date`)}</span>
             <span className="w-1 h-1 rounded-full bg-gold/30" />
-            <span className="text-xs text-text-light/30">{t(`articles.${slug}.readTime`)}</span>
+            <span className="text-xs text-text-light/65">{t(`articles.${slug}.readTime`)}</span>
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-white font-semibold leading-tight luxury-heading">
@@ -217,7 +217,7 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
       {/* Hero Image */}
       <div className="bg-cream pt-10 pb-0">
         <div className="max-w-3xl mx-auto px-4">
-          <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg shadow-md">
+          <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg shadow-sm">
             <Image
               src={meta.image}
               alt={t(`articles.${slug}.imageAlt`)}
@@ -233,7 +233,7 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
       {/* Article Content */}
       <section className="py-16 bg-cream">
         <div className="max-w-3xl mx-auto px-4">
-          <div className="bg-white rounded-lg p-8 sm:p-12 shadow-sm border border-navy/[0.04]">
+          <div className="bg-white rounded-lg p-8 sm:p-12 shadow-sm border border-navy/10">
             {sections.map((section, i) => (
               <ScrollReveal key={i} delay={i * 40}>
                 <div className={i > 0 ? 'mt-10' : ''}>
@@ -247,7 +247,7 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
                       {section.heading}
                     </h3>
                   )}
-                  <p className="max-w-[72ch] text-charcoal/75 leading-relaxed text-base whitespace-pre-line">
+                  <p className="max-w-[72ch] text-charcoal/80 leading-relaxed text-base whitespace-pre-line">
                     {section.content}
                   </p>
                 </div>
@@ -258,7 +258,7 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
 
             {/* Related Services */}
             {relatedServices.length > 0 && (
-              <div className="mt-16 pt-10 border-t border-navy/[0.06]">
+              <div className="mt-16 pt-10 border-t border-navy/10">
                 <h3 className="font-serif text-lg text-navy font-semibold mb-4">
                   {t('relatedServices')}
                 </h3>
@@ -267,7 +267,7 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
                     <Link
                       key={serviceSlug}
                       href={`/services/${serviceSlug}` as `/services/${string}`}
-                      className="inline-flex min-h-11 items-center rounded-full border border-gold/40 px-4 py-2 text-xs leading-snug text-gold transition-colors duration-300 hover:bg-gold/5"
+                      className="inline-flex min-h-11 items-center rounded-full border border-gold/40 px-4 py-2 text-xs leading-snug text-gold transition-colors duration-200 hover:bg-gold/5"
                     >
                       {serviceSlugToKey[serviceSlug]
                         ? servicesT(`items.${serviceSlugToKey[serviceSlug]}.title`)
@@ -289,7 +289,7 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
             {prevSlug ? (
               <Link
                 href={`/insights/${prevSlug}` as `/insights/${string}`}
-                className="flex min-h-12 items-center gap-2 border-b border-navy/10 py-3 text-sm leading-snug text-charcoal/40 transition-colors duration-300 hover:text-gold sm:max-w-[45%] sm:border-0"
+                className="flex min-h-12 items-center gap-2 border-b border-navy/10 py-3 text-sm leading-snug text-charcoal/65 transition-colors duration-200 hover:text-gold sm:max-w-[45%] sm:border-0"
               >
                 <svg className="h-4 w-4 flex-shrink-0 rtl:rotate-180" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 19l-7-7 7-7" />
@@ -302,7 +302,7 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
             {nextSlug ? (
               <Link
                 href={`/insights/${nextSlug}` as `/insights/${string}`}
-                className="flex min-h-12 items-center justify-end gap-2 border-b border-navy/10 py-3 text-end text-sm leading-snug text-charcoal/40 transition-colors duration-300 hover:text-gold sm:max-w-[45%] sm:border-0"
+                className="flex min-h-12 items-center justify-end gap-2 border-b border-navy/10 py-3 text-end text-sm leading-snug text-charcoal/65 transition-colors duration-200 hover:text-gold sm:max-w-[45%] sm:border-0"
               >
                 <span>{t(`articles.${nextSlug}.title`)}</span>
                 <svg className="h-4 w-4 flex-shrink-0 rtl:rotate-180" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor">

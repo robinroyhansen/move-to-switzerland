@@ -26,15 +26,15 @@ export async function PlanningLinks({ locale, guides = [], services = [], destin
   ];
 
   return (
-    <nav aria-label={copy.labels[2]} className="mt-12 border-t border-navy/10 pt-8">
-      <h2 className="font-serif text-2xl font-semibold text-navy">{copy.labels[2]}</h2>
-      <ul className="mt-5 space-y-3 text-base leading-relaxed">
-        <li><NextLink href="/en/relocation-checklist" className="text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy">{growth.checklist}</NextLink></li>
-        {locale === 'en' && englishResources.filter(resource => resource.path !== '/relocation-checklist').map(resource => <li key={resource.path}><NextLink href={`/en${resource.path}`} className="text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy">{resource.title}</NextLink></li>)}
-        {locale === 'en' && guideIndex.filter(guide => guide.category === 'routes').map(guide => <li key={guide.slug}><NextLink href={`/en/guides/${guide.slug}`} className="text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy">{guide.title}</NextLink></li>)}
+    <nav aria-label={copy.labels[2]} className="mt-10 border-t border-navy/10 pt-6">
+      <h2 className="font-serif text-xl font-semibold text-navy">{copy.labels[2]}</h2>
+      <ul className="mt-2 grid gap-x-10 text-sm leading-relaxed sm:mt-3 sm:grid-cols-2 sm:gap-y-1">
+        <li><NextLink href="/en/relocation-checklist" className="inline-block py-2.5 sm:py-1 text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy">{growth.checklist}</NextLink></li>
+        {locale === 'en' && englishResources.filter(resource => resource.path !== '/relocation-checklist').map(resource => <li key={resource.path}><NextLink href={`/en${resource.path}`} className="inline-block py-2.5 sm:py-1 text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy">{resource.title}</NextLink></li>)}
+        {locale === 'en' && guideIndex.filter(guide => guide.category === 'routes').map(guide => <li key={guide.slug}><NextLink href={`/en/guides/${guide.slug}`} className="inline-block py-2.5 sm:py-1 text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy">{guide.title}</NextLink></li>)}
         {links.map(({ href, name }) => (
           <li key={href}>
-            <Link href={href} className="text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy">{name}</Link>
+            <Link href={href} className="inline-block py-2.5 sm:py-1 text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy">{name}</Link>
           </li>
         ))}
       </ul>

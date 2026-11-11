@@ -190,13 +190,13 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
     <section className="bg-navy pb-8">
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start lg:gap-12">
-          <p className="max-w-[65ch] text-base leading-relaxed text-text-light/85">{quizCopy.description}</p>
+          <p className="max-w-[65ch] text-base leading-relaxed text-text-light/80">{quizCopy.description}</p>
 
-          <div className="rounded-lg border border-gold/15 bg-text-light/[0.03] p-4 sm:p-8">
+          <div className="rounded-lg border border-gold/20 bg-text-light/[0.03] p-4 sm:p-8">
             <div className="grid gap-5 sm:grid-cols-2">
               {quizCopy.questions.map((question) => (
                 <div key={question.key}>
-                  <p className="mb-3 text-xs font-medium uppercase tracking-[0.18em] text-text-light/62">
+                  <p className="mb-3 text-xs font-medium uppercase tracking-label text-text-light/65">
                     {question.label}
                   </p>
                   <div className="flex flex-wrap gap-2">
@@ -212,7 +212,7 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
                           className={`min-h-11 rounded-full border px-4 py-2.5 text-sm font-medium transition-colors duration-200 ${
                             selected
                               ? 'border-gold bg-gold text-navy'
-                              : 'border-text-light/20 text-text-light/72 hover:border-gold/70 hover:text-gold'
+                              : 'border-text-light/20 text-text-light/80 hover:border-gold hover:text-gold'
                           }`}
                         >
                           {option.label}
@@ -227,11 +227,11 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
             <div className="mt-8 rounded-md bg-cream p-5 text-charcoal sm:p-6">
               <div className="flex items-start justify-between gap-5">
                 <div className="min-w-0">
-                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-navy">{quizCopy.likelyRoute}</p>
+                  <p className="text-xs font-semibold uppercase tracking-label text-navy">{quizCopy.likelyRoute}</p>
                   <h3 className="mt-3 font-serif text-2xl font-semibold text-navy">{result.title}</h3>
-                  <p className="mt-3 text-sm font-light leading-relaxed text-charcoal/72">{result.summary}</p>
+                  <p className="mt-3 text-sm font-light leading-relaxed text-charcoal/80">{result.summary}</p>
                 </div>
-                <div className="shrink-0 rounded-full border border-gold/25 bg-white px-4 py-3 text-center shadow-sm sm:px-5 sm:py-4">
+                <div className="shrink-0 rounded-full border border-gold/20 bg-white px-4 py-3 text-center shadow-sm sm:px-5 sm:py-4">
                   <p className="font-serif text-2xl font-semibold text-navy sm:text-3xl">{fitScore}%</p>
                 </div>
               </div>
@@ -246,11 +246,11 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
 
               <div className="mt-5 grid gap-2 sm:grid-cols-2">
                 {selectedAnswerRows.map((row) => (
-                  <div key={row.label} className="rounded-sm border border-navy/8 bg-white px-4 py-3">
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-charcoal/80">
+                  <div key={row.label} className="rounded-lg border border-navy/10 bg-white px-4 py-3">
+                    <p className="text-xs font-semibold uppercase tracking-label text-charcoal/80">
                       {row.label}
                     </p>
-                    <p className="mt-1 text-sm font-medium text-charcoal/70">{row.value}</p>
+                    <p className="mt-1 text-sm font-medium text-charcoal/80">{row.value}</p>
                   </div>
                 ))}
               </div>
@@ -264,7 +264,7 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
                   aria-label={quizCopy.namePlaceholder}
                   autoComplete="name"
                   required
-                  className="min-h-12 rounded-sm border border-navy/20 bg-white px-4 py-3 text-base text-charcoal placeholder-charcoal/50 sm:text-sm"
+                  className="min-h-12 rounded-lg border border-navy/20 bg-white px-4 py-3 text-base text-charcoal placeholder-charcoal/50 sm:text-sm"
                 />
                 <input
                   type="email"
@@ -274,12 +274,12 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
                   aria-label={quizCopy.emailPlaceholder}
                   autoComplete="email"
                   required
-                  className="min-h-12 rounded-sm border border-navy/20 bg-white px-4 py-3 text-base text-charcoal placeholder-charcoal/50 sm:text-sm"
+                  className="min-h-12 rounded-lg border border-navy/20 bg-white px-4 py-3 text-base text-charcoal placeholder-charcoal/50 sm:text-sm"
                 />
                 <button
                   type="submit"
                   disabled={status === 'sending'}
-                  className="min-h-12 rounded-full bg-navy px-6 py-3 text-sm font-semibold text-text-light transition-colors hover:bg-navy-light disabled:opacity-50"
+                  className="btn btn-dark"
                 >
                   {status === 'sending' ? quizCopy.sending : quizCopy.sendPlan}
                 </button>
@@ -297,7 +297,7 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
                   href="/contact"
                   eventName="quiz_full_intake_click"
                   eventParams={{ result: result.title }}
-                  className="inline-flex min-h-11 items-center text-sm font-semibold text-navy underline decoration-gold underline-offset-4 hover:text-gold-dark"
+                  className="inline-flex min-h-11 items-center text-sm font-semibold text-navy underline decoration-gold underline-offset-4 hover:text-gold"
                 >
                   {quizCopy.fullIntake}
                 </ConversionLink>
@@ -306,7 +306,7 @@ export function RelocationFitQuiz({ quizCopy }: RelocationFitQuizProps) {
                   locale={guideLocale}
                   eventName="quiz_swiss_arrival_click"
                   eventParams={{ result: result.title }}
-                  className="inline-flex min-h-11 items-center text-sm font-medium text-charcoal/75 underline decoration-navy/20 underline-offset-4 hover:text-charcoal"
+                  className="inline-flex min-h-11 items-center text-sm font-medium text-charcoal/80 underline decoration-navy/20 underline-offset-4 hover:text-charcoal"
                 >
                   {quizCopy.guide}{guideLocale !== locale && ` (${localeNames.en})`}
                 </ConversionLink>

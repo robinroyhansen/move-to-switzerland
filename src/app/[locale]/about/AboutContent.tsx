@@ -31,7 +31,7 @@ export default function AboutPage() {
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-white font-semibold mb-5 luxury-heading">
             {t('about.pageTitle')}
           </h1>
-          <p className="text-text-light/50 text-lg font-light">
+          <p className="text-text-light/80 text-lg font-light">
             {t('about.pageSubtitle')}
           </p>
         </div>
@@ -46,7 +46,7 @@ export default function AboutPage() {
               {t('about.story.title')}
             </h2>
           </ScrollReveal>
-          <div className="space-y-6 text-base leading-relaxed text-charcoal/60">
+          <div className="space-y-6 text-base leading-relaxed text-charcoal/80">
             <p className="font-serif text-2xl leading-snug text-navy sm:text-3xl">{t('growth.experience')}</p>
             <ScrollReveal delay={100}>
               <p>{t('about.story.p1')}</p>
@@ -58,7 +58,7 @@ export default function AboutPage() {
               <p>{t('about.story.p3')}</p>
             </ScrollReveal>
           </div>
-          <div className="mt-10 border-t border-navy/15 pt-6">
+          <div className="mt-10 border-t border-navy/10 pt-6">
             <p className="text-base leading-relaxed text-charcoal/80">{t('growth.consultations')}</p>
             <h3 className="mt-6 text-sm font-semibold text-navy">{t('growth.companyAddress')}</h3>
             <address className="mt-2 text-sm not-italic leading-7 text-charcoal/80">WorkWorkWork AG<br />Fänn West 10<br />6403 Küssnacht am Rigi<br />{t('about.offices.country')}</address>
@@ -105,7 +105,7 @@ export default function AboutPage() {
                   <h3 className="mb-2 font-serif text-xl font-semibold text-navy md:mb-3 md:text-lg">
                     {t(`about.values.${value}.title`)}
                   </h3>
-                  <p className="text-sm text-charcoal/45 leading-relaxed">
+                  <p className="text-sm text-charcoal/80 leading-relaxed">
                     {t(`about.values.${value}.description`)}
                   </p>
                 </div>
@@ -124,7 +124,7 @@ export default function AboutPage() {
               <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-navy font-semibold luxury-heading">
                 {t('founders.title')}
               </h2>
-              <p className="mt-5 text-sm font-light leading-relaxed text-charcoal/55 sm:text-base">
+              <p className="mt-5 text-sm font-light leading-relaxed text-charcoal/80 sm:text-base">
                 {t('founders.subtitle')}
               </p>
             </div>
@@ -132,8 +132,8 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:gap-10">
             {(['adrian', 'robin'] as const).map((founder, i) => (
               <ScrollReveal key={founder} delay={i * 150}>
-                <div className="h-full rounded-lg border border-navy/[0.06] bg-white p-6 shadow-sm sm:p-10 lg:p-12">
-                  <div className="relative mb-6 h-28 w-28 overflow-hidden rounded-full border border-gold/25 bg-navy/[0.06] shadow-sm sm:mb-7 sm:h-32 sm:w-32">
+                <div className="h-full rounded-lg border border-navy/10 bg-white p-6 shadow-sm sm:p-10 lg:p-12">
+                  <div className="relative mb-6 h-28 w-28 overflow-hidden rounded-full border border-gold/20 bg-navy/[0.06] shadow-sm sm:mb-7 sm:h-32 sm:w-32">
                     <Image
                       src={founderImages[founder]}
                       alt={t(`founders.${founder}.name`)}
@@ -145,10 +145,10 @@ export default function AboutPage() {
                   <h3 className="font-serif text-xl text-navy font-semibold mb-1">
                     {t(`founders.${founder}.name`)}
                   </h3>
-                  <p className="text-xs text-gold uppercase tracking-[0.2em] mb-5">
+                  <p className="text-xs text-gold uppercase tracking-label mb-5">
                     {t(`founders.${founder}.role`)}
                   </p>
-                  <div className="max-w-[65ch] space-y-4 text-[0.9375rem] leading-7 text-charcoal/58">
+                  <div className="max-w-[65ch] space-y-4 text-[0.9375rem] leading-7 text-charcoal/80">
                     {getFounderBioParagraphs(founder).map((paragraph) => (
                       <p key={paragraph}>{paragraph}</p>
                     ))}
@@ -172,7 +172,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-3 gap-2.5 sm:gap-8">
             {(['zurich', 'zug', 'schwyz'] as const).map((office, i) => (
               <ScrollReveal key={office} delay={i * 120}>
-                <div className="h-full rounded-lg border border-gold/15 px-2 py-5 sm:p-10">
+                <div className="h-full rounded-lg border border-gold/20 px-2 py-5 sm:p-10">
                   <div className="mx-auto mb-3 flex h-9 w-9 items-center justify-center rounded-full bg-gold/10 sm:mb-5 sm:h-12 sm:w-12">
                     <svg className="h-4 w-4 text-gold sm:h-5 sm:w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -182,7 +182,7 @@ export default function AboutPage() {
                   <h3 className="font-serif text-lg text-gold font-semibold">
                     {t(`about.offices.${office}`)}
                   </h3>
-                  <p className="mt-1.5 text-xs leading-snug text-text-light/30 tracking-wider uppercase [overflow-wrap:anywhere]">
+                  <p className="mt-1.5 text-xs leading-snug text-text-light/65 tracking-label uppercase [overflow-wrap:anywhere]">
                     {t('about.offices.country')}
                   </p>
                 </div>

@@ -24,7 +24,7 @@ export async function ConsultationCta({ variant = 'navy' }: ConsultationCtaProps
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-navy font-semibold mb-6 luxury-heading">
               {copy.cta.creamTitle}
             </h2>
-            <p className="mx-auto mb-10 max-w-[52ch] text-base leading-relaxed text-charcoal/75 sm:text-lg">
+            <p className="mx-auto mb-10 max-w-[52ch] text-base leading-relaxed text-charcoal/80 sm:text-lg">
               {copy.cta.creamText}
             </p>
             <div className="mx-auto flex max-w-sm flex-col items-center justify-center gap-3 sm:max-w-none sm:flex-row">
@@ -32,7 +32,7 @@ export async function ConsultationCta({ variant = 'navy' }: ConsultationCtaProps
                 href="/contact"
                 eventName="cta_consultation_click"
                 eventParams={{ variant }}
-                className="inline-flex min-h-13 w-full items-center justify-center rounded-full bg-gold px-8 py-4 text-center text-sm font-semibold uppercase leading-snug tracking-[0.14em] text-navy transition-colors duration-300 hover:bg-gold-light sm:w-auto"
+                className="btn btn-primary w-full sm:w-auto"
               >
                 {copy.cta.privateAssessment}
               </ConversionLink>
@@ -41,7 +41,7 @@ export async function ConsultationCta({ variant = 'navy' }: ConsultationCtaProps
                 locale={guideLocale}
                 eventName="cta_guide_click"
                 eventParams={{ variant }}
-                className="inline-flex min-h-13 w-full items-center justify-center rounded-full border border-navy/25 px-8 py-4 text-center text-sm font-semibold uppercase leading-snug tracking-[0.14em] text-navy transition-colors duration-300 hover:border-gold-dark hover:text-gold sm:w-auto"
+                className="btn btn-outline w-full text-navy sm:w-auto"
               >
                 {guideLabel}
               </ConversionLink>
@@ -69,7 +69,7 @@ export async function ConsultationCta({ variant = 'navy' }: ConsultationCtaProps
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-white font-semibold mb-6 luxury-heading">
             {copy.cta.navyTitle}
           </h2>
-          <p className="mx-auto mb-10 max-w-[52ch] text-base leading-relaxed text-text-light/85 sm:text-lg">
+          <p className="mx-auto mb-10 max-w-[52ch] text-base leading-relaxed text-text-light/80 sm:text-lg">
             {copy.cta.navyText}
           </p>
           <div className="mx-auto flex max-w-sm flex-col items-center justify-center gap-3 sm:max-w-none sm:flex-row">
@@ -77,7 +77,7 @@ export async function ConsultationCta({ variant = 'navy' }: ConsultationCtaProps
               href="/contact"
               eventName="cta_consultation_click"
               eventParams={{ variant }}
-              className="inline-flex min-h-13 w-full items-center justify-center rounded-full bg-gold px-8 py-4 text-center text-sm font-semibold uppercase leading-snug tracking-[0.14em] text-navy transition-colors duration-300 hover:bg-gold-light sm:w-auto"
+              className="btn btn-primary w-full sm:w-auto"
             >
               {copy.cta.privateAssessment}
             </ConversionLink>
@@ -86,7 +86,7 @@ export async function ConsultationCta({ variant = 'navy' }: ConsultationCtaProps
               locale={guideLocale}
               eventName="cta_guide_click"
               eventParams={{ variant }}
-              className="inline-flex min-h-13 w-full items-center justify-center rounded-full border border-text-light/35 px-8 py-4 text-center text-sm font-semibold uppercase leading-snug tracking-[0.14em] text-text-light transition-colors duration-300 hover:border-gold hover:text-gold sm:w-auto"
+              className="btn btn-outline w-full text-text-light sm:w-auto"
             >
               {guideLabel}
             </ConversionLink>

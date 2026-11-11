@@ -18,7 +18,7 @@ export async function CaseStudiesContent({ locale }: { locale: string }) {
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-white font-semibold mb-5 luxury-heading">
             {t('clients.title')}
           </h1>
-          <p className="text-text-light/70 text-lg font-light max-w-xl mx-auto">
+          <p className="text-text-light/80 text-lg font-light max-w-xl mx-auto">
             {t('clients.subtitle')}
           </p>
           <p className="mt-8 text-sm text-gold">{growth.experience}</p>
@@ -32,13 +32,13 @@ export async function CaseStudiesContent({ locale }: { locale: string }) {
                 <h2 className="font-serif text-2xl sm:text-3xl text-navy font-semibold luxury-heading">
                   {t(`clients.profiles.${key}.title`)}
                 </h2>
-                <p className="mt-3 text-sm text-charcoal/75">{t(`clients.profiles.${key}.age`)}</p>
+                <p className="mt-3 text-sm text-charcoal/80">{t(`clients.profiles.${key}.age`)}</p>
               </div>
               <div className="mt-6 sm:mt-0 sm:col-span-3">
                 <p className="text-charcoal/80 leading-relaxed">{t(`clients.profiles.${key}.description`)}</p>
                 <ul className="mt-5 flex flex-wrap gap-2">
                   {(t.raw(`clients.profiles.${key}.tags`) as string[]).map((tag) => (
-                    <li key={tag} className="text-xs px-3 py-2 rounded-full border border-navy/15 text-navy">{tag}</li>
+                    <li key={tag} className="text-xs px-3 py-2 rounded-full border border-navy/10 text-navy">{tag}</li>
                   ))}
                 </ul>
               </div>

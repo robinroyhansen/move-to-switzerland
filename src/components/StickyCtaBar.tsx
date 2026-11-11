@@ -15,7 +15,7 @@ export function StickyCtaBar() {
   const barRef = useRef<HTMLDivElement>(null);
   const isSwissArrival = useIsSwissArrival();
   const isContactPage = pathname === '/contact';
-  const label = isSwissArrival ? swissT('cta') : t('cta.consultation');
+  const label = isSwissArrival ? swissT('cta') : t('conversionCopy.cta.privateAssessment');
 
   useEffect(() => {
     let hasConsent = readConsent() !== null;
@@ -83,7 +83,7 @@ export function StickyCtaBar() {
           href="/contact"
           eventName="sticky_cta_click"
           eventParams={{ site: isSwissArrival ? 'swissarrival' : 'move' }}
-          className="block w-full rounded-sm bg-gold px-4 py-3.5 text-center text-sm font-semibold leading-snug text-navy shadow-lg shadow-gold/20 transition-all duration-300 hover:bg-gold-light"
+          className="btn btn-primary w-full"
         >
           {label}
         </ConversionLink>

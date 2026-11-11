@@ -11,7 +11,7 @@ export function AnimatedStat({ value, label }: AnimatedStatProps) {
         {value}
       </div>
       <div className="stat-underline visible" />
-      <p className="text-sm text-charcoal/50 leading-relaxed mt-3 max-w-[200px] mx-auto">
+      <p className="text-sm text-charcoal/80 leading-relaxed mt-3 max-w-[200px] mx-auto">
         {label}
       </p>
     </div>

@@ -16,7 +16,7 @@ export function FounderTrust() {
       className="border-b border-navy/10 bg-white"
       style={{ paddingBlock: 'clamp(2.5rem, 4vw, 3rem)' }}
     >
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-1">
           <h2 id="founder-trust-title" className="font-serif text-3xl font-semibold leading-tight text-navy sm:text-4xl">
             {t('founders.title')}
@@ -35,7 +35,7 @@ export function FounderTrust() {
 
             return (
               <article key={founder} className="grid grid-cols-[80px_minmax(0,1fr)] items-start gap-4 sm:grid-cols-[96px_minmax(0,1fr)] sm:gap-5">
-                <div className="relative h-24 overflow-hidden rounded-sm bg-navy/5 sm:h-28">
+                <div className="relative h-24 overflow-hidden rounded-lg bg-navy/5 sm:h-28">
                   <Image
                     src={founderImages[founder]}
                     alt={t(`founders.${founder}.name`)}
@@ -48,7 +48,7 @@ export function FounderTrust() {
                   <h3 className="font-serif text-2xl font-semibold leading-tight text-navy">
                     {t(`founders.${founder}.name`)}
                   </h3>
-                  <p className="mt-1 text-xs font-medium text-charcoal/70">{t(`founders.${founder}.role`)}</p>
+                  <p className="mt-1 text-xs font-medium text-charcoal/65">{t(`founders.${founder}.role`)}</p>
                   <p className="mt-3 max-w-[65ch] text-sm leading-relaxed text-charcoal/80">{bioParagraphs[0]}</p>
                 </div>
               </article>

@@ -35,16 +35,16 @@ export function ServicesContent() {
             <h1 className="mb-5 font-serif text-4xl font-semibold text-white luxury-heading sm:text-5xl lg:text-6xl">
               {t('services.pageTitle')}
             </h1>
-            <p className="max-w-xl text-lg font-light leading-relaxed text-text-light/70">
+            <p className="max-w-xl text-lg font-light leading-relaxed text-text-light/80">
               {t('services.pageSubtitle')}
             </p>
           </div>
-          <ol className="grid border-b border-text-light/15 sm:grid-cols-3 sm:gap-3 sm:border-0">
+          <ol className="grid border-b border-text-light/20 sm:grid-cols-3 sm:gap-3 sm:border-0">
             {serviceGroups.map((group, index) => (
-              <li key={group.id} className="flex items-baseline gap-3 border-t border-text-light/15 py-3 sm:block sm:rounded-md sm:border sm:border-text-light/15 sm:bg-navy/60 sm:p-4">
-                <span aria-hidden="true" className="font-serif text-xl text-gold/75 sm:text-2xl">{String(index + 1).padStart(2, '0')}</span>
-                <p className="text-sm font-medium leading-snug text-text-light/78 sm:mt-2">{t(`services.groups.${group.id}`)}</p>
-                <p className="ms-auto shrink-0 text-xs leading-relaxed text-text-light/60 sm:ms-0 sm:mt-1">{group.keys.length} {t('services.groups.workstreams')}</p>
+              <li key={group.id} className="flex items-baseline gap-3 border-t border-text-light/20 py-3 sm:block sm:rounded-md sm:border sm:border-text-light/20 sm:bg-navy/60 sm:p-4">
+                <span aria-hidden="true" className="font-serif text-xl text-gold sm:text-2xl">{String(index + 1).padStart(2, '0')}</span>
+                <p className="text-sm font-medium leading-snug text-text-light/80 sm:mt-2">{t(`services.groups.${group.id}`)}</p>
+                <p className="ms-auto shrink-0 text-xs leading-relaxed text-text-light/65 sm:ms-0 sm:mt-1">{group.keys.length} {t('services.groups.workstreams')}</p>
               </li>
             ))}
           </ol>
@@ -59,13 +59,13 @@ export function ServicesContent() {
               <ScrollReveal key={group.id} delay={groupIndex * 80}>
                 <section className="grid gap-5 lg:grid-cols-[240px_1fr] lg:gap-8">
                   <div className="lg:pt-3">
-                    <span className="font-serif text-3xl text-gold/75">{String(groupIndex + 1).padStart(2, '0')}</span>
+                    <span className="font-serif text-3xl text-gold">{String(groupIndex + 1).padStart(2, '0')}</span>
                     <h2 className="mt-3 font-serif text-2xl font-semibold leading-tight text-navy sm:text-3xl">
                       {t(`services.groups.${group.id}`)}
                     </h2>
                   </div>
 
-                  <div className="divide-y divide-navy/8 overflow-hidden rounded-lg border border-navy/[0.06] bg-white shadow-sm">
+                  <div className="divide-y divide-navy/10 overflow-hidden rounded-lg border border-navy/10 bg-white shadow-sm">
                     {group.keys.map((key, index) => (
                       <Link
                         key={key}
@@ -74,7 +74,7 @@ export function ServicesContent() {
                       >
                         <div className="flex h-11 w-11 items-center justify-center rounded-md bg-cream md:h-12 md:w-12">
                           <svg
-                            className="h-6 w-6 text-gold transition-colors duration-300 group-hover:text-gold-dark"
+                            className="h-6 w-6 text-gold transition-colors duration-200 group-hover:text-gold"
                             fill="none"
                             viewBox="0 0 24 24"
                             stroke="currentColor"
@@ -85,24 +85,24 @@ export function ServicesContent() {
                         </div>
                         <div className="min-w-0">
                           <div className="mb-2 hidden flex-wrap items-center gap-2 md:flex">
-                            <span className="rounded-full border border-gold/20 px-2.5 py-1 text-[0.7rem] font-medium leading-snug text-gold">
+                            <span className="rounded-full border border-gold/20 px-2.5 py-1 text-xs font-medium leading-snug text-gold">
                               {String(index + 1).padStart(2, '0')}
                             </span>
-                            <span className="text-xs font-medium leading-snug text-charcoal/55">
+                            <span className="text-xs font-medium leading-snug text-charcoal/65">
                               {t('services.overview')}
                             </span>
                           </div>
                           <h3 className="font-serif text-xl font-semibold leading-snug text-navy transition-colors group-hover:text-gold">
                             {t(`services.items.${key}.title`)}
                           </h3>
-                          <p className="mt-2 text-sm leading-relaxed text-charcoal/65">
+                          <p className="mt-2 text-sm leading-relaxed text-charcoal/80">
                             {t(`services.items.${key}.description`)}
                           </p>
                         </div>
                         <span className="col-start-2 inline-flex min-h-11 items-center text-sm font-medium text-gold md:col-start-auto">
                           {t('services.learnMore')}
-                          <svg className="ms-1.5 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 rtl:group-hover:-translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                          <svg className="ms-1.5 h-4 w-4 transition-transform duration-200 group-hover:translate-x-1 rtl:group-hover:-translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5l7 7-7 7" />
                           </svg>
                         </span>
                       </Link>

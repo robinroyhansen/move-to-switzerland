@@ -11,7 +11,7 @@ const description = 'A practical guide to renting your first home in Zurich, Zug
 const bwo = 'https://www.bwo.admin.ch/dam/fr/sd-web/xKj1v2BhllVl/englisch.pdf';
 const zurich = 'https://www.stadt-zuerich.ch/zuzug';
 const kuessnacht = 'https://www.kuessnacht.ch/verwaltung/verwaltung/dienstleistungen.html/27/service/373';
-const link = 'text-navy underline decoration-gold/70 underline-offset-4 hover:decoration-navy';
+const link = 'text-navy underline decoration-gold/60 underline-offset-4 hover:decoration-navy';
 const h2 = 'mb-5 font-serif text-3xl font-semibold leading-tight text-navy sm:text-4xl';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -28,12 +28,12 @@ export default async function RentingPage({ params }: { params: Promise<{ locale
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context':'https://schema.org', '@type':'Article', headline:title, description, mainEntityOfPage:url, inLanguage:'en', datePublished:'2026-09-10', dateModified:'2026-09-10', author:{'@type':'Organization',name:'Move to Switzerland',url:'https://move-to-switzerland.com/en/about'}, publisher:{'@id':'https://move-to-switzerland.com/#organization'}, citation:[bwo,zurich,kuessnacht] }) }} />
       <div className="mx-auto max-w-4xl px-5 sm:px-8">
         <header className="max-w-3xl">
-          <p className="mb-5 text-xs font-semibold uppercase tracking-[0.16em] text-charcoal/65">Housing · Zurich, Zug and Schwyz</p>
+          <p className="mb-5 text-xs font-semibold uppercase tracking-label text-charcoal/80">Housing · Zurich, Zug and Schwyz</p>
           <h1 className="font-serif text-5xl font-semibold leading-[1.08] text-navy sm:text-6xl">Renting your first home in Switzerland.</h1>
           <p className="mt-6 text-lg leading-8 text-charcoal/80">A good rental decision connects your address, arrival paperwork and daily routine. Use this guide to prepare the questions and documents before you apply.</p>
-          <p className="mt-5 text-sm leading-7 text-charcoal/70">By <Link href="/en/about" className={link}>Move to Switzerland</Link>. Helping hundreds of people move to Switzerland since 2012.<br />Published and sources checked 10 September 2026.</p>
+          <p className="mt-5 text-sm leading-7 text-charcoal/80">By <Link href="/en/about" className={link}>Move to Switzerland</Link>. Helping hundreds of people move to Switzerland since 2012.<br />Published and sources checked 10 September 2026.</p>
         </header>
-        <nav aria-label="On this page" className="my-10 border-y border-navy/15 py-5">
+        <nav aria-label="On this page" className="my-10 border-y border-navy/10 py-5">
           <p className="text-sm font-semibold text-navy">In this guide</p>
           <ol className="mt-3 flex flex-wrap gap-x-6 gap-y-3 text-sm">
             {[['shortlist','Choose the address'],['application','Prepare your application'],['temporary','Temporary housing'],['lease','Lease and deposit'],['handover','Move-in day']].map(([id,label]) => <li key={id}><a href={`#${id}`} className={link}>{label}</a></li>)}
@@ -83,11 +83,11 @@ export default async function RentingPage({ params }: { params: Promise<{ locale
             <p className="mt-4">As a practical preparation step, bring your lease, the agreed inventory and a way to take dated photographs. Check keys, access, appliances and any items left by the previous tenant. Ask how to report problems you discover after moving in, and keep a copy of the signed record.</p>
             <p className="mt-4">Then confirm mail access, utilities, internet, insurance and the local registration appointment. Use the <Link href="/en/relocation-checklist" className={link}>arrival checklist</Link> to keep those tasks visible while you unpack.</p>
           </section>
-          <section className="border-t border-navy/15 pt-8">
+          <section className="border-t border-navy/10 pt-8">
             <h2 className={h2}>Bring your housing questions to the first conversation.</h2>
             <p>Tell us where you are considering living, your target arrival month and what is still unresolved. We can discuss housing coordination alongside residence planning, schools and settlement. Online consultations are available, with in-person meetings in Zurich.</p>
-            <Link href="/en/contact" className="mt-6 inline-flex min-h-12 items-center rounded-sm bg-navy px-6 py-3 font-semibold text-white hover:bg-navy-light">Discuss your relocation</Link>
-            <p className="mt-6 text-sm leading-7 text-charcoal/65">This guide combines official guidance with our suggested preparation steps. It is general information; the actual lease, your circumstances and applicable rules need individual review. No guarantee of a rental offer or residence approval is implied.</p>
+            <Link href="/en/contact" className="btn btn-primary mt-6">Request a private assessment</Link>
+            <p className="mt-6 text-sm leading-7 text-charcoal/80">This guide combines official guidance with our suggested preparation steps. It is general information; the actual lease, your circumstances and applicable rules need individual review. No guarantee of a rental offer or residence approval is implied.</p>
           </section>
         </div>
       </div>

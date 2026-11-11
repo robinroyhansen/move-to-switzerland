@@ -26,7 +26,7 @@ export function InsightsContent() {
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-white font-semibold mb-5 luxury-heading">
             {t('hero.title')}
           </h1>
-          <p className="text-text-light/50 text-lg max-w-2xl mx-auto font-light leading-relaxed">
+          <p className="text-text-light/80 text-lg max-w-2xl mx-auto font-light leading-relaxed">
             {t('hero.subtitle')}
           </p>
         </div>
@@ -40,7 +40,7 @@ export function InsightsContent() {
               <ScrollReveal key={slug} delay={i * 80}>
                 <Link
                   href={`/insights/${slug}` as `/insights/${string}`}
-                  className="block group bg-white rounded-lg overflow-hidden border border-navy/[0.06] card-lift h-full"
+                  className="block group bg-white rounded-lg overflow-hidden border border-navy/10 card-lift h-full"
                 >
                   {/* Article Card Thumbnail */}
                   <div className="relative aspect-[16/9] w-full overflow-hidden">
@@ -49,39 +49,39 @@ export function InsightsContent() {
                       alt={t(`articles.${slug}.imageAlt`)}
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
-                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      className="object-cover group-hover:scale-105 transition-transform duration-200"
                       loading="lazy"
                     />
                   </div>
 
                   {/* Article Card Header */}
-                  <div className="bg-navy/[0.03] px-8 pt-8 pb-6 border-b border-navy/[0.06]">
+                  <div className="bg-navy/[0.03] px-8 pt-8 pb-6 border-b border-navy/10">
                     <div className="flex items-center gap-3 mb-4">
-                      <span className={`text-[10px] px-2.5 py-1 rounded-full border font-medium uppercase tracking-wider ${categoryColors[t(`articles.${slug}.category`)] || 'bg-gold/10 text-gold border-gold/20'}`}>
+                      <span className={`text-xs px-2.5 py-1 rounded-full border font-medium uppercase tracking-label ${categoryColors[t(`articles.${slug}.category`)] || 'bg-gold/10 text-gold border-gold/20'}`}>
                         {t(`articles.${slug}.categoryLabel`)}
                       </span>
-                      <span className="text-xs text-charcoal/30">
+                      <span className="text-xs text-charcoal/65">
                         {t(`articles.${slug}.readTime`)}
                       </span>
                     </div>
-                    <h2 className="font-serif text-xl sm:text-2xl text-navy font-semibold group-hover:text-gold transition-colors duration-300 leading-snug">
+                    <h2 className="font-serif text-xl sm:text-2xl text-navy font-semibold group-hover:text-gold transition-colors duration-200 leading-snug">
                       {t(`articles.${slug}.title`)}
                     </h2>
                   </div>
 
                   {/* Article Card Body */}
                   <div className="px-8 py-6">
-                    <p className="text-sm text-charcoal/50 leading-relaxed mb-4">
+                    <p className="text-sm text-charcoal/80 leading-relaxed mb-4">
                       {t(`articles.${slug}.excerpt`)}
                     </p>
                     <div className="flex items-center justify-between">
-                      <span className="text-xs text-charcoal/30">
+                      <span className="text-xs text-charcoal/65">
                         {t(`articles.${slug}.date`)}
                       </span>
-                      <span className="text-xs text-gold font-medium tracking-wider uppercase group-hover:translate-x-1 transition-transform duration-300 flex items-center gap-1">
+                      <span className="text-xs text-gold font-medium tracking-label uppercase group-hover:translate-x-1 transition-transform duration-200 flex items-center gap-1">
                         {t('readMore')}
                         <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5l7 7-7 7" />
                         </svg>
                       </span>
                     </div>

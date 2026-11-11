@@ -109,10 +109,10 @@ function ServicePageInner({ serviceKey, locale, copy }: { serviceKey: ServiceKey
       <section className="bg-navy pb-16 pt-32 sm:pb-20 sm:pt-36">
         <div className="mx-auto grid max-w-5xl gap-8 px-4 text-start sm:px-6 lg:grid-cols-[0.2fr_0.8fr] lg:items-start lg:px-8">
           <div className="flex items-center gap-3 lg:block">
-            <span className="text-xs font-medium leading-snug text-gold/75 sm:tracking-[0.12em] sm:uppercase">
+            <span className="text-xs font-medium leading-snug text-gold sm:tracking-label sm:uppercase">
               {String(currentIndex + 1).padStart(2, '0')} / {String(serviceKeys.length).padStart(2, '0')}
             </span>
-            <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-gold/10 lg:mt-8 lg:h-16 lg:w-16">
+            <div className="flex h-14 w-14 items-center justify-center rounded-lg bg-gold/10 lg:mt-8 lg:h-16 lg:w-16">
               <svg
                 className="h-7 w-7 text-gold lg:h-8 lg:w-8"
                 fill="none"
@@ -128,7 +128,7 @@ function ServicePageInner({ serviceKey, locale, copy }: { serviceKey: ServiceKey
             <h1 className="mb-5 font-serif text-3xl font-semibold text-white luxury-heading sm:text-4xl md:text-5xl">
               {title}
             </h1>
-            <p className="max-w-2xl text-lg font-light leading-relaxed text-text-light/70">
+            <p className="max-w-2xl text-lg font-light leading-relaxed text-text-light/80">
               {t(`services.items.${serviceKey}.description`)}
             </p>
           </div>
@@ -138,18 +138,18 @@ function ServicePageInner({ serviceKey, locale, copy }: { serviceKey: ServiceKey
       {/* Service Detail */}
       <section className="bg-cream py-16 sm:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div className="rounded-lg border border-navy/[0.04] bg-white p-6 shadow-sm sm:p-10 lg:p-12">
+          <div className="rounded-lg border border-navy/10 bg-white p-6 shadow-sm sm:p-10 lg:p-12">
             <div className="mb-10">
               <div className="gold-line" />
               <h2 className="font-serif text-xl sm:text-2xl text-navy font-semibold mb-5">
                 {t('services.overview')}
               </h2>
-              <p className="max-w-[72ch] whitespace-pre-line text-charcoal/75 leading-relaxed text-base">
+              <p className="max-w-[72ch] whitespace-pre-line text-charcoal/80 leading-relaxed text-base">
                 {t(`services.items.${serviceKey}.detail`)}
               </p>
             </div>
             {priority && (
-              <div className="max-w-[72ch] space-y-9 text-base leading-relaxed text-charcoal/75">
+              <div className="max-w-[72ch] space-y-9 text-base leading-relaxed text-charcoal/80">
                 {serviceKey === 'lumpSum' && (
                   <>
                     <section>
@@ -210,7 +210,7 @@ function ServicePageInner({ serviceKey, locale, copy }: { serviceKey: ServiceKey
             {prevKey ? (
               <Link
                 href={`/services/${serviceSlugs[prevKey]}`}
-                className="flex min-h-12 items-center gap-2 border-b border-navy/10 py-3 text-sm leading-snug text-charcoal/40 transition-colors duration-300 hover:text-gold sm:max-w-[45%] sm:border-0"
+                className="flex min-h-12 items-center gap-2 border-b border-navy/10 py-3 text-sm leading-snug text-charcoal/65 transition-colors duration-200 hover:text-gold sm:max-w-[45%] sm:border-0"
               >
                 <svg className="h-4 w-4 flex-shrink-0 rtl:rotate-180" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 19l-7-7 7-7" />
@@ -223,7 +223,7 @@ function ServicePageInner({ serviceKey, locale, copy }: { serviceKey: ServiceKey
             {nextKey ? (
               <Link
                 href={`/services/${serviceSlugs[nextKey]}`}
-                className="flex min-h-12 items-center justify-end gap-2 border-b border-navy/10 py-3 text-end text-sm leading-snug text-charcoal/40 transition-colors duration-300 hover:text-gold sm:max-w-[45%] sm:border-0"
+                className="flex min-h-12 items-center justify-end gap-2 border-b border-navy/10 py-3 text-end text-sm leading-snug text-charcoal/65 transition-colors duration-200 hover:text-gold sm:max-w-[45%] sm:border-0"
               >
                 <span>{t(`services.items.${nextKey}.title`)}</span>
                 <svg className="h-4 w-4 flex-shrink-0 rtl:rotate-180" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor">
