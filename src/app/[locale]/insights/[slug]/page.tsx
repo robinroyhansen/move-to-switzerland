@@ -16,6 +16,8 @@ import { getAdvisoryCopy, getInsightSources, getInsightRevisionDate, officialSou
 import { SourceNotes } from '@/components/SourceNotes';
 import { PlanningLinks } from '@/components/PlanningLinks';
 import { getGrowthCopy, type GrowthCopy } from '@/lib/growth-copy';
+import { AuthorByline, ArticleFooter } from '@/components/ArticleAuthor';
+import { author, authorSchema } from '@/lib/author';
 
 type Props = {
   params: Promise<{ locale: string; slug: string }>;
@@ -50,7 +52,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       locale,
       publishedTime: meta?.date,
       modifiedTime: getInsightRevisionDate(locale),
-      authors: [t('author')],
+      authors: [author.name],
       images: meta ? [{ url: meta.image, width: 1200, height: 675 }] : undefined,
     },
   }, locale, `/insights/${slug}`);
@@ -123,11 +125,7 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
             dateModified: getInsightRevisionDate(locale),
             inLanguage: locale,
             citation: sources?.map((key) => officialSources[key].url),
-            author: {
-              '@type': 'Organization',
-              name: t('author'),
-              url: `https://move-to-switzerland.com/${locale}/about`,
-            },
+            author: authorSchema(locale),
             publisher: {
               '@type': 'Organization',
               name: 'Move to Switzerland',
@@ -201,15 +199,10 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
             {t(`articles.${slug}.title`)}
           </h1>
 
-          <div className="mt-6 flex items-start gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gold/10">
-              <span className="text-gold font-serif text-sm font-bold">M</span>
-            </div>
-            <div>
-              <Link href="/about" className="inline-flex min-h-11 items-center text-sm text-text-light/80 underline underline-offset-4">{t('author')}</Link>
+          <div className="mt-6">
+            <AuthorByline locale={locale}>
               <p className="max-w-xl text-sm leading-relaxed text-text-light/80">{growth.experience}</p>
-              <Link href="/about" className="inline-flex min-h-11 items-center text-sm text-gold underline underline-offset-4">{growth.editorialLabel}</Link>
-            </div>
+            </AuthorByline>
           </div>
         </div>
       </section>
@@ -255,6 +248,7 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
             ))}
             {locale === 'en' && localKnowledgeSlugs.has(slug) && <LocalKnowledge topic={slug} />}
             {sources && <SourceNotes copy={copy} sources={sources} locale={locale} updated updatedDate={getInsightRevisionDate(locale)} />}
+            <ArticleFooter locale={locale} />
 
             {/* Related Services */}
             {relatedServices.length > 0 && (

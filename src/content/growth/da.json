@@ -8,5 +8,7 @@
   "cookieSettings": "Cookieindstillinger",
   "analyticsTitle": "Webstedsanalyse",
   "editorialLabel": "Om holdet bag denne guide",
-  "analyticsText": "Med dit samtykke bruger vi PostHog til at måle sidebesøg, henvisningskilder, brug af tjeklisten og afsendte henvendelser. Vi sender ikke navne, e-mailadresser, telefonnumre eller beskeder til PostHog. Sessionsoptagelse og automatisk registrering af formularinteraktioner er slået fra. Data sendes til PostHogs EU-cloud. Du kan trække samtykket tilbage i cookieindstillingerne i sidefoden."
+  "analyticsText": "Med dit samtykke bruger vi PostHog til at måle sidebesøg, henvisningskilder, brug af tjeklisten og afsendte henvendelser. Vi sender ikke navne, e-mailadresser, telefonnumre eller beskeder til PostHog. Sessionsoptagelse og automatisk registrering af formularinteraktioner er slået fra. Data sendes til PostHogs EU-cloud. Du kan trække samtykket tilbage i cookieindstillingerne i sidefoden.",
+  "disclaimer": "Denne artikel er generel information, ikke juridisk eller skattemæssig rådgivning. {contact} om din situation.",
+  "disclaimerContact": "Kontakt os"
 }

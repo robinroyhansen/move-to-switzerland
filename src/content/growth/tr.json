@@ -8,5 +8,7 @@
   "cookieSettings": "Çerez ayarları",
   "analyticsTitle": "Web sitesi analizi",
   "editorialLabel": "Bu rehberi hazırlayan ekip hakkında",
-  "analyticsText": "Onayınızla PostHog; ziyaretleri, yönlendirme kaynaklarını, kontrol listesi kullanımını ve gönderilen talepleri ölçer. Ad, e-posta, telefon ve mesajları PostHog’a göndermeyiz. Oturum kaydı ve form etkileşimlerinin otomatik yakalanması kapalıdır. Veriler PostHog’un AB bulutuna gönderilir. Sayfa altındaki çerez ayarlarından onayınızı geri çekebilirsiniz."
+  "analyticsText": "Onayınızla PostHog; ziyaretleri, yönlendirme kaynaklarını, kontrol listesi kullanımını ve gönderilen talepleri ölçer. Ad, e-posta, telefon ve mesajları PostHog’a göndermeyiz. Oturum kaydı ve form etkileşimlerinin otomatik yakalanması kapalıdır. Veriler PostHog’un AB bulutuna gönderilir. Sayfa altındaki çerez ayarlarından onayınızı geri çekebilirsiniz.",
+  "disclaimer": "Bu makale genel bilgi niteliğindedir, hukuki veya vergi danışmanlığı değildir. Kendi durumunuz için {contact}.",
+  "disclaimerContact": "bizimle iletişime geçin"
 }

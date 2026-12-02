@@ -12,6 +12,8 @@ import { insightSlugs } from '@/content/insights';
 import { getGrowthCopy } from '@/lib/growth-copy';
 import { siteUrl, withPageSeo } from '@/lib/seo';
 import { serviceSlugToKey } from '@/lib/services';
+import { AuthorByline, ArticleFooter } from '@/components/ArticleAuthor';
+import { author, authorSchema } from '@/lib/author';
 
 const url = `${siteUrl}/en${article.path}`;
 const title = 'Top 20 Countries Looking to Move to Switzerland (2026)';
@@ -59,7 +61,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: { languages: { en: url } },
-    openGraph: { title, description, type: 'article', locale: 'en', publishedTime: article.date, modifiedTime: article.date, images: [image] },
+    openGraph: { title, description, type: 'article', locale: 'en', publishedTime: article.date, modifiedTime: article.date, authors: [author.name], images: [image] },
     twitter: { card: 'summary_large_image', title, description, images: [article.image] },
   }, 'en', article.path);
 }
@@ -69,7 +71,7 @@ export default async function TopCountriesPage({ params }: Props) {
   setRequestLocale(locale);
   if (locale !== 'en') notFound();
   const growth = await getGrowthCopy('en');
-  return <Article experience={growth.experience} editorialLabel={growth.editorialLabel} />;
+  return <Article experience={growth.experience} />;
 }
 
 function ArticleSection({ title: heading, children }: { title: string; children: React.ReactNode }) {
@@ -109,7 +111,7 @@ function CountryTable({ caption }: { caption: string }) {
   );
 }
 
-function Article({ experience, editorialLabel }: { experience: string; editorialLabel: string }) {
+function Article({ experience }: { experience: string }) {
   const t = useTranslations('insights');
   const servicesT = useTranslations('services');
   const nextSlug = insightSlugs[0];
@@ -127,7 +129,7 @@ function Article({ experience, editorialLabel }: { experience: string; editorial
             datePublished: article.date,
             dateModified: article.date,
             inLanguage: 'en',
-            author: { '@type': 'Organization', name: t('author'), url: `${siteUrl}/en/about` },
+            author: authorSchema('en'),
             publisher: { '@type': 'Organization', name: 'Move to Switzerland', url: siteUrl },
             mainEntityOfPage: { '@type': 'WebPage', '@id': url },
           }),
@@ -149,15 +151,10 @@ function Article({ experience, editorialLabel }: { experience: string; editorial
             <span className="text-xs text-text-light/65">{article.readTime}</span>
           </div>
           <h1 className="luxury-heading font-serif text-3xl font-semibold leading-tight text-white sm:text-4xl md:text-5xl">{article.title}</h1>
-          <div className="mt-6 flex items-start gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gold/10">
-              <span className="font-serif text-sm font-bold text-gold">M</span>
-            </div>
-            <div>
-              <NextLink href="/en/about" className="inline-flex min-h-11 items-center text-sm text-text-light/80 underline underline-offset-4">{t('author')}</NextLink>
+          <div className="mt-6">
+            <AuthorByline locale="en">
               <p className="max-w-xl text-sm leading-relaxed text-text-light/80">{experience}</p>
-              <NextLink href="/en/about" className="inline-flex min-h-11 items-center text-sm text-gold underline underline-offset-4">{editorialLabel}</NextLink>
-            </div>
+            </AuthorByline>
           </div>
         </div>
       </section>
@@ -213,6 +210,7 @@ function Article({ experience, editorialLabel }: { experience: string; editorial
                 <li><strong className="font-semibold text-navy">Trends:</strong> Google Trends, search term &quot;move to switzerland&quot;, past five years, worldwide and Switzerland, as seen on 2 December 2026. Trends shows relative interest (0 to 100), not search volumes.</li>
               </ul>
             </ArticleSection>
+            <ArticleFooter locale="en" />
 
             <div className="mt-16 border-t border-navy/10 pt-10">
               <h3 className="mb-4 font-serif text-lg font-semibold text-navy">{t('relatedServices')}</h3>

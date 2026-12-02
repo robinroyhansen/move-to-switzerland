@@ -4,6 +4,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { PracticalResources } from '@/components/PracticalResources';
+import { AuthorByline, ArticleFooter } from '@/components/ArticleAuthor';
+import { author, authorSchema } from '@/lib/author';
 
 const url = 'https://move-to-switzerland.com/en/renting-in-switzerland';
 const title = 'Renting in Switzerland: First Home, Application & Deposit';
@@ -16,7 +18,7 @@ const h2 = 'mb-5 font-serif text-3xl font-semibold leading-tight text-navy sm:te
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   if ((await params).locale !== 'en') return { robots: { index: false, follow: false } };
-  return { title, description, alternates: { canonical: url, languages: { en: url } }, openGraph: { title, description, url, type: 'article', locale: 'en', publishedTime: '2026-09-10', modifiedTime: '2026-09-10', images: [defaultOgImage] } };
+  return { title, description, alternates: { canonical: url, languages: { en: url } }, openGraph: { title, description, url, type: 'article', locale: 'en', publishedTime: '2026-09-10', modifiedTime: '2026-09-10', authors: [author.name], images: [defaultOgImage] } };
 }
 
 export default async function RentingPage({ params }: { params: Promise<{ locale: string }> }) {
@@ -25,13 +27,13 @@ export default async function RentingPage({ params }: { params: Promise<{ locale
   if (locale !== 'en') notFound();
   return <>
     <article className="bg-cream pb-12 pt-32 sm:pt-40">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context':'https://schema.org', '@type':'Article', headline:title, description, mainEntityOfPage:url, inLanguage:'en', datePublished:'2026-09-10', dateModified:'2026-09-10', author:{'@type':'Organization',name:'Move to Switzerland',url:'https://move-to-switzerland.com/en/about'}, publisher:{'@id':'https://move-to-switzerland.com/#organization'}, citation:[bwo,zurich,kuessnacht] }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context':'https://schema.org', '@type':'Article', headline:title, description, mainEntityOfPage:url, inLanguage:'en', datePublished:'2026-09-10', dateModified:'2026-09-10', author:authorSchema('en'), publisher:{'@id':'https://move-to-switzerland.com/#organization'}, citation:[bwo,zurich,kuessnacht] }) }} />
       <div className="mx-auto max-w-4xl px-5 sm:px-8">
         <header className="max-w-3xl">
           <p className="mb-5 text-xs font-semibold uppercase tracking-label text-charcoal/80">Housing · Zurich, Zug and Schwyz</p>
           <h1 className="font-serif text-5xl font-semibold leading-[1.08] text-navy sm:text-6xl">Renting your first home in Switzerland.</h1>
           <p className="mt-6 text-lg leading-8 text-charcoal/80">A good rental decision connects your address, arrival paperwork and daily routine. Use this guide to prepare the questions and documents before you apply.</p>
-          <p className="mt-5 text-sm leading-7 text-charcoal/80">By <Link href="/en/about" className={link}>Move to Switzerland</Link>. Helping hundreds of people move to Switzerland since 2012.<br />Published and sources checked 10 September 2026.</p>
+          <div className="mt-5"><AuthorByline locale="en" tone="light"><p className="text-sm leading-7 text-charcoal/80">Helping hundreds of people move to Switzerland since 2012.<br />Published and sources checked 10 September 2026.</p></AuthorByline></div>
         </header>
         <nav aria-label="On this page" className="my-10 border-y border-navy/10 py-5">
           <p className="text-sm font-semibold text-navy">In this guide</p>
@@ -88,6 +90,7 @@ export default async function RentingPage({ params }: { params: Promise<{ locale
             <p>Tell us where you are considering living, your target arrival month and what is still unresolved. We can discuss housing coordination alongside residence planning, schools and settlement. Online consultations are available, with in-person meetings in Zurich.</p>
             <Link href="/en/contact" className="btn btn-primary mt-6">Request a private assessment</Link>
             <p className="mt-6 text-sm leading-7 text-charcoal/80">This guide combines official guidance with our suggested preparation steps. It is general information; the actual lease, your circumstances and applicable rules need individual review. No guarantee of a rental offer or residence approval is implied.</p>
+            <ArticleFooter locale="en" />
           </section>
         </div>
       </div>

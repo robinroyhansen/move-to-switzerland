@@ -1,10 +1,11 @@
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 import { Link } from '@/i18n/routing';
+import { author } from '@/lib/author';
 
 const founderImages = {
   adrian: '/images/founders/adrian-burgi.jpg',
-  robin: '/images/founders/robin-krigslund-hansen.jpg',
+  robin: author.image,
 } as const;
 
 export function FounderTrust() {
