@@ -1,7 +1,8 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import Image from 'next/image';
 import { Link } from '@/i18n/routing';
 import { insightSlugs, insights } from '@/content/insights';
+import { englishOnlyInsights } from '@/content/insights/english-only';
 import { ScrollReveal } from '@/components/ScrollReveal';
 
 const categoryColors: Record<string, string> = {
@@ -16,6 +17,19 @@ const categoryColors: Record<string, string> = {
 
 export function InsightsContent() {
   const t = useTranslations('insights');
+  const locale = useLocale();
+  const translated = insightSlugs.map((slug) => ({
+    path: `/insights/${slug}`,
+    image: insights[slug].image,
+    imageAlt: t(`articles.${slug}.imageAlt`),
+    category: t(`articles.${slug}.category`),
+    categoryLabel: t(`articles.${slug}.categoryLabel`),
+    readTime: t(`articles.${slug}.readTime`),
+    title: t(`articles.${slug}.title`),
+    excerpt: t(`articles.${slug}.excerpt`),
+    dateLabel: t(`articles.${slug}.date`),
+  }));
+  const articles = locale === 'en' ? [...englishOnlyInsights, ...translated] : translated;
 
   return (
     <>
@@ -36,17 +50,17 @@ export function InsightsContent() {
       <section className="py-24 bg-cream">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {insightSlugs.map((slug, i) => (
-              <ScrollReveal key={slug} delay={i * 80}>
+            {articles.map((article, i) => (
+              <ScrollReveal key={article.path} delay={i * 80}>
                 <Link
-                  href={`/insights/${slug}` as `/insights/${string}`}
+                  href={article.path as `/insights/${string}`}
                   className="block group bg-white rounded-lg overflow-hidden border border-navy/10 card-lift h-full"
                 >
                   {/* Article Card Thumbnail */}
                   <div className="relative aspect-[16/9] w-full overflow-hidden">
                     <Image
-                      src={insights[slug].image}
-                      alt={t(`articles.${slug}.imageAlt`)}
+                      src={article.image}
+                      alt={article.imageAlt}
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-200"
@@ -57,26 +71,26 @@ export function InsightsContent() {
                   {/* Article Card Header */}
                   <div className="bg-navy/[0.03] px-8 pt-8 pb-6 border-b border-navy/10">
                     <div className="flex items-center gap-3 mb-4">
-                      <span className={`text-xs px-2.5 py-1 rounded-full border font-medium uppercase tracking-label ${categoryColors[t(`articles.${slug}.category`)] || 'bg-gold/10 text-gold border-gold/20'}`}>
-                        {t(`articles.${slug}.categoryLabel`)}
+                      <span className={`text-xs px-2.5 py-1 rounded-full border font-medium uppercase tracking-label ${categoryColors[article.category] || 'bg-gold/10 text-gold border-gold/20'}`}>
+                        {article.categoryLabel}
                       </span>
                       <span className="text-xs text-charcoal/65">
-                        {t(`articles.${slug}.readTime`)}
+                        {article.readTime}
                       </span>
                     </div>
                     <h2 className="font-serif text-xl sm:text-2xl text-navy font-semibold group-hover:text-gold transition-colors duration-200 leading-snug">
-                      {t(`articles.${slug}.title`)}
+                      {article.title}
                     </h2>
                   </div>
 
                   {/* Article Card Body */}
                   <div className="px-8 py-6">
                     <p className="text-sm text-charcoal/80 leading-relaxed mb-4">
-                      {t(`articles.${slug}.excerpt`)}
+                      {article.excerpt}
                     </p>
                     <div className="flex items-center justify-between">
                       <span className="text-xs text-charcoal/65">
-                        {t(`articles.${slug}.date`)}
+                        {article.dateLabel}
                       </span>
                       <span className="text-xs text-gold font-medium tracking-label uppercase group-hover:translate-x-1 transition-transform duration-200 flex items-center gap-1">
                         {t('readMore')}
