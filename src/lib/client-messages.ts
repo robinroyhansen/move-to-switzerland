@@ -6,7 +6,7 @@ export function getClientMessages(messages: AbstractIntlMessages): AbstractIntlM
   const selected: AbstractIntlMessages = {};
   const paths = [
     'nav', 'footer', 'swissArrivalNav', 'swissArrivalFooter', 'cookieConsent',
-    'cta.consultation', 'about.offices', 'growth.checklist', 'growth.cookieSettings',
+    'conversionCopy.cta.privateAssessment', 'about.offices', 'growth.checklist', 'growth.cookieSettings',
   ];
 
   function read(path: string): string | AbstractIntlMessages | undefined {

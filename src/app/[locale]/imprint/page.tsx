@@ -29,8 +29,8 @@ export default async function ImprintPage({ params }: { params: Promise<{ locale
 
       <section className="py-24 bg-cream">
         <div className="max-w-3xl mx-auto px-4">
-          <div className="bg-white rounded-lg p-8 sm:p-12 shadow-sm border border-navy/[0.04]">
-            <div className="space-y-10 text-charcoal/60">
+          <div className="bg-white rounded-lg p-8 sm:p-12 shadow-sm border border-navy/10">
+            <div className="space-y-10 text-charcoal/80">
               <div>
                 <h2 className="font-serif text-lg text-navy font-semibold mb-3">
                   {t('imprint.company')}
@@ -57,7 +57,7 @@ export default async function ImprintPage({ params }: { params: Promise<{ locale
                 <p className="text-sm font-light">{copy.imprint.contactText}</p>
                 <Link
                   href="/contact"
-                  className="mt-4 inline-flex rounded-full border border-gold/35 px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-gold transition-colors hover:bg-gold hover:text-navy"
+                  className="btn btn-sm btn-outline mt-4 text-navy"
                 >
                   {t('nav.contact')}
                 </Link>

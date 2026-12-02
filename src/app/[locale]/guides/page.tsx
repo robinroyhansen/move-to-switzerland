@@ -8,8 +8,8 @@ import { PracticalResources } from '@/components/PracticalResources';
 import { guideIndex } from '@/lib/relocation-guides';
 
 const url = 'https://move-to-switzerland.com/en/guides';
-const title = 'Swiss Relocation Guides: Cantons, Comparisons & Family';
-const description = 'Explore Swiss canton guides, municipality comparisons, school choices and your first month. Practical relocation planning with official local references.';
+const title = 'Swiss Relocation Guides: Routes, Cantons & Family Life';
+const description = 'How to move to Switzerland, residence routes, canton guides, municipality comparisons, schools and your first month, with official references.';
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   if ((await params).locale !== 'en') return { robots: { index: false, follow: false } };
   return { title, description, alternates: { canonical: url, languages: { en: url } }, openGraph: { title, description, url, type: 'website', locale: 'en', images: ['/images/swiss-architecture.jpg'] } };
@@ -25,25 +25,26 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
         <div>
           <p className="text-sm font-semibold text-gold">The relocation guide library</p>
           <h1 className="mt-5 font-serif text-5xl font-semibold leading-[1.08] text-text-light sm:text-6xl">Find the place.<br />Plan the everyday.</h1>
-          <p className="mt-7 max-w-xl text-lg leading-8 text-text-light/85">Compare cantons and communities, work through school choices and prepare the practical details of your move.</p>
-          <nav aria-label="Browse guide topics" className="mt-8 flex flex-wrap gap-x-6 gap-y-4 text-sm text-text-light">
-            <a className="underline decoration-gold underline-offset-4" href="#directory-cantons">Cantons</a>
-            <a className="underline decoration-gold underline-offset-4" href="#directory-comparisons">Local comparisons</a>
-            <a className="underline decoration-gold underline-offset-4" href="#directory-planning">Family and arrival</a>
+          <p className="mt-7 max-w-xl text-lg leading-8 text-text-light/80">Work out how you can move, compare cantons and communities, weigh school choices and prepare the practical details.</p>
+          <nav aria-label="Browse guide topics" className="mt-6 flex flex-wrap gap-x-6 text-sm text-text-light">
+            <a className="inline-flex min-h-11 items-center underline decoration-gold underline-offset-4" href="#directory-routes">Routes and residence</a>
+            <a className="inline-flex min-h-11 items-center underline decoration-gold underline-offset-4" href="#directory-cantons">Cantons</a>
+            <a className="inline-flex min-h-11 items-center underline decoration-gold underline-offset-4" href="#directory-comparisons">Local comparisons</a>
+            <a className="inline-flex min-h-11 items-center underline decoration-gold underline-offset-4" href="#directory-planning">Family and arrival</a>
           </nav>
         </div>
-        <div className="relative aspect-[4/3] overflow-hidden rounded-sm">
+        <div className="relative aspect-[4/3] overflow-hidden rounded-lg">
           <Image src="/images/swiss-architecture.jpg" alt="Sunlit façades with shutters and flower boxes along a cobbled street" fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" priority />
         </div>
       </div>
     </section>
     <div className="mx-auto max-w-5xl px-5 py-14 sm:px-8 sm:py-20"><GuideDirectory />
-      <section className="mt-16 border-t border-navy/15 pt-10" aria-labelledby="departure-guides">
+      <section className="mt-16 border-t border-navy/10 pt-10" aria-labelledby="departure-guides">
         <h2 id="departure-guides" className="font-serif text-3xl font-semibold text-navy">Prepare the departure country, too.</h2>
-        <p className="mt-4 max-w-2xl text-base leading-8 text-charcoal/75">Country-specific preparation belongs alongside the Swiss plan. These existing guides include document preparation and questions for your advisers.</p>
-        <ul className="mt-6 flex flex-wrap gap-x-7 gap-y-4 text-navy">{[['from-uk', 'Moving from the UK'], ['from-usa', 'Moving from the USA'], ['from-uae', 'Moving from the UAE']].map(([slug, label]) => <li key={slug}><Link href={`/en/relocation/${slug}`} className="inline-block min-h-11 underline decoration-gold/70 underline-offset-4">{label}</Link></li>)}</ul>
+        <p className="mt-4 max-w-2xl text-base leading-8 text-charcoal/80">Country-specific preparation belongs alongside the Swiss plan. These existing guides include document preparation and questions for your advisers.</p>
+        <ul className="mt-6 flex flex-wrap gap-x-7 gap-y-4 text-navy">{[['from-uk', 'Moving from the UK'], ['from-usa', 'Moving from the USA'], ['from-uae', 'Moving from the UAE']].map(([slug, label]) => <li key={slug}><Link href={`/en/relocation/${slug}`} className="inline-block min-h-11 underline decoration-gold/60 underline-offset-4">{label}</Link></li>)}</ul>
       </section>
-      <p className="mt-9 max-w-3xl text-sm leading-7 text-charcoal/70">Prepared by <Link href="/en/about" className="text-navy underline underline-offset-4">Move to Switzerland</Link>, helping hundreds of people move since 2012. Our offices are in Zurich, Zug and Schwyz. Guides to other cantons provide planning information and do not indicate additional office locations. This new collection is available in English.</p>
+      <p className="mt-9 max-w-3xl text-sm leading-7 text-charcoal/80">Prepared by <Link href="/en/about" className="text-navy underline underline-offset-4">Move to Switzerland</Link>, helping hundreds of people move since 2012. Our offices are in Zurich, Zug and Schwyz. Guides to other cantons provide planning information and do not indicate additional office locations. This new collection is available in English.</p>
     </div>
     <PracticalResources exclude="/guides" />
   </>;

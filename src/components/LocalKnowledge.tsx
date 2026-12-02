@@ -10,7 +10,7 @@ const sources = {
   school: 'https://www.stadt-zuerich.ch/schulen',
   letzi: 'https://www.stadt-zuerich.ch/de/bildung/volksschule/schulorganisation/schulkreise/letzi/schulbetrieb.html',
 };
-const linkClass = 'text-navy underline underline-offset-4 hover:text-gold-dark';
+const linkClass = 'text-navy underline underline-offset-4 hover:text-gold';
 const headingClass = 'mt-8 font-serif text-2xl font-semibold leading-snug text-navy';
 
 function Source({ id, children }: { id: keyof typeof sources; children: React.ReactNode }) {
@@ -19,9 +19,9 @@ function Source({ id, children }: { id: keyof typeof sources; children: React.Re
 
 export function LocalKnowledge({ topic = 'cantons' }: { topic?: string }) {
   return (
-    <section id="local-planning" className="my-12 border-t border-navy/15 pt-10 text-base leading-8 text-charcoal/80" aria-labelledby="local-planning-heading">
+    <section id="local-planning" className="my-12 border-t border-navy/10 pt-10 text-base leading-8 text-charcoal/80" aria-labelledby="local-planning-heading">
       {topic === 'cantons' ? <>
-        <p className="text-xs font-semibold uppercase tracking-[0.15em] text-charcoal/65">Zurich, Zug and Schwyz in practice</p>
+        <p className="text-xs font-semibold uppercase tracking-label text-charcoal/80">Zurich, Zug and Schwyz in practice</p>
         <h2 id="local-planning-heading" className="mt-4 font-serif text-3xl font-semibold leading-tight text-navy sm:text-4xl">Choose a municipality, then plan your move.</h2>
         <p className="mt-5">A canton comparison is a starting point. Your actual address determines which local office you deal with and which daily journeys you make. Narrow your search to two or three municipalities, then test each against your residence route, household budget and family routine.</p>
         <h3 className={headingClass}>Zurich: distinguish the city from the canton</h3>
@@ -62,7 +62,7 @@ export function LocalKnowledge({ topic = 'cantons' }: { topic?: string }) {
         <p className="mt-4">Before booking movers, agree which decisions are still conditional on your residence application or housing contract. Keep a fallback arrival date and review the cancellation terms of temporary accommodation. Our free checklist turns these dependencies into tasks you can track.</p>
       </>}
       <p className="mt-6 text-sm"><Link href="/en/relocation-budget" className={linkClass}>Build your budget</Link> · <Link href="/en/renting-in-switzerland" className={linkClass}>Prepare your rental application</Link> · <Link href="/en/cantons#local-planning" className={linkClass}>Compare local planning considerations</Link> · <Link href="/en/relocation-checklist" className={linkClass}>Use the relocation checklist</Link></p>
-      <p className="mt-5 text-xs leading-6 text-charcoal/65">Local guidance checked 10 September 2026. Official procedures can change; confirm the instructions for your nationality, address and move type before applying. Planning questions are our suggested preparation framework.</p>
+      <p className="mt-5 text-xs leading-6 text-charcoal/80">Local guidance checked 10 September 2026. Official procedures can change; confirm the instructions for your nationality, address and move type before applying. Planning questions are our suggested preparation framework.</p>
     </section>
   );
 }

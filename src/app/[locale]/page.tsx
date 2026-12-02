@@ -37,19 +37,24 @@ export default async function HomePage({ params }: Props) {
         quizCopy={copy.quiz}
         relocationPaths={relocationPaths}
       />
-      <section className="bg-cream px-4 sm:px-6" style={{ paddingBlock: 'clamp(2.5rem, 6vw, 5rem)' }}>
-        <div className="mx-auto max-w-3xl">
-          <h2 className="font-serif text-3xl font-semibold text-navy">{advisory.labels[7]}</h2>
-          <div className="mt-6">
-            {faqItems.map(({ question, answer }) => (
-              <details key={question} className="border-b border-navy/10 py-4">
-                <summary className="cursor-pointer text-base font-medium leading-relaxed text-navy">{question}</summary>
-                <p className="mt-4 max-w-[72ch] text-base leading-relaxed text-charcoal/75">{answer}</p>
-              </details>
-            ))}
+      <section className="bg-cream" style={{ paddingBlock: 'clamp(2.5rem, 6vw, 5rem)' }}>
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-x-16 gap-y-6 lg:grid-cols-[0.75fr_1.25fr]">
+            <h2 className="luxury-heading font-serif text-3xl font-semibold text-navy sm:text-4xl">{advisory.labels[7]}</h2>
+            <div>
+              {faqItems.map(({ question, answer }) => (
+                <details key={question} className="border-b border-navy/10 first:border-t">
+                  <summary className="py-4 text-base font-medium leading-relaxed text-navy">{question}</summary>
+                  <p className="max-w-[72ch] pb-5 text-base leading-relaxed text-charcoal/80">{answer}</p>
+                </details>
+              ))}
+            </div>
           </div>
-          <SourceNotes copy={advisory} locale={locale} sources={['tax', 'tax2026', 'taxComparison', 'eu', 'work', 'property', 'aml']} />
-          <PlanningLinks locale={locale} guides={['swiss-lump-sum-taxation-guide', 'swiss-residency-permits-guide']} />
+          {/* References sit side by side so they inform without lengthening the page. */}
+          <div className="grid gap-x-16 lg:grid-cols-[0.75fr_1.25fr]">
+            <SourceNotes copy={advisory} locale={locale} sources={['tax', 'tax2026', 'taxComparison', 'eu', 'work', 'property', 'aml']} />
+            <PlanningLinks locale={locale} guides={['swiss-lump-sum-taxation-guide', 'swiss-residency-permits-guide']} />
+          </div>
         </div>
       </section>
       <ConsultationCta />

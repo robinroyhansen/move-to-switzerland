@@ -46,38 +46,38 @@ export function Footer() {
       ];
 
   return (
-    <footer className="bg-navy-dark text-text-light/60">
+    <footer className="bg-navy-dark text-text-light/65">
       {/* Gold divider */}
       <div className="gold-divider" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 sm:gap-12 lg:gap-16">
           {/* Brand */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-2.5 mb-5">
-              <div className="w-7 h-7 rounded-full border border-gold/30 flex items-center justify-center">
+              <div className="w-7 h-7 rounded-full border border-gold/40 flex items-center justify-center">
                 <span className="text-gold font-serif text-xs font-bold">{brandInitial}</span>
               </div>
               <h3 className="text-gold font-serif text-xl font-semibold tracking-wide">
                 {brandName}
               </h3>
             </div>
-            <p className="text-sm leading-relaxed text-text-light/72">
+            <p className="text-sm leading-relaxed text-text-light/80">
               {isSwissArrival ? swissFooterT('tagline') : t('footer.tagline')}
             </p>
           </div>
 
           {/* Navigation */}
           <div>
-            <h4 className="text-text-light/80 text-xs uppercase tracking-[0.25em] font-medium mb-6">
+            <h4 className="mb-3 text-xs font-medium uppercase tracking-label text-text-light/65 sm:mb-4">
               {t('footer.navigation')}
             </h4>
-            <ul className="space-y-3.5">
+            <ul className="grid grid-cols-2 gap-x-6 sm:grid-cols-1 lg:gap-y-1">
               {navigationItems.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="inline-flex min-h-11 items-center text-sm text-text-light/68 hover:text-gold transition-colors duration-300"
+                    className="inline-flex min-h-11 items-center text-sm text-text-light/80 transition-colors duration-200 hover:text-gold lg:min-h-0 lg:py-1.5"
                   >
                     {item.label}
                   </Link>
@@ -88,14 +88,14 @@ export function Footer() {
 
           {/* Legal */}
           <div>
-            <h4 className="text-text-light/80 text-xs uppercase tracking-[0.25em] font-medium mb-6">
+            <h4 className="mb-3 text-xs font-medium uppercase tracking-label text-text-light/65 sm:mb-4">
               {t('footer.legal')}
             </h4>
-            <ul className="space-y-3.5">
+            <ul className="grid grid-cols-2 gap-x-6 sm:grid-cols-1 lg:gap-y-1">
               <li>
                 <Link
                   href="/privacy"
-                  className="inline-flex min-h-11 items-center text-sm text-text-light/68 hover:text-gold transition-colors duration-300"
+                  className="inline-flex min-h-11 items-center text-sm text-text-light/80 transition-colors duration-200 hover:text-gold lg:min-h-0 lg:py-1.5"
                 >
                   {t('nav.privacy')}
                 </Link>
@@ -103,7 +103,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/imprint"
-                  className="inline-flex min-h-11 items-center text-sm text-text-light/68 hover:text-gold transition-colors duration-300"
+                  className="inline-flex min-h-11 items-center text-sm text-text-light/80 transition-colors duration-200 hover:text-gold lg:min-h-0 lg:py-1.5"
                 >
                   {t('nav.imprint')}
                 </Link>
@@ -113,13 +113,13 @@ export function Footer() {
 
           {/* Languages */}
           <div>
-            <h4 className="text-text-light/80 text-xs font-medium mb-6">
+            <h4 className="mb-3 text-xs font-medium uppercase tracking-label text-text-light/65 sm:mb-4">
               {t('footer.languages')}
             </h4>
             <div className="space-y-4">
               {languageGroups.map((group) => (
                 <div key={group.key}>
-                  <p className="mb-2 text-[0.72rem] font-medium leading-snug text-text-light/45">
+                  <p className="mb-2 text-xs font-medium leading-snug text-text-light/65">
                     {t(`footer.languageGroups.${group.key}`)}
                   </p>
                   <div className="flex flex-wrap gap-2">
@@ -128,10 +128,10 @@ export function Footer() {
                         key={code}
                         href={isEnglishResource(pathname) && code !== 'en' ? '/' : pathname}
                         locale={code}
-                        className={`inline-flex min-h-11 max-w-full items-center rounded-full border px-3 py-1.5 text-xs leading-snug transition-all duration-300 ${
+                        className={`inline-flex min-h-11 max-w-full items-center rounded-full border px-3 py-1.5 text-xs leading-snug transition-all duration-200 ${
                           locale === code
                             ? 'border-gold text-gold bg-gold/5'
-                            : 'border-text-light/20 text-text-light/68 hover:border-gold/40 hover:text-gold'
+                            : 'border-text-light/20 text-text-light/80 hover:border-gold/40 hover:text-gold'
                         }`}
                       >
                         <span className="min-w-0 truncate">{localeNames[code]}</span>
@@ -147,8 +147,8 @@ export function Footer() {
         {!isSwissArrival && (
           <>
             {/* Trust strip */}
-            <div className="mt-16 mb-12 text-center">
-              <p className="text-xs text-text-light/68 tracking-[0.2em] uppercase">
+            <div className="mt-12 mb-8 text-center sm:mt-16 sm:mb-12">
+              <p className="text-xs leading-loose text-text-light/80 tracking-label uppercase">
                 {t('footer.trustSwissEntity')}
                 <span className="inline-block mx-3 w-1 h-1 rounded-full bg-gold/40 align-middle" />
                 {t('about.offices.zurich')}
@@ -160,8 +160,8 @@ export function Footer() {
             </div>
 
             {/* Regulatory disclaimer */}
-            <div className="border-t border-text-light/5 pt-8 mb-8">
-              <p className="text-[11px] leading-relaxed text-text-light/65 max-w-4xl mx-auto text-center">
+            <div className="border-t border-text-light/10 pt-8 mb-8">
+              <p className="text-xs leading-relaxed text-text-light/80 max-w-4xl mx-auto text-center">
                 {t('footer.disclaimer')}
               </p>
             </div>
@@ -169,11 +169,11 @@ export function Footer() {
         )}
 
         {/* Bottom bar */}
-        {!isSwissArrival && <div className="mb-6 flex flex-wrap items-center justify-center gap-6">
+        {!isSwissArrival && <div className="mb-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-1">
           <NextLink href="/en/relocation-checklist" className="inline-flex min-h-11 items-center text-sm underline underline-offset-4">{t('growth.checklist')}</NextLink>
           <CookieSettingsButton label={t('growth.cookieSettings')} />
         </div>}
-        <div className="border-t border-text-light/5 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <div className="border-t border-text-light/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:gap-4">
           <p className="text-xs text-text-light/65">
             &copy; {new Date().getFullYear()} {brandName}. {isSwissArrival ? swissFooterT('rights') : t('footer.rights')}
           </p>

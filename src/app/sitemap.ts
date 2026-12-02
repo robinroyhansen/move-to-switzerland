@@ -1,5 +1,5 @@
 import editorialRevision from '@/content/editorial-revision.json';
-import guideIndex from '@/content/guides/index.json';
+import { guides } from '@/lib/relocation-guides';
 import { englishResources } from '@/lib/english-resources';
 import type { MetadataRoute } from 'next';
 import { headers } from 'next/headers';
@@ -7,6 +7,7 @@ import { locales, swissArrivalLocales } from '@/i18n/config';
 import { serviceSlugs } from '@/lib/services';
 import { relocationPathSlugs, getRelocationPath } from '@/lib/conversion-copy';
 import { insightSlugs } from '@/content/insights';
+import { englishOnlyInsights } from '@/content/insights/english-only';
 
 const baseUrl = 'https://move-to-switzerland.com';
 const swissArrivalBaseUrl = 'https://swissarrival.com';
@@ -58,9 +59,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const url = `${baseUrl}/en${resource.path}`;
     entries.push({ url, alternates: { languages: { en: url } } });
   }
-  for (const guide of guideIndex) {
-    const url = `${baseUrl}/en/guides/${guide.slug}`;
+  for (const article of englishOnlyInsights) {
+    const url = `${baseUrl}/en${article.path}`;
     entries.push({ url, alternates: { languages: { en: url } } });
+  }
+  for (const guide of guides) {
+    const url = `${baseUrl}/en/guides/${guide.slug}`;
+    entries.push({ url, alternates: { languages: { en: url } }, lastModified: guide.updated ?? guide.date });
   }
   return entries;
 }

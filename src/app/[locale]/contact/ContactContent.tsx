@@ -9,7 +9,7 @@ import type { ContactEnhancementCopy } from '@/lib/contact-enhancement-copy';
 import type { GrowthCopy } from '@/lib/growth-copy';
 
 type Props = { locale: string; copy: ContactCopy; enhanced: ContactEnhancementCopy; growth: GrowthCopy };
-const inputClass = 'mt-2 min-h-12 w-full rounded-sm border border-navy/20 bg-cream/40 px-4 py-3 text-base text-charcoal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold';
+const inputClass = 'mt-2 min-h-12 w-full rounded-lg border border-navy/20 bg-cream/40 px-4 py-3 text-base text-charcoal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold';
 
 export default function ContactContent({ locale, copy, enhanced, growth }: Props) {
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
@@ -107,9 +107,9 @@ export default function ContactContent({ locale, copy, enhanced, growth }: Props
               </select>
               {errors.primaryGoal && <p id="error-primaryGoal" className="mt-2 text-sm text-red-700">{errors.primaryGoal}</p>}
             </div>
-            <details className="border-y border-navy/15 py-4">
-              <summary className="min-h-11 cursor-pointer py-2 text-sm font-medium text-navy">{growth.optional}</summary>
-              <div className="mt-5 space-y-6 pb-3">
+            <details className="border-y border-navy/10">
+              <summary className="py-4 text-sm font-medium text-navy">{growth.optional}</summary>
+              <div className="mt-2 space-y-6 pb-6">
                 {field('country', copy.labels.country, 'text', false, 'country-name')}
                 <div><label htmlFor="contact-timeline" className="text-sm font-medium text-navy">{copy.labels.timeline}</label>
                   <select id="contact-timeline" name="timeline" defaultValue="" className={inputClass}>
@@ -122,16 +122,16 @@ export default function ContactContent({ locale, copy, enhanced, growth }: Props
                 </div>
               </div>
             </details>
-            <p className="text-sm leading-relaxed text-charcoal/75">{copy.noSensitive}</p>
+            <p className="text-sm leading-relaxed text-charcoal/80">{copy.noSensitive}</p>
             <div>
-              <label className="flex cursor-pointer items-start gap-3 text-sm leading-relaxed text-charcoal/85">
+              <label className="flex cursor-pointer items-start gap-3 text-sm leading-relaxed text-charcoal/80">
                 <input name="privacyConsent" type="checkbox" value="yes" required className="mt-1 h-5 w-5 shrink-0 accent-navy" aria-invalid={!!errors.privacyConsent} aria-describedby={errors.privacyConsent ? 'error-privacyConsent' : undefined} />
                 <span>{enhanced.privacy.beforeLink}<Link href="/privacy" className="text-navy underline underline-offset-4">{enhanced.privacy.linkText}</Link>{enhanced.privacy.afterLink}</span>
               </label>
               {errors.privacyConsent && <p id="error-privacyConsent" className="mt-2 text-sm text-red-700">{errors.privacyConsent}</p>}
             </div>
             {errorMessage && <p role="alert" className="text-sm text-red-700">{errorMessage}</p>}
-            <button type="submit" disabled={status === 'sending'} className="min-h-12 w-full rounded-full bg-navy px-6 py-4 text-sm font-semibold text-text-light transition-colors hover:bg-navy-light disabled:opacity-60">{status === 'sending' ? enhanced.status.sending : copy.submit}</button>
+            <button type="submit" disabled={status === 'sending'} className="btn btn-dark w-full">{status === 'sending' ? enhanced.status.sending : copy.submit}</button>
           </form>}
         </div>
         <aside className="space-y-8 text-charcoal/80">
@@ -139,7 +139,7 @@ export default function ContactContent({ locale, copy, enhanced, growth }: Props
             <p className="mt-4 text-sm leading-7">{enhanced.process.intro}</p>
             <ol className="mt-5 list-decimal space-y-3 ps-5 text-sm leading-relaxed">{enhanced.process.steps.map(step => <li key={step}>{step}</li>)}</ol>
           </div>
-          <div className="border-t border-navy/15 pt-6">
+          <div className="border-t border-navy/10 pt-6">
             <p className="font-serif text-xl leading-relaxed text-navy">{growth.experience}</p>
             <p className="mt-3 text-sm leading-relaxed">{growth.consultations}</p>
           </div>

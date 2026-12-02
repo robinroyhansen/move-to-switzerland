@@ -51,6 +51,21 @@ export default function middleware(request: NextRequest) {
   }
 
   const response = intlMiddleware(request);
+
+  // "/" and "/en" were indexed as two pages. When the visitor resolves to the default
+  // language (search crawlers always do), redirect permanently so links to the bare
+  // domain count towards "/en". Other languages keep the temporary, per-visitor redirect.
+  if (request.nextUrl.pathname === '/') {
+    const location = response.headers.get('location');
+    const defaultPath = `/${routing.defaultLocale}`;
+    if (location && new URL(location, request.url).pathname === defaultPath) {
+      const permanent = NextResponse.redirect(new URL(defaultPath, request.url), 308);
+      permanent.headers.set('vary', 'Accept-Language, Cookie');
+      return permanent;
+    }
+    return response;
+  }
+
   setAlternateLinks(response, request.nextUrl.pathname);
   return response;
 }

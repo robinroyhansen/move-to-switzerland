@@ -1,5 +1,533 @@
 [
   {
+    "slug": "how-to-move-to-switzerland",
+    "title": "How to Move to Switzerland: Routes, Permits and First Steps",
+    "description": "How to move to Switzerland as an EU/EFTA, UK, US or other non-EU national: residence routes, permits, the order of decisions and your first weeks.",
+    "category": "routes",
+    "intro": "Moving to Switzerland starts with two facts: your nationality and what you will do here. Those decide which residence route is open to you, and almost every later choice (canton, school, housing, tax advice) depends on that answer. This guide sets out the routes, the order in which to take decisions and what the first weeks involve.",
+    "sections": [
+      {
+        "id": "routes",
+        "title": "Start with nationality and purpose",
+        "paragraphs": [
+          "Switzerland applies two systems. Nationals of EU and EFTA countries benefit from the Agreement on the Free Movement of Persons, which makes it comparatively easy to enter, live and work in Switzerland. The rules are more restrictive for everyone else, known as third-country nationals. Since 1 January 2021 that group includes UK nationals, alongside citizens of the United States, the Gulf states, Singapore and most other countries.",
+          "Within each system, the purpose of your stay matters: employment, self-employment, living here without gainful activity, study or joining a family member. The permit you receive follows from that purpose and from the length of stay. Cantonal migration authorities handle applications, with federal involvement for many third-country cases."
+        ],
+        "table": {
+          "caption": "Residence routes at a glance",
+          "columns": [
+            "Purpose",
+            "EU/EFTA nationals",
+            "Non-EU/EFTA nationals (including UK and US)"
+          ],
+          "rows": [
+            [
+              "Employment",
+              "Register with the cantonal authority; the permit follows the employment contract.",
+              "Admission is limited. A job offer alone does not make you eligible; the employer applies and the authorities decide."
+            ],
+            [
+              "Self-employment or your own company",
+              "Possible under free movement; you show that the activity is genuine.",
+              "Assessed individually. Incorporating a company does not by itself give you the right to live or work here."
+            ],
+            [
+              "No gainful activity",
+              "Possible with sufficient financial resources and adequate health and accident insurance.",
+              "Apply to the cantonal authority before you arrive. Further conditions apply and the decision is discretionary."
+            ],
+            [
+              "Family",
+              "Qualifying family members can usually accompany or join you.",
+              "Rules depend on the sponsor’s permit and can include deadlines, housing and financial requirements."
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "title": "ch.ch: Permits for living in Switzerland",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/permits-for-living-in-switzerland/"
+          },
+          {
+            "title": "SEM: free movement of persons FAQ",
+            "url": "https://www.sem.admin.ch/sem/en/home/themen/fza_schweiz-eu-efta/eu-efta_buerger_schweiz/faq.html"
+          },
+          {
+            "title": "SEM: work and residence FAQ",
+            "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html"
+          },
+          {
+            "title": "SEM: FAQ for UK nationals",
+            "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/uk/faq.html"
+          }
+        ]
+      },
+      {
+        "id": "eu-efta",
+        "title": "Moving as an EU or EFTA national",
+        "paragraphs": [
+          "You can stay in Switzerland for up to 90 days within a six-month period without a permit. For a longer stay you register with the cantonal authority for the place where you will live, on the basis of your work, self-employment or sufficient means.",
+          "If you are not going to work, you need sufficient financial resources so that you do not depend on social assistance, and adequate health and accident insurance. The EU/EFTA residence permit for people without gainful employment is valid for five years and is extended if you continue to meet the conditions. Bring the documents your canton asks for; processing times are local, not a national guarantee."
+        ],
+        "sources": [
+          {
+            "title": "ch.ch: Living in Switzerland without gainful employment",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/living-in-switzerland-without-gainful-employment/"
+          },
+          {
+            "title": "SEM: free movement of persons FAQ",
+            "url": "https://www.sem.admin.ch/sem/en/home/themen/fza_schweiz-eu-efta/eu-efta_buerger_schweiz/faq.html"
+          }
+        ]
+      },
+      {
+        "id": "non-eu",
+        "title": "Moving from the UK, the US or another non-EU country",
+        "paragraphs": [
+          "For employment, the Swiss employer normally starts the process. The State Secretariat for Migration is clear that a job offer on its own does not make a non-EU/EFTA national eligible for a work permit. Confirm who files what, and do not fix a first working day until the position is understood.",
+          "If you do not intend to work in Switzerland, you must apply for a residence permit from the cantonal authority before you arrive and, depending on your nationality, obtain a visa from the Swiss representation where you live. You need sufficient financial resources and adequate health and accident insurance. Federal law sets further conditions for retirees, including a minimum age and personal ties to Switzerland. Visitors who do not need a visa and are not working can stay for up to three months without a permit, which is useful for scouting visits and not a substitute for a residence decision.",
+          "Founders and business owners are assessed on the planned activity: what the business will do in Switzerland, how it is financed and what it contributes. Wealth, a property purchase or a company registration does not replace a legal basis for residence. Our separate guide explains why there is no Swiss “golden visa”."
+        ],
+        "sources": [
+          {
+            "title": "ch.ch: Living in Switzerland without gainful employment",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/living-in-switzerland-without-gainful-employment/"
+          },
+          {
+            "title": "SEM: work and residence FAQ",
+            "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html"
+          },
+          {
+            "title": "SEM: FAQ for UK nationals",
+            "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/uk/faq.html"
+          }
+        ]
+      },
+      {
+        "id": "order",
+        "title": "Take the decisions in the right order",
+        "paragraphs": [
+          "Most avoidable problems come from committing to a home, a school or a transaction before the residence position is clear. A sequence that works for most households:"
+        ],
+        "points": [
+          "Establish the residence basis for each family member, including a spouse who will keep working remotely.",
+          "Take tax advice in both countries before you move, while planning options are still open.",
+          "Shortlist municipalities, not only cantons: tax, schools and commuting change by address.",
+          "Confirm school places or public-school placement before narrowing the housing search.",
+          "Secure accommodation and the evidence of it that registration and customs will ask for.",
+          "Prepare banking early and keep a working payment method while accounts are opened.",
+          "Fix the moving date last, once permits, school start and housing line up."
+        ]
+      },
+      {
+        "id": "belongings",
+        "title": "Bring your belongings without paying duty",
+        "paragraphs": [
+          "People who transfer their residence to Switzerland can usually import household goods, personal belongings and vehicles free of customs duties, provided they have used them personally for at least six months and continue to use them afterwards. You present an inventory, the customs form, identity documents and proof of the move, such as a residence permit, employment contract or lease.",
+          "You have two years from the date you transfer your residence to bring belongings in, so a staged move is possible. If a removal company handles the shipment, give it the documents in advance and agree who deals with customs clearance."
+        ],
+        "sources": [
+          {
+            "title": "ch.ch: Moving to Switzerland and importing belongings",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/living-in-switzerland/moving-to-switzerland/"
+          }
+        ]
+      },
+      {
+        "id": "first-weeks",
+        "title": "What the first weeks involve",
+        "paragraphs": [
+          "After arrival you register with the municipality where you live. Deadlines are set locally and can be short; some municipalities state eight days. Registration is also the starting point for permits, schooling and many contracts.",
+          "Anyone who takes up residence in Switzerland must arrange health insurance; the Federal Office of Public Health explains the requirement and the deadline. Bank onboarding, school start, utilities and a local address for official post follow in the same period. Our 30-day arrival guide puts these tasks in order."
+        ],
+        "sources": [
+          {
+            "title": "FOPH: Health insurance for residents",
+            "url": "https://www.bag.admin.ch/en/health-insurance-requirement-to-obtain-insurance-for-persons-resident-in-switzerland"
+          },
+          {
+            "title": "ch.ch: Permits for living in Switzerland",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/permits-for-living-in-switzerland/"
+          }
+        ]
+      },
+      {
+        "id": "long-term",
+        "title": "Settlement and citizenship come later",
+        "paragraphs": [
+          "A residence permit is not permanent status. A settlement permit (C permit) may be granted after five or ten years, depending on nationality, applicable agreements and integration. Ordinary naturalisation is open to C permit holders who have lived in Switzerland for at least ten years, including three of the five years before applying, and who meet cantonal and communal residence rules and integration requirements.",
+          "Plan the move on the basis of the permit you can obtain now. Treat settlement and citizenship as later, separate decisions."
+        ],
+        "sources": [
+          {
+            "title": "ch.ch: Naturalisation",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/naturalisation/"
+          },
+          {
+            "title": "SEM: How do I become a Swiss citizen?",
+            "url": "https://www.sem.admin.ch/sem/en/home/integration-einbuergerung/schweizer-werden.html"
+          }
+        ]
+      },
+      {
+        "id": "help",
+        "title": "When advice changes the outcome",
+        "paragraphs": [
+          "A straightforward employment move by an EU national may need little more than a checklist. Advice matters when several things have to be decided together: a non-EU residence route, a business or shareholding, a tax position that changes on arrival, children mid-way through a school programme, or a property purchase. In those cases the order of steps is the plan.",
+          "We coordinate residence, tax advice, banking preparation, schools and housing for entrepreneurs, private clients and families, working with your existing advisers. Licensed specialists give the legal and tax advice; the authorities, schools and banks make their own decisions."
+        ]
+      }
+    ],
+    "related": [
+      "switzerland-golden-visa-residence-by-investment",
+      "first-30-days-in-switzerland",
+      "switzerland-vs-singapore-hnw-relocation"
+    ],
+    "date": "2026-11-11"
+  },
+  {
+    "slug": "switzerland-golden-visa-residence-by-investment",
+    "title": "Switzerland Golden Visa? Residence by Investment Explained",
+    "description": "Switzerland has no formal golden visa. See how residence without employment, lump-sum taxation and founder routes work, and why citizenship cannot be bought.",
+    "category": "routes",
+    "intro": "Switzerland does not sell residence. There is no programme that grants a permit in exchange for a fixed investment, a donation or a property purchase. What people call the Swiss “golden visa” is a combination of ordinary residence law and, for some, a special tax basis. Understanding the difference protects you from paying for a route that does not exist.",
+    "sections": [
+      {
+        "id": "short-answer",
+        "title": "The short answer",
+        "paragraphs": [
+          "No Swiss law offers residence in return for a set sum. Wealth, a property purchase, a company incorporation or a tax ruling does not by itself confer a residence permit. Every applicant needs a legal basis for residence, and the cantonal authority, with federal approval where required, decides each case.",
+          "Wealthy families do move to Switzerland every year. They do so through one of the routes below, chosen according to nationality and what each family member will do in the country."
+        ],
+        "table": {
+          "caption": "What people mean by a Swiss golden visa",
+          "columns": [
+            "Route",
+            "Who it suits",
+            "What it is not"
+          ],
+          "rows": [
+            [
+              "Residence without gainful activity (EU/EFTA)",
+              "EU and EFTA nationals with sufficient means and insurance",
+              "An investment scheme: no minimum investment is involved"
+            ],
+            [
+              "Residence without gainful activity (third countries)",
+              "Non-EU nationals who meet federal conditions, including retirees",
+              "An entitlement: the canton decides at its discretion"
+            ],
+            [
+              "Admission in the public interest",
+              "Non-EU nationals whose residence is of substantial fiscal interest to a canton",
+              "A published price list: figures quoted online are not statutory thresholds"
+            ],
+            [
+              "Entrepreneur route",
+              "Founders whose business benefits the Swiss economy",
+              "A permit for registering a company"
+            ],
+            [
+              "Expenditure-based (lump-sum) taxation",
+              "Qualifying foreign nationals who do not work in Switzerland",
+              "A residence permit: it is a way of calculating tax"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "title": "ch.ch: Permits for living in Switzerland",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/permits-for-living-in-switzerland/"
+          },
+          {
+            "title": "ch.ch: Living in Switzerland without gainful employment",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/living-in-switzerland-without-gainful-employment/"
+          }
+        ]
+      },
+      {
+        "id": "eu-efta",
+        "title": "EU and EFTA nationals do not need an investor route",
+        "paragraphs": [
+          "If you hold the nationality of an EU or EFTA state, free movement already gives you a route. You can take up residence without gainful employment if you have sufficient financial resources to support yourself and adequate health and accident insurance. You register with the cantonal authority, and the permit is valid for five years and extended if the conditions are still met.",
+          "For these families the real questions are tax, canton and timing, not immigration. That includes holders of a second EU passport: the nationality you rely on must be genuine and documented, and every family member needs their own basis."
+        ],
+        "sources": [
+          {
+            "title": "ch.ch: Living in Switzerland without gainful employment",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/living-in-switzerland-without-gainful-employment/"
+          },
+          {
+            "title": "SEM: free movement of persons FAQ",
+            "url": "https://www.sem.admin.ch/sem/en/home/themen/fza_schweiz-eu-efta/eu-efta_buerger_schweiz/faq.html"
+          }
+        ]
+      },
+      {
+        "id": "third-country",
+        "title": "Non-EU nationals: the routes that exist",
+        "paragraphs": [
+          "Third-country nationals who want to live in Switzerland without working must apply to the cantonal migration authority before arriving, and may need a visa. Sufficient financial resources and adequate insurance are required. Federal law adds conditions for retirees, including a minimum age and personal ties to Switzerland.",
+          "Federal law also allows exceptions to the ordinary admission requirements where important public interests are at stake. Cantons can use this for individuals whose residence represents a substantial fiscal interest. This is the arrangement usually marketed abroad as a golden visa. It is discretionary and case by case. It normally goes together with an agreed tax position, and it is not offered in every canton or on identical terms. Ask for the canton’s current practice in writing before relying on any figure you have read.",
+          "UK nationals have been third-country nationals since 1 January 2021 and follow these rules unless they hold acquired rights from earlier residence."
+        ],
+        "sources": [
+          {
+            "title": "ch.ch: Living in Switzerland without gainful employment",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/living-in-switzerland-without-gainful-employment/"
+          },
+          {
+            "title": "SEM: work and residence FAQ",
+            "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html"
+          },
+          {
+            "title": "SEM: FAQ for UK nationals",
+            "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/uk/faq.html"
+          }
+        ]
+      },
+      {
+        "id": "lump-sum",
+        "title": "Lump-sum taxation is a tax basis, not a permit",
+        "paragraphs": [
+          "Expenditure-based taxation lets qualifying foreign nationals be taxed on their worldwide living expenses instead of their income and wealth. It is available to people who become Swiss tax resident for the first time or after at least ten years abroad and who do not undertake gainful activity in Switzerland. Spouses living together must both meet the conditions.",
+          "For tax year 2026 the federal minimum assessment base is CHF 435,000. That is the base on which tax is calculated, not the tax payable, and statutory housing-based minimums and a control calculation also apply. Cantons set their own rules, and Zürich, Schaffhausen, Appenzell Ausserrhoden, Basel-Landschaft and Basel-Stadt have abolished the regime at cantonal level.",
+          "Because the tax arrangement and the residence permit are separate decisions by different authorities, plan them together and do not treat approval of one as approval of the other."
+        ],
+        "sources": [
+          {
+            "title": "EFD: Expenditure-based taxation",
+            "url": "https://www.efd.admin.ch/de/besteuerung-aufwand"
+          },
+          {
+            "title": "ESTV: Federal tax thresholds for 2026 (PDF)",
+            "url": "https://www.estv.admin.ch/dam/de/sd-web/vFK3ntWLQ4s4/2-215-D-2025-d.pdf"
+          }
+        ]
+      },
+      {
+        "id": "founders",
+        "title": "Founders: a company is not a permit",
+        "paragraphs": [
+          "A third-country entrepreneur can be admitted where the business serves Switzerland’s economic interests. The authority will want to understand the activity, financing, qualifications and expected contribution, such as jobs or investment. Incorporating a Swiss company, or buying one, does not decide the application.",
+          "Describe what you will do in Switzerland before forming the company. A founder who will manage a business here needs a route that permits gainful activity, which also rules out lump-sum taxation."
+        ],
+        "sources": [
+          {
+            "title": "SEM: work and residence FAQ",
+            "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html"
+          }
+        ]
+      },
+      {
+        "id": "property",
+        "title": "Buying property does not create residence",
+        "paragraphs": [
+          "Property and residence are linked the other way round from most investor schemes. The Lex Koller rules restrict purchases of Swiss residential property by persons abroad, and what you may buy depends on your nationality, permit and actual domicile. A purchase does not give you the right to live in Switzerland; in most cases you settle the residence position first."
+        ],
+        "sources": [
+          {
+            "title": "Federal Office of Justice: Lex Koller",
+            "url": "https://www.bj.admin.ch/de/grundstueckerwerb-durch-personen-im-ausland"
+          }
+        ]
+      },
+      {
+        "id": "citizenship",
+        "title": "Citizenship cannot be bought",
+        "paragraphs": [
+          "There is no citizenship-by-investment programme. Ordinary naturalisation is open to holders of a settlement permit who have lived in Switzerland for at least ten years, including three of the five years before the application, and who are integrated and meet cantonal and communal residence requirements. Years spent in Switzerland between the ages of 8 and 18 count double, with a minimum of six years of actual residence.",
+          "Switzerland recognises dual nationality, so you do not have to give up your existing citizenship on the Swiss side. Check the rules of your country of origin."
+        ],
+        "sources": [
+          {
+            "title": "ch.ch: Naturalisation",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/naturalisation/"
+          },
+          {
+            "title": "SEM: How do I become a Swiss citizen?",
+            "url": "https://www.sem.admin.ch/sem/en/home/integration-einbuergerung/schweizer-werden.html"
+          }
+        ]
+      },
+      {
+        "id": "questions",
+        "title": "Questions to settle before you commit",
+        "paragraphs": [
+          "Before paying for an application or signing a lease, you should be able to answer these in writing:"
+        ],
+        "points": [
+          "Which nationality is each family member relying on, and what will each person do in Switzerland?",
+          "Which authority decides the residence application, and is federal approval needed?",
+          "Is any tax arrangement confirmed by the cantonal tax office, and what assumptions does it rest on?",
+          "What happens to the permit if you start working, sell a business or spend less time in Switzerland?",
+          "Who is advising on tax in your current country, and have the two sets of advice been compared?"
+        ]
+      }
+    ],
+    "related": [
+      "how-to-move-to-switzerland",
+      "switzerland-vs-singapore-hnw-relocation",
+      "relocation-service-costs"
+    ],
+    "date": "2026-11-11"
+  },
+  {
+    "slug": "switzerland-vs-singapore-hnw-relocation",
+    "title": "Switzerland or Singapore? What HNW Families Should Compare",
+    "description": "Relocating to Switzerland or Singapore: compare residence routes, tax basis, family life, schooling, banking and the questions to settle with advisers first.",
+    "category": "routes",
+    "intro": "Switzerland and Singapore appear on the same shortlist for good reasons: stable institutions, strong private banking and a high standard of daily life. They differ in how you obtain the right to live there, how you are taxed, and what family life looks like in practice. High-net-worth clients should compare two specific plans, one for each country, instead of two reputations.",
+    "sections": [
+      {
+        "id": "what-to-consider",
+        "title": "What HNW clients should consider first",
+        "paragraphs": [
+          "Five questions decide most cases: on what legal basis can each family member live there; how will income, wealth and any business be taxed; where will the children be educated and in which language; how far is the new base from the people and businesses you remain tied to; and how permanent do you want the move to be.",
+          "Answer them for your household before comparing headline tax rates. A location that is efficient on paper can fail on a school place, a time zone or a residence condition you cannot meet."
+        ],
+        "table": {
+          "caption": "Questions to put to advisers in each country",
+          "columns": [
+            "Decision",
+            "Switzerland",
+            "Singapore"
+          ],
+          "rows": [
+            [
+              "Right to live there",
+              "Which route applies to my nationality: free movement, employment, a founder case or residence without gainful activity?",
+              "Would I hold a work pass, or qualify for permanent residence, for example through the Global Investor Programme?"
+            ],
+            [
+              "Tax basis",
+              "How do federal, cantonal and communal income and wealth taxes apply in my chosen municipality? Is expenditure-based taxation open to me?",
+              "How is tax residency determined, and how are my income sources and structures treated?"
+            ],
+            [
+              "Business and work",
+              "Will I work in Switzerland, and does my route allow it?",
+              "What activity, investment or employment does my pass require?"
+            ],
+            [
+              "Family",
+              "Which school system and language suit each child, and is there a place?",
+              "Which schools admit foreign children, and what are the waiting lists?"
+            ],
+            [
+              "Permanence",
+              "When could I apply for a C permit and, later, citizenship?",
+              "Is permanent residence or citizenship realistic, and would it affect my current nationality?"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "residence",
+        "title": "How you obtain residence",
+        "paragraphs": [
+          "In Switzerland the route depends on nationality. EU and EFTA nationals can take up residence without employment if they have sufficient means and health and accident insurance. Third-country nationals face more restrictive rules: they need a specific basis such as qualified employment, an entrepreneurial project, or a discretionary admission without gainful activity. There is no Swiss residence-by-investment programme.",
+          "In Singapore, the right to live in the country is generally tied to a work pass issued by the Ministry of Manpower or to permanent residence granted by the Immigration and Checkpoints Authority. The Economic Development Board’s Global Investor Programme is the route to permanent residence for qualifying investors and business owners. Criteria and investment options are revised from time to time, so rely on the current official pages and on a Singapore adviser."
+        ],
+        "sources": [
+          {
+            "title": "ch.ch: Permits for living in Switzerland",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/permits-for-living-in-switzerland/"
+          },
+          {
+            "title": "ch.ch: Living in Switzerland without gainful employment",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/living-in-switzerland-without-gainful-employment/"
+          },
+          {
+            "title": "Singapore EDB: Global Investor Programme",
+            "url": "https://www.edb.gov.sg/en/how-we-help/global-investor-programme.html"
+          },
+          {
+            "title": "Singapore MOM: Work passes",
+            "url": "https://www.mom.gov.sg/passes-and-permits"
+          },
+          {
+            "title": "Singapore ICA: Permanent residence",
+            "url": "https://www.ica.gov.sg/reside/PR/apply"
+          }
+        ]
+      },
+      {
+        "id": "tax",
+        "title": "How you are taxed",
+        "paragraphs": [
+          "Switzerland taxes at federal, cantonal and communal level, so the municipality you choose changes the result. Cantons levy a tax on net wealth as well as income. Qualifying foreign nationals who do not work in Switzerland may ask to be taxed on living expenses under the expenditure-based regime, where the canton offers it.",
+          "Singapore applies a different basis, and the Inland Revenue Authority of Singapore publishes how tax residency is determined. The systems cannot be compared with a single rate. Ask each adviser for a written calculation on the same facts: your income sources, investment structures, business interests and expected time in the country.",
+          "Neither move ends obligations elsewhere on its own. US citizens remain subject to US tax rules wherever they live, and most countries have departure rules that need planning before you leave."
+        ],
+        "sources": [
+          {
+            "title": "EFD: Expenditure-based taxation",
+            "url": "https://www.efd.admin.ch/de/besteuerung-aufwand"
+          },
+          {
+            "title": "Singapore IRAS: Working out tax residency",
+            "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/working-out-my-tax-residency"
+          }
+        ]
+      },
+      {
+        "id": "family",
+        "title": "Family life and schooling",
+        "paragraphs": [
+          "Switzerland offers free public schooling in the local language alongside international and bilingual schools, and the choice is tied to where you live. Europe-based families often value short travel times to relatives and businesses. Singapore offers an English-speaking environment and a hub position for Asia, with long flights to Europe and the Americas.",
+          "Test the ordinary week in both places: the school run, the working hours across time zones, the climate, and how often you would travel. Where children are mid-programme, ask the receiving schools about subject continuity before choosing."
+        ]
+      },
+      {
+        "id": "banking",
+        "title": "Banking and wealth structures",
+        "paragraphs": [
+          "Both are major wealth centres and many families bank in both. In either country, institutions make their own acceptance decisions and expect clear evidence of how wealth was created. Prepare ownership charts and source-of-wealth records before approaching banks, and ask each one whether it can serve your nationality and tax status.",
+          "If you plan a family office, establish which activities are regulated in the country where the people who manage the assets will work. Do this before choosing the location."
+        ],
+        "sources": [
+          {
+            "title": "FINMA: Combating money laundering",
+            "url": "https://www.finma.ch/en/supervision/cross-sector-issues/combating-money-laundering/"
+          }
+        ]
+      },
+      {
+        "id": "permanence",
+        "title": "How permanent each option is",
+        "paragraphs": [
+          "In Switzerland, a settlement permit may follow after five or ten years depending on nationality and integration. Ordinary naturalisation requires a C permit and ten years of residence, and Switzerland recognises dual nationality.",
+          "Singapore grants permanent residence and citizenship at its discretion. Singapore does not generally allow adults to hold dual citizenship, which matters if a second passport is part of your long-term thinking. Confirm the position with the Singapore authorities."
+        ],
+        "sources": [
+          {
+            "title": "ch.ch: Naturalisation",
+            "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/naturalisation/"
+          },
+          {
+            "title": "Singapore ICA: Permanent residence",
+            "url": "https://www.ica.gov.sg/reside/PR/apply"
+          }
+        ]
+      },
+      {
+        "id": "decide",
+        "title": "Reaching a decision",
+        "paragraphs": [
+          "Write one page for each country using the same headings: residence basis, tax calculation, schools, banking, travel and exit. Have a qualified adviser in each country confirm the residence and tax lines. If one plan depends on an assumption nobody will confirm in writing, that is your answer.",
+          "Some families keep a presence in both. That can work, but tax residence usually turns on where you actually live and manage your affairs, so the split has to be designed and recorded. We can help you build and test the Swiss side of the comparison alongside your existing advisers."
+        ]
+      }
+    ],
+    "related": [
+      "how-to-move-to-switzerland",
+      "switzerland-golden-visa-residence-by-investment",
+      "public-vs-international-schools"
+    ],
+    "date": "2026-11-11"
+  },
+  {
     "slug": "moving-to-lucerne",
     "title": "Moving to Lucerne: city, lake and family life",
     "description": "Plan a move to Lucerne canton. Compare city and suburban addresses, school journeys, registration, housing and the questions to resolve before signing a lease.",
@@ -986,7 +1514,7 @@
   {
     "slug": "public-vs-international-schools",
     "title": "Public or International School in Switzerland? Family Guide",
-    "description": "Compare Swiss public and international schools by language support, curriculum, admissions, childcare, commute and total cost before choosing your home.",
+    "description": "Compare Swiss public and international schools: language support, hidden costs, gymnasium versus IB for university entry, admissions and the daily commute.",
     "category": "planning",
     "intro": "The most useful school comparison starts with your child, not a league table. Consider age, current language, learning needs, curriculum continuity and how long the family expects to stay. Housing comes into the decision because it determines access to a local school and the daily journey to a private campus.",
     "sections": [
@@ -1074,6 +1602,49 @@
         ]
       },
       {
+        "id": "costs",
+        "title": "Hidden costs at international day schools",
+        "paragraphs": [
+          "Published tuition is rarely the whole bill. Ask each school for its complete current fee schedule and mark which items are one-off, annual or optional. Charges that are often billed separately include application and registration fees, deposits, capital or development contributions, school bus, lunch, uniforms, laptops or tablets, examination fees, trips and residentials, after-school care, and additional language or learning support.",
+          "Ask how fees have changed in recent years, what notice period applies if you withdraw, and whether a deposit is refundable. If an employer contributes, confirm in writing which items it covers. Compare schools on the total for a full year for each child, including the transport and care that their timetable requires."
+        ]
+      },
+      {
+        "id": "university",
+        "title": "Swiss gymnasium or international school for university entry",
+        "paragraphs": [
+          "The Swiss baccalaureate from a gymnasium is the standard route to Swiss universities. Entry to gymnasium is selective, the rules are cantonal and teaching is in the local language, so it suits children who arrive young enough to reach academic fluency or who already have it.",
+          "International qualifications such as the IB Diploma are widely used for university entry abroad. For Swiss universities, each institution decides on admission with a foreign or international certificate and may set subject, grade or additional examination requirements. If Swiss higher education is a realistic goal, ask the universities and the school how recent leavers with that diploma were admitted.",
+          "Neither route is better in general. Decide from the countries where your child is likely to study, the language they will be strongest in at 16 to 18, and how likely the family is to move again before then."
+        ],
+        "sources": [
+          {
+            "title": "swissuniversities: Admission to universities",
+            "url": "https://www.swissuniversities.ch/en/topics/studying/admission-to-universities"
+          },
+          {
+            "title": "ch.ch: Recognition of foreign qualifications",
+            "url": "https://www.ch.ch/en/school-and-education/higher-education/recognition-of-foreign-qualifications/"
+          }
+        ]
+      },
+      {
+        "id": "choose",
+        "title": "How to choose between international schools",
+        "paragraphs": [
+          "Once the route is clear, compare specific schools on evidence you can check:"
+        ],
+        "points": [
+          "Curriculum and qualification at each stage, and whether your child can complete the programme they have started.",
+          "Accreditation and inspection reports, and which examinations the school is authorised to offer.",
+          "Whether there is a confirmed place in the right year group, or only a waiting list.",
+          "Language of instruction, entry language level and the support available in the first year.",
+          "Class sizes, teacher turnover and how many families join and leave each year.",
+          "Where recent leavers went on to study, for the pathway your child is likely to follow.",
+          "The door-to-door journey from the homes you can realistically rent or buy."
+        ]
+      },
+      {
         "id": "decision",
         "title": "Ask for a clear next step",
         "paragraphs": [
@@ -1087,7 +1658,8 @@
       "moving-to-vaud",
       "first-30-days-in-switzerland"
     ],
-    "date": "2026-09-10"
+    "date": "2026-09-10",
+    "updated": "2026-11-11"
   },
   {
     "slug": "first-30-days-in-switzerland",

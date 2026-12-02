@@ -29,12 +29,38 @@
   --color-charcoal: #1A1A2E;
   --color-text-light: #E8E4DD;
   --color-white: #FEFCF7;
+
+  /* One letter-spacing for every small uppercase label. */
+  --tracking-label: 0.16em;
+
+  /* Two elevations, both soft, layered and tinted with the brand navy. */
+  --shadow-sm: 0 1px 2px rgb(10 22 40 / 0.05), 0 2px 6px rgb(10 22 40 / 0.04);
+  --shadow-lg: 0 2px 6px rgb(10 22 40 / 0.06), 0 14px 36px rgb(10 22 40 / 0.14);
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 /* Resolve next/font variables on the element using them, rather than at :root. */
 @theme inline {
   --font-serif: var(--font-cormorant), Georgia, 'Times New Roman', serif;
   --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  /* Gold text follows the surface it sits on; fills, borders and rules keep the brand gold. */
+  --text-color-gold: var(--gold-on-surface);
+}
+
+/* Brand gold reaches 2.2:1 on cream, so text on light surfaces uses a darker bronze (5.4:1). */
+:root,
+[class~="bg-cream"],
+[class~="bg-white"] {
+  --gold-on-surface: #7A6131;
+}
+
+[class~="bg-navy"],
+[class~="bg-navy-dark"],
+[class~="bg-navy-light"],
+[class~="bg-navy/94"],
+[class~="bg-charcoal"] {
+  --gold-on-surface: #C5A572;
 }
 
 /* Base styles */
@@ -44,6 +70,13 @@ html {
   scroll-padding-bottom: calc(max(var(--sticky-cta-height, 0px), var(--consent-notice-height, 0px)) + 1rem);
   overflow-x: clip;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+h1, h2, h3 { text-wrap: balance; }
+p, li, dd { text-wrap: pretty; }
 
 body {
   font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
@@ -86,42 +119,161 @@ body {
 
 @media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
   .animate-on-scroll {
-    animation: revealIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+    animation: revealIn 0.5s var(--ease-out-expo) backwards;
     animation-delay: var(--reveal-delay, 0ms);
   }
 }
 
 @keyframes revealIn {
-  from { opacity: 0; transform: translateY(18px); }
+  from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: none; }
 }
 
-/* Stagger delays for child elements */
-.stagger-1 { transition-delay: 0.1s; }
-.stagger-2 { transition-delay: 0.2s; }
-.stagger-3 { transition-delay: 0.3s; }
-.stagger-4 { transition-delay: 0.4s; }
-.stagger-5 { transition-delay: 0.5s; }
-
-/* FAQ accordion */
-.accordion-content {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.4s ease-out, padding 0.3s ease-out;
+/* Disclosures: a gold plus that turns to a close mark replaces the browser triangle. */
+details > summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  list-style: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.accordion-content.open {
-  max-height: 500px;
+details > summary::-webkit-details-marker { display: none; }
+
+details > summary::after {
+  content: '';
+  flex: none;
+  width: 0.8125rem;
+  height: 0.8125rem;
+  margin-inline-start: auto;
+  margin-top: calc((1lh - 0.8125rem) / 2);
+  color: var(--gold-on-surface);
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 1.5px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 1.5px 100% no-repeat;
+  transition: transform 0.2s var(--ease-out-expo);
+}
+
+details[open] > summary::after { transform: rotate(45deg); }
+
+@media (hover: hover) {
+  details > summary:hover { color: var(--gold-on-surface); }
+}
+
+@supports (interpolate-size: allow-keywords) {
+  @media (prefers-reduced-motion: no-preference) {
+    details { interpolate-size: allow-keywords; }
+    details::details-content {
+      block-size: 0;
+      overflow: clip;
+      transition: block-size 0.28s var(--ease-out-expo), content-visibility 0.28s allow-discrete;
+    }
+    details[open]::details-content { block-size: auto; }
+  }
+}
+
+/* Buttons: one shape and one type size. Gold fill is reserved for the enquiry action. */
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 3rem;
+    padding: 0.75rem 1.75rem;
+    border: 1px solid transparent;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.375;
+    text-align: center;
+    cursor: pointer;
+    transition:
+      background-color 0.18s var(--ease-out-expo),
+      border-color 0.18s var(--ease-out-expo),
+      color 0.18s var(--ease-out-expo),
+      transform 0.12s var(--ease-out-expo);
+  }
+
+  .btn:active { transform: scale(0.98); }
+  .btn:disabled { cursor: not-allowed; opacity: 0.55; transform: none; }
+  .btn-sm { min-height: 2.75rem; padding: 0.5rem 1.25rem; }
+
+  .btn-primary { background-color: var(--color-gold); color: var(--color-navy); }
+  .btn-dark { background-color: var(--color-navy); color: var(--color-text-light); }
+  .btn-outline { border-color: color-mix(in srgb, currentColor 32%, transparent); }
+
+  @media (hover: hover) {
+    .btn-primary:hover { background-color: var(--color-gold-light); }
+    .btn-dark:hover:not(:disabled) { background-color: var(--color-navy-light); }
+    .btn-outline:hover { border-color: var(--gold-on-surface); color: var(--gold-on-surface); }
+  }
+}
+
+/* Menus open from the control that was pressed; closing is immediate. */
+@media (prefers-reduced-motion: no-preference) {
+  .menu-pop {
+    transform-origin: top right;
+    animation: menuPop 0.16s var(--ease-out-expo);
+  }
+
+  [dir="rtl"] .menu-pop { transform-origin: top left; }
+
+  dialog[open] > .drawer-panel { animation: drawerIn 0.26s var(--ease-out-expo); }
+  [dir="rtl"] dialog[open] > .drawer-panel { animation-name: drawerInRtl; }
+  dialog[open]::backdrop { animation: fadeIn 0.2s ease-out; }
+}
+
+@keyframes menuPop {
+  from { opacity: 0; transform: scale(0.96) translateY(-4px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes drawerIn {
+  from { transform: translateX(100%); }
+  to { transform: none; }
+}
+
+@keyframes drawerInRtl {
+  from { transform: translateX(-100%); }
+  to { transform: none; }
+}
+
+/* Photographic heroes: the scrim keeps copy legible and leaves the landscape visible. */
+.hero-scrim {
+  background: linear-gradient(180deg, rgb(10 22 40 / 0.68) 0%, rgb(10 22 40 / 0.52) 16%, rgb(10 22 40 / 0.56) 34%, rgb(10 22 40 / 0.86) 62%, #0A1628 88%);
+}
+
+@media (min-width: 1024px) {
+  .hero-scrim {
+    background:
+      linear-gradient(180deg, rgb(10 22 40 / 0.45) 0%, rgb(10 22 40 / 0) 28%, rgb(10 22 40 / 0) 62%, rgb(10 22 40 / 0.92) 100%),
+      linear-gradient(90deg, rgb(10 22 40 / 0.95) 0%, rgb(10 22 40 / 0.82) 34%, rgb(10 22 40 / 0.3) 72%, rgb(10 22 40 / 0.12) 100%);
+  }
+
+  [dir="rtl"] .hero-scrim {
+    background:
+      linear-gradient(180deg, rgb(10 22 40 / 0.45) 0%, rgb(10 22 40 / 0) 28%, rgb(10 22 40 / 0) 62%, rgb(10 22 40 / 0.92) 100%),
+      linear-gradient(270deg, rgb(10 22 40 / 0.95) 0%, rgb(10 22 40 / 0.82) 34%, rgb(10 22 40 / 0.3) 72%, rgb(10 22 40 / 0.12) 100%);
+  }
+}
+
+/* Centred heroes and banners keep an even veil instead of a directional one. */
+.hero-scrim-even {
+  background: linear-gradient(180deg, rgb(10 22 40 / 0.7) 0%, rgb(10 22 40 / 0.78) 55%, #0A1628 100%);
 }
 
 /* Card hover lift */
 .card-lift {
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.2s var(--ease-out-expo), box-shadow 0.2s var(--ease-out-expo);
 }
 
-.card-lift:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 40px rgba(10, 22, 40, 0.12);
+@media (hover: hover) {
+  .card-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+  }
 }
 
 /* Glass morphism header */
@@ -130,20 +282,10 @@ body {
   -webkit-backdrop-filter: blur(20px);
 }
 
-/* Hero parallax */
-.parallax-bg {
-  will-change: transform;
-}
-
 /* RTL adjustments */
 [dir="rtl"] .gold-line::before {
   margin-right: 0;
   margin-left: auto;
-}
-
-/* Timeline */
-.timeline-line {
-  background: linear-gradient(90deg, #C5A572, #D4BA8A);
 }
 
 /* Stat counter underline */
@@ -160,29 +302,6 @@ body {
   transform: scaleX(1);
 }
 
-/* Service card gold top border */
-.service-card-border {
-  border-top: 3px solid #C5A572;
-}
-
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: #0A1628;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #C5A572;
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #D4BA8A;
-}
-
 /* Focus styles */
 input:focus,
 textarea:focus,
@@ -194,7 +313,7 @@ select:focus {
 
 /* Smooth page transitions */
 main {
-  animation: fadeIn 0.3s ease-out;
+  animation: fadeIn 0.2s ease-out;
 }
 
 @keyframes fadeIn {
@@ -225,9 +344,9 @@ a:focus-visible {
     text-transform: none;
   }
 
-  main [class*="tracking-["],
-  header [class*="tracking-["],
-  footer [class*="tracking-["] {
+  main .tracking-label,
+  header .tracking-label,
+  footer .tracking-label {
     letter-spacing: 0;
   }
 }
@@ -237,109 +356,26 @@ a:focus-visible {
   padding-bottom: env(safe-area-inset-bottom, 0);
 }
 
-/* Pull quote style */
-.pull-quote {
-  font-family: var(--font-cormorant), Georgia, 'Times New Roman', serif;
-  font-style: italic;
-  font-weight: 300;
-  font-size: 1.5rem;
-  line-height: 1.6;
-  color: #C5A572;
-  border-left: 2px solid #C5A572;
-  padding-left: 1.5rem;
+/* Phones: generous desktop section padding is trimmed so pages do not open with blank screens. */
+@media (max-width: 639px) {
+  main section:is([class^="py-24"], [class*=" py-24"]) { padding-block: 4rem; }
+  main section:is([class^="py-20"], [class*=" py-20"]) { padding-block: 3.5rem; }
 }
 
-[dir="rtl"] .pull-quote {
-  border-left: none;
-  border-right: 2px solid #C5A572;
-  padding-left: 0;
-  padding-right: 1.5rem;
+/* Subtle section pacing so long pages do not collapse into one repeated block size.
+   Applies only to sections authored with large symmetric padding; compact bands
+   (trust strips, sticky filters, link lists) keep their own spacing. */
+main > section:not(:first-of-type):is([class^="py-2"], [class*=" py-2"]):nth-of-type(2n) {
+  padding-top: clamp(3.5rem, 7vw, 7rem);
+  padding-bottom: clamp(4rem, 8vw, 8rem);
 }
 
-/* Readability floor for the luxury muted-text system. */
-.text-text-light\/25,
-.text-text-light\/30,
-.text-text-light\/35,
-.text-text-light\/40,
-.text-text-light\/42,
-.text-text-light\/48,
-.text-text-light\/50,
-.text-text-light\/55,
-.text-text-light\/58,
-.text-text-light\/60,
-.text-text-light\/62,
-.text-text-light\/65,
-.text-text-light\/68,
-.text-text-light\/70 {
-  color: rgba(232, 228, 221, 0.82) !important;
+main > section:not(:first-of-type):is([class^="py-2"], [class*=" py-2"]):nth-of-type(3n) {
+  padding-top: clamp(3.25rem, 6vw, 6rem);
+  padding-bottom: clamp(3.75rem, 7vw, 7rem);
 }
 
-.text-white\/68,
-.text-white\/70,
-.text-white\/72,
-.text-white\/76 {
-  color: rgba(255, 255, 255, 0.86) !important;
-}
-
-.text-charcoal\/30,
-.text-charcoal\/38,
-.text-charcoal\/40,
-.text-charcoal\/45,
-.text-charcoal\/50,
-.text-charcoal\/55,
-.text-charcoal\/58,
-.text-charcoal\/60,
-.text-charcoal\/62,
-.text-charcoal\/65,
-.text-charcoal\/68,
-.text-charcoal\/70,
-.text-charcoal\/72,
-.text-charcoal\/75 {
-  color: rgba(26, 26, 46, 0.82) !important;
-}
-
-.text-navy\/60,
-.text-navy\/65,
-.text-navy\/70 {
-  color: rgba(10, 22, 40, 0.82) !important;
-}
-
-.text-gold\/35,
-.text-gold\/40,
-.text-gold\/60,
-.text-gold\/65,
-.text-gold\/70,
-.text-gold\/75 {
-  color: #C5A572 !important;
-}
-
-/* Subtle section pacing so long pages do not collapse into one repeated block size. */
-main > section:not(:first-of-type):nth-of-type(2n) {
-  padding-top: clamp(4.5rem, 7vw, 7rem);
-  padding-bottom: clamp(5.25rem, 8vw, 8rem);
-}
-
-main > section:not(:first-of-type):nth-of-type(3n) {
-  padding-top: clamp(3.75rem, 6vw, 6rem);
-  padding-bottom: clamp(4.75rem, 7vw, 7rem);
-}
-
-main > section:not(:first-of-type):nth-of-type(5n) {
-  padding-top: clamp(6rem, 9vw, 9rem);
-  padding-bottom: clamp(4rem, 6vw, 6.5rem);
-}
-
-main > div > section:not(:first-of-type):nth-of-type(2n) {
-  padding-top: clamp(4.5rem, 7vw, 7rem);
-  padding-bottom: clamp(5.25rem, 8vw, 8rem);
-}
-
-main > div > section:not(:first-of-type):nth-of-type(3n) {
-  padding-top: clamp(3.75rem, 6vw, 6rem);
-  padding-bottom: clamp(4.75rem, 7vw, 7rem);
-}
-
-main > div > section:not(:first-of-type):nth-of-type(5n) {
-  padding-top: clamp(6rem, 9vw, 9rem);
-  padding-bottom: clamp(4rem, 6vw, 6.5rem);
+main > section:not(:first-of-type):is([class^="py-2"], [class*=" py-2"]):nth-of-type(5n) {
+  padding-top: clamp(4rem, 9vw, 9rem);
+  padding-bottom: clamp(3.5rem, 6vw, 6.5rem);
 }
