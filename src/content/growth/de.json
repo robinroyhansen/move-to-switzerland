@@ -10,5 +10,6 @@
   "editorialLabel": "Über das Team hinter diesem Ratgeber",
   "analyticsText": "Mit Ihrer Einwilligung nutzen wir PostHog für Seitenaufrufe, Verweisquellen, die Nutzung der Checkliste und erfolgreich gesendete Anfragen. Namen, E-Mail-Adressen, Telefonnummern und Nachrichten werden nicht an PostHog übermittelt. Sitzungsaufzeichnungen und die automatische Erfassung von Formulareingaben sind deaktiviert. Die Daten werden an die EU-Cloud von PostHog gesendet. Sie können Ihre Einwilligung über die Cookie-Einstellungen im Footer widerrufen.",
   "disclaimer": "Dieser Artikel dient der allgemeinen Information und ist keine Rechts- oder Steuerberatung. Zu Ihrer persönlichen Situation {contact}.",
-  "disclaimerContact": "beraten wir Sie gerne"
+  "disclaimerContact": "beraten wir Sie gerne",
+  "relatedArticles": "Verwandte Artikel"
 }

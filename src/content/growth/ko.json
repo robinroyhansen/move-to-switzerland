@@ -10,5 +10,6 @@
   "editorialLabel": "이 가이드를 준비한 팀 소개",
   "analyticsText": "분석에 동의하시면 PostHog로 페이지 방문, 유입 경로, 체크리스트 사용 및 문의 전송을 측정합니다. 이름, 이메일, 전화번호, 메시지는 PostHog에 전송하지 않습니다. 세션 녹화와 폼 상호작용 자동 수집은 비활성화되어 있습니다. 데이터는 PostHog의 EU 클라우드로 전송됩니다. 페이지 하단의 쿠키 설정에서 동의를 철회할 수 있습니다.",
   "disclaimer": "이 글은 일반 정보이며 법률 또는 세무 자문이 아닙니다. 개별 상황에 대해서는 {contact}.",
-  "disclaimerContact": "문의해 주십시오"
+  "disclaimerContact": "문의해 주십시오",
+  "relatedArticles": "관련 글"
 }

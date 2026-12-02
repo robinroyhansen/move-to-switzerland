@@ -87,7 +87,7 @@ def check_page(url):
         assert 'telephone' not in business and 'priceRange' not in business, 'unconfirmed business details'
         assert 'serviceType' not in business and business['hasOfferCatalog']['itemListElement'], 'invalid business service property'
         assert 'caseSnapshots' not in html, 'retired case claims in client payload'
-        visible = ' '.join(' '.join(page.visible).split())
+        visible = ' '.join(''.join(page.visible).split())
         for item in page.schemas:
             if item.get('@type') == 'Service':
                 assert item['provider']['@id'] == business['@id'], 'disconnected service provider'

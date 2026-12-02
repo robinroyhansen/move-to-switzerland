@@ -10,5 +10,6 @@
   "editorialLabel": "Sobre a equipe responsável por este guia",
   "analyticsText": "Com o seu consentimento para análise, usamos o PostHog para medir visitas às páginas, origens de tráfego, uso da lista de verificação e consultas enviadas com sucesso. Não enviamos nomes, endereços de e-mail, números de telefone nem mensagens ao PostHog. A gravação de sessões e a captura automática de interações com formulários estão desativadas. Os dados são enviados para a nuvem do PostHog na UE. Você pode retirar o consentimento em Configurações de cookies, no rodapé.",
   "disclaimer": "Este artigo é informação geral, não aconselhamento jurídico ou fiscal. Para o seu caso, {contact}.",
-  "disclaimerContact": "fale conosco"
+  "disclaimerContact": "fale conosco",
+  "relatedArticles": "Artigos relacionados"
 }
