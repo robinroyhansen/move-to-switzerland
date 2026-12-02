@@ -9,6 +9,8 @@ import { ConsultationCta } from '@/components/ConsultationCta';
 import { FAQSchema, ServiceSchema, getAreaCountries } from '@/components/StructuredData';
 import { locales } from '@/i18n/config';
 import { PlanningLinks } from '@/components/PlanningLinks';
+import { AuthorByline, ArticleFooter } from '@/components/ArticleAuthor';
+import { authorSchema } from '@/lib/author';
 import {
   getConversionCopy,
   getRelocationPath,
@@ -82,6 +84,22 @@ export default async function RelocationPathPage({ params }: Props) {
   return (
     <>
       <FAQSchema faqs={faqItems} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            '@id': `https://move-to-switzerland.com/${locale}/relocation/${path.slug}`,
+            url: `https://move-to-switzerland.com/${locale}/relocation/${path.slug}`,
+            name: path.title,
+            description: path.metaDescription,
+            inLanguage: locale,
+            author: authorSchema(locale),
+            publisher: { '@id': 'https://move-to-switzerland.com/#organization' },
+          }),
+        }}
+      />
       <ServiceSchema
         name={path.title}
         description={path.metaDescription}
@@ -111,6 +129,9 @@ export default async function RelocationPathPage({ params }: Props) {
           <p className="mt-6 max-w-3xl text-lg font-light leading-relaxed text-text-light/80">
             {path.description}
           </p>
+          <div className="mt-6">
+            <AuthorByline locale={locale} />
+          </div>
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <ConversionLink
@@ -275,6 +296,9 @@ export default async function RelocationPathPage({ params }: Props) {
 
       <ConsultationCta />
       <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6 lg:px-8">
+        <div className="max-w-3xl">
+          <ArticleFooter locale={locale} />
+        </div>
         <PlanningLinks locale={locale} guides={['swiss-residency-permits-guide', 'relocating-to-switzerland-timeline']} services={['residency', 'assetStructuring', 'lumpSum']} destinations />
       </section>
     </>

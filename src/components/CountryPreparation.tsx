@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { authorSchema } from '@/lib/author';
 import data from '@/content/guides/country-preparation.json';
 import { GuideSections } from '@/components/GuideSections';
 import { getGuide, guideSources, type GuideSection } from '@/lib/relocation-guides';
@@ -9,7 +10,7 @@ export function CountryPreparation({ slug }: { slug: string }) {
   if (!entry) return null;
   const url = `https://move-to-switzerland.com/en/relocation/${slug}`;
   return <section className="bg-cream py-14 sm:py-20" aria-labelledby="country-preparation-heading">
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: entry.title, dateModified: '2026-09-10', inLanguage: 'en', citation: guideSources(entry).map(source => source.url) }) }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: entry.title, dateModified: '2026-09-10', inLanguage: 'en', author: authorSchema('en'), citation: guideSources(entry).map(source => source.url) }) }} />
     <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
       <h2 id="country-preparation-heading" className="max-w-3xl font-serif text-3xl font-semibold leading-tight text-navy sm:text-4xl">{entry.title}</h2>
       <p className="mt-5 max-w-[72ch] text-lg leading-8 text-charcoal/80">{entry.intro}</p>

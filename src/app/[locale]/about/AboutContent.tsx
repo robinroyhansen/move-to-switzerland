@@ -1,12 +1,13 @@
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 import { ScrollReveal } from '@/components/ScrollReveal';
+import { author } from '@/lib/author';
 
 export default function AboutPage() {
   const t = useTranslations();
   const founderImages = {
     adrian: '/images/founders/adrian-burgi.jpg',
-    robin: '/images/founders/robin-krigslund-hansen.jpg',
+    robin: author.image,
   } as const;
 
   const getFounderBioParagraphs = (founder: 'adrian' | 'robin') => {
@@ -132,7 +133,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:gap-10">
             {(['adrian', 'robin'] as const).map((founder, i) => (
               <ScrollReveal key={founder} delay={i * 150}>
-                <div className="h-full rounded-lg border border-navy/10 bg-white p-6 shadow-sm sm:p-10 lg:p-12">
+                <div id={founder === 'robin' ? author.anchor : undefined} className="h-full scroll-mt-28 rounded-lg border border-navy/10 bg-white p-6 shadow-sm sm:p-10 lg:p-12">
                   <div className="relative mb-6 h-28 w-28 overflow-hidden rounded-full border border-gold/20 bg-navy/[0.06] shadow-sm sm:mb-7 sm:h-32 sm:w-32">
                     <Image
                       src={founderImages[founder]}

@@ -8,5 +8,7 @@
   "cookieSettings": "Configuración de cookies",
   "analyticsTitle": "Analítica del sitio",
   "editorialLabel": "Sobre el equipo responsable de esta guía",
-  "analyticsText": "Con su consentimiento, PostHog mide visitas, fuentes de tráfico, uso de la lista y consultas enviadas. No enviamos nombres, correos electrónicos, teléfonos ni mensajes a PostHog. La grabación de sesiones y la captura automática de interacciones con formularios están desactivadas. Los datos se envían a la nube de PostHog en la UE. Puede retirar su consentimiento en la configuración de cookies del pie de página."
+  "analyticsText": "Con su consentimiento, PostHog mide visitas, fuentes de tráfico, uso de la lista y consultas enviadas. No enviamos nombres, correos electrónicos, teléfonos ni mensajes a PostHog. La grabación de sesiones y la captura automática de interacciones con formularios están desactivadas. Los datos se envían a la nube de PostHog en la UE. Puede retirar su consentimiento en la configuración de cookies del pie de página.",
+  "disclaimer": "Este artículo es información general, no asesoramiento legal ni fiscal. Para su caso concreto, {contact}.",
+  "disclaimerContact": "contáctenos"
 }

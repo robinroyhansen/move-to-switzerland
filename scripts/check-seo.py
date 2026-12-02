@@ -103,6 +103,13 @@ def check_page(url):
                     assert href[1:] in page.ids, f'broken section anchor: {href}'
             if path != '/en/guides':
                 assert sum(schema.get('@type') == 'BreadcrumbList' for schema in page.schemas) == 1, 'duplicate breadcrumb markup'
+        locale = path.split('/')[1]
+        is_article = any(f'/{locale}{prefix}' in path for prefix in ['/insights/', '/guides/', '/relocation/']) or path == '/en/renting-in-switzerland'
+        if is_article:
+            assert f'/{locale}/about#robin-roy-krigslund-hansen' in page.links, 'missing author byline'
+            assert f'/{locale}/contact' in page.links, 'missing disclaimer contact link'
+            authored = [s for s in page.schemas if s.get('@type') in ['Article', 'WebPage']]
+            assert authored and all(s['author']['@type'] == 'Person' and s['author']['url'] == f'{SITE}/{locale}/about#robin-roy-krigslund-hansen' for s in authored), 'author must be Robin (Person)'
         for schema in page.schemas:
             if schema.get('@type') == 'Article' and schema.get('citation'):
                 if '/insights/' in path:
@@ -112,7 +119,6 @@ def check_page(url):
                 else:
                     expected_date = '2026-09-10' if path == '/en/renting-in-switzerland' else '2026-09-08'
                 assert schema['dateModified'] == expected_date, 'incorrect revision date'
-                assert schema['author']['url'].endswith('/about'), 'missing author context'
                 assert all(source in page.links for source in schema['citation']), 'sources absent from visible links'
         if '/services/' in path:
             assert any('/insights/' in link for link in page.links), 'no guide links'
