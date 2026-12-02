@@ -20,26 +20,26 @@ const image = { url: article.image, width: 1392, height: 752, alt: article.image
 const relatedServices = ['residency-immigration', 'real-estate-advisory', 'lifestyle-coordination'];
 
 const countries = [
-  ['Israel', '10.8%'],
-  ['United States', '8.7%'],
-  ['Norway', '5.6%'],
-  ['Germany', '5.1%'],
-  ['Denmark', '4.7%'],
-  ['Romania', '4.4%'],
-  ['Netherlands', '4.2%'],
-  ['Spain', '4.0%'],
-  ['United Kingdom', '3.7%'],
-  ['India', '3.7%'],
-  ['Italy', '3.4%'],
-  ['Turkey', '3.1%'],
-  ['France', '2.1%'],
-  ['Brazil', '2.0%'],
-  ['Saudi Arabia', '1.4%'],
-  ['Russia', '1.4%'],
-  ['Belgium', '1.3%'],
-  ['Hong Kong', '1.3%'],
-  ['Canada', '1.2%'],
-  ['South Korea', '1.2%'],
+  ['Israel', '10.8%', '🇮🇱'],
+  ['United States', '8.7%', '🇺🇸'],
+  ['Norway', '5.6%', '🇳🇴'],
+  ['Germany', '5.1%', '🇩🇪'],
+  ['Denmark', '4.7%', '🇩🇰'],
+  ['Romania', '4.4%', '🇷🇴'],
+  ['Netherlands', '4.2%', '🇳🇱'],
+  ['Spain', '4.0%', '🇪🇸'],
+  ['United Kingdom', '3.7%', '🇬🇧'],
+  ['India', '3.7%', '🇮🇳'],
+  ['Italy', '3.4%', '🇮🇹'],
+  ['Turkey', '3.1%', '🇹🇷'],
+  ['France', '2.1%', '🇫🇷'],
+  ['Brazil', '2.0%', '🇧🇷'],
+  ['Saudi Arabia', '1.4%', '🇸🇦'],
+  ['Russia', '1.4%', '🇷🇺'],
+  ['Belgium', '1.3%', '🇧🇪'],
+  ['Hong Kong', '1.3%', '🇭🇰'],
+  ['Canada', '1.2%', '🇨🇦'],
+  ['South Korea', '1.2%', '🇰🇷'],
 ] as const;
 
 const paragraphClass = 'max-w-[72ch] text-base leading-relaxed text-charcoal/80';
@@ -96,10 +96,10 @@ function CountryTable({ caption }: { caption: string }) {
           </tr>
         </thead>
         <tbody className="divide-y divide-navy/15 border-b border-navy/15">
-          {countries.map(([country, share], index) => (
+          {countries.map(([country, share, flag], index) => (
             <tr key={country}>
               <td className="px-3 py-3 tabular-nums text-charcoal/65 sm:px-4">{index + 1}</td>
-              <th scope="row" className="px-3 py-3 font-semibold text-navy sm:px-4">{country}</th>
+              <th scope="row" className="px-3 py-3 font-semibold text-navy sm:px-4">{country}&nbsp;<span aria-hidden="true">{flag}</span></th>
               <td className="px-3 py-3 text-right tabular-nums text-charcoal/80 sm:px-4">{share}</td>
             </tr>
           ))}
@@ -174,10 +174,11 @@ function Article({ experience, editorialLabel }: { experience: string; editorial
         <div className="mx-auto max-w-3xl px-4">
           <div className="space-y-4 rounded-lg border border-navy/10 bg-white p-5 shadow-sm sm:p-12">
             <p className={paragraphClass}>Israel, the United States and Norway lead the countries looking into a move to Switzerland right now. Over the last six months, the top 20 countries made up 73% of all Google searches from outside Switzerland that showed our relocation guides.</p>
-            <p className={paragraphClass}>Interest in moving to Switzerland is far higher than it used to be. Worldwide, Google searches for &quot;move to switzerland&quot; over the past five years are 300% above the five years before, according to Google Trends. We feel it ourselves too: the number of inquiries we receive goes up significantly every month, and our website has visitors from 70 to 90 countries each month. Below is where that interest comes from today, as shares rather than absolute numbers.</p>
+            <p className={paragraphClass}>Interest in moving to Switzerland is far higher than it used to be. Worldwide, Google searches for &quot;move to switzerland&quot; over the past five years are 300% above the five years before, according to Google Trends. We feel it ourselves too: the number of inquiries we receive goes up significantly every month, and our website has visitors from 70 to 90 countries each month. Below is where that interest comes from today.</p>
             <ArticleSection title="The top 20 countries">
-              <CountryTable caption="Share of all Google searches from outside Switzerland that showed move-to-switzerland.com, 1 June to 30 November 2026." />
+              <CountryTable caption="Share of all Google searches from outside Switzerland, 1 June to 30 November 2026." />
               <p className={paragraphClass}>The other 154 countries share the remaining 26.7%. Iran (1.2%), Singapore (1.1%) and the United Arab Emirates (1.0%) just miss the list.</p>
+              <p className={paragraphClass}>We also hear from many people who live in the United Arab Emirates, especially Dubai. Many of them contact us while they are outside the UAE, so they are underrepresented in the table above.</p>
             </ArticleSection>
             <ArticleSection title="What stands out">
               <p className={paragraphClass}><strong className="font-semibold text-navy">Israel is clearly first.</strong> More than one in ten searches from abroad came from Israel, ahead of the much larger United States. Israelis have no free movement to Switzerland, so most moves start with a Swiss employer, a company of their own or a family tie.</p>
