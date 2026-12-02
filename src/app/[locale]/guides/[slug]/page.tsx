@@ -7,6 +7,7 @@ import { formatGuideDate, getGuide, guideIndex, guideSources } from '@/lib/reloc
 import { GuideSections } from '@/components/GuideSections';
 import { PracticalResources } from '@/components/PracticalResources';
 import { AuthorByline, ArticleFooter } from '@/components/ArticleAuthor';
+import { RelatedArticles } from '@/components/RelatedArticles';
 import { author, authorSchema } from '@/lib/author';
 
 const base = 'https://move-to-switzerland.com';
@@ -40,13 +41,14 @@ export default async function GuidePage({ params }: Props) {
         <nav aria-label="On this page" className="my-10 border-y border-navy/10 py-5">
           <ol className="flex flex-wrap gap-x-6 gap-y-3 text-sm leading-7">{guide.sections.map(section => <li key={section.id}><a href={`#${section.id}`} className="text-navy underline decoration-gold/60 underline-offset-4">{section.title}</a></li>)}</ol>
         </nav>
-        <GuideSections sections={guide.sections} />
+        <GuideSections sections={guide.sections} linkFrom={`/guides/${guide.slug}`} />
         <section className="mt-14 border-t border-navy/10 pt-9" aria-labelledby="guide-next-step">
           <h2 id="guide-next-step" className="font-serif text-3xl font-semibold text-navy">Turn the shortlist into a plan.</h2>
           <p className="mt-4 max-w-[65ch] text-base leading-8 text-charcoal/80">Bring your target arrival, household needs and unresolved questions to a conversation with our team. Online calls are available, with in-person meetings in Zurich.</p>
           <Link href="/en/contact" className="btn btn-primary mt-6">Request a private assessment</Link>
           <p className="mt-6 max-w-[72ch] text-sm leading-7 text-charcoal/80">This guide combines referenced information with practical planning suggestions. Requirements and individual decisions need checking with the responsible authority, school or qualified adviser. Offices: Zurich, Zug and Schwyz.</p>
           <ArticleFooter locale="en" />
+          <RelatedArticles locale="en" path={`/guides/${guide.slug}`} />
         </section>
         <nav aria-label="Related relocation guides" className="mt-12 border-t border-navy/10 pt-8">
           <h2 className="font-serif text-2xl font-semibold text-navy">Continue planning</h2>

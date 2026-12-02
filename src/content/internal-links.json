@@ -1,0 +1,636 @@
+{
+ "_comment": "Contextual links: the first mention of a term on an article page links to href in the same language (path without the locale prefix). Terms are matched case-insensitively, whole words where the script has word boundaries.",
+ "targets": [
+  {
+   "id": "tax",
+   "href": "/insights/swiss-lump-sum-taxation-guide",
+   "terms": {
+    "en": [
+     "expenditure-based taxation",
+     "lump-sum taxation"
+    ],
+    "de": [
+     "Pauschalbesteuerung",
+     "Besteuerung nach dem Aufwand",
+     "Aufwandbesteuerung"
+    ],
+    "fr": [
+     "imposition d’après la dépense",
+     "imposition d'après la dépense",
+     "forfait fiscal",
+     "imposition forfaitaire"
+    ],
+    "es": [
+     "tributación según el gasto",
+     "tributación basada en el gasto",
+     "tanto alzado",
+     "tributación por gasto"
+    ],
+    "nl": [
+     "forfaitaire belasting",
+     "belasting naar bestedingen",
+     "belasting op basis van uitgaven",
+     "belastingheffing naar de uitgaven",
+     "belastingheffing naar uitgaven"
+    ],
+    "it": [
+     "tassazione secondo il dispendio",
+     "tassazione forfettaria",
+     "imposizione secondo il dispendio",
+     "imposizione forfettaria"
+    ],
+    "pt": [
+     "tributação forfetária",
+     "tributação com base nas despesas",
+     "tributação baseada em despesas",
+     "tributação pelo gasto"
+    ],
+    "da": [
+     "pauschalbeskatning",
+     "beskatning efter forbrug",
+     "forbrugsbaseret beskatning",
+     "udgiftsbaseret beskatning"
+    ],
+    "no": [
+     "pauschalbeskatning",
+     "forbruksbasert beskatning",
+     "beskatning basert på forbruk",
+     "utgiftsbasert beskatning"
+    ],
+    "ro": [
+     "impozitare forfetară",
+     "impozitarea forfetară",
+     "impozitarea pe baza cheltuielilor",
+     "impozitare pe baza cheltuielilor"
+    ],
+    "tr": [
+     "götürü vergilendirme",
+     "harcama esaslı vergilendirme",
+     "harcamaya dayalı vergilendirme"
+    ],
+    "ru": [
+     "паушальное налогообложение",
+     "паушального налогообложения",
+     "паушальный налог",
+     "налогообложение по расходам",
+     "налогообложения по расходам"
+    ],
+    "hi": [
+     "एकमुश्त कराधान",
+     "व्यय-आधारित कराधान",
+     "व्यय आधारित कराधान"
+    ],
+    "zh": [
+     "定额税制",
+     "按支出征税",
+     "基于支出的征税",
+     "定额税"
+    ],
+    "ko": [
+     "일괄 과세",
+     "지출 기준 과세",
+     "지출 기반 과세"
+    ],
+    "ar": [
+     "الضريبة على أساس الإنفاق",
+     "الضرائب على أساس الإنفاق",
+     "الضريبة القائمة على الإنفاق"
+    ],
+    "fa": [
+     "مالیات مبتنی بر هزینه",
+     "مالیات بر اساس هزینه"
+    ],
+    "he": [
+     "מיסוי פאושלי",
+     "מיסוי לפי הוצאות",
+     "מיסוי על בסיס הוצאות"
+    ]
+   }
+  },
+  {
+   "id": "familyOffice",
+   "href": "/insights/setting-up-family-office-switzerland",
+   "terms": {
+    "en": [
+     "family office"
+    ],
+    "de": [
+     "Family Office"
+    ],
+    "fr": [
+     "family office"
+    ],
+    "es": [
+     "family office"
+    ],
+    "nl": [
+     "family office"
+    ],
+    "it": [
+     "family office"
+    ],
+    "pt": [
+     "family office"
+    ],
+    "da": [
+     "family office"
+    ],
+    "no": [
+     "family office"
+    ],
+    "ro": [
+     "family office"
+    ],
+    "tr": [
+     "aile ofisi"
+    ],
+    "ru": [
+     "семейный офис",
+     "семейного офиса",
+     "семейным офисом",
+     "семейному офису"
+    ],
+    "hi": [
+     "फैमिली ऑफिस",
+     "पारिवारिक कार्यालय"
+    ],
+    "zh": [
+     "家族办公室"
+    ],
+    "ko": [
+     "패밀리 오피스"
+    ],
+    "ar": [
+     "مكتب عائلي",
+     "المكتب العائلي",
+     "مكتب العائلة"
+    ],
+    "fa": [
+     "دفتر خانوادگی"
+    ],
+    "he": [
+     "פמילי אופיס",
+     "משרד משפחתי"
+    ]
+   }
+  },
+  {
+   "id": "bank",
+   "href": "/insights/opening-swiss-private-bank-account",
+   "terms": {
+    "en": [
+     "Swiss bank",
+     "private bank"
+    ],
+    "de": [
+     "Schweizer Bank",
+     "Privatbank"
+    ],
+    "fr": [
+     "banque suisse",
+     "banque privée"
+    ],
+    "es": [
+     "banco suizo",
+     "banca privada"
+    ],
+    "nl": [
+     "Zwitserse bank",
+     "private bank"
+    ],
+    "it": [
+     "banca svizzera",
+     "banca privata"
+    ],
+    "pt": [
+     "banco suíço",
+     "banco privado"
+    ],
+    "da": [
+     "schweizisk bank",
+     "privatbank"
+    ],
+    "no": [
+     "sveitsisk bank",
+     "privatbank"
+    ],
+    "ro": [
+     "bancă elvețiană",
+     "banca elvețiană",
+     "bancă privată"
+    ],
+    "tr": [
+     "İsviçre bankası",
+     "İsviçreli bir banka",
+     "özel banka"
+    ],
+    "ru": [
+     "швейцарский банк",
+     "швейцарского банка",
+     "швейцарским банком",
+     "частный банк"
+    ],
+    "hi": [
+     "स्विस बैंक",
+     "निजी बैंक"
+    ],
+    "zh": [
+     "瑞士银行",
+     "私人银行",
+     "瑞士的银行"
+    ],
+    "ko": [
+     "스위스 은행",
+     "프라이빗 뱅크"
+    ],
+    "ar": [
+     "بنك سويسري",
+     "البنك السويسري",
+     "مصرف سويسري",
+     "المصرف السويسري"
+    ],
+    "fa": [
+     "بانک سوئیسی"
+    ],
+    "he": [
+     "בנק שווייצרי"
+    ]
+   }
+  },
+  {
+   "id": "permits",
+   "href": "/insights/swiss-residency-permits-guide",
+   "terms": {
+    "en": [
+     "residence permit"
+    ],
+    "de": [
+     "Aufenthaltsbewilligung"
+    ],
+    "fr": [
+     "permis de séjour"
+    ],
+    "es": [
+     "permiso de residencia"
+    ],
+    "nl": [
+     "verblijfsvergunning"
+    ],
+    "it": [
+     "permesso di soggiorno"
+    ],
+    "pt": [
+     "autorização de residência"
+    ],
+    "da": [
+     "opholdstilladelse"
+    ],
+    "no": [
+     "oppholdstillatelse"
+    ],
+    "ro": [
+     "permis de ședere",
+     "permisul de ședere"
+    ],
+    "tr": [
+     "oturma izni"
+    ],
+    "ru": [
+     "вид на жительство",
+     "вида на жительство",
+     "разрешение на проживание",
+     "разрешения на проживание"
+    ],
+    "hi": [
+     "निवास परमिट"
+    ],
+    "zh": [
+     "居留许可"
+    ],
+    "ko": [
+     "체류허가",
+     "체류 허가"
+    ],
+    "ar": [
+     "تصريح إقامة",
+     "تصريح الإقامة"
+    ],
+    "fa": [
+     "مجوز اقامت",
+     "اجازه اقامت"
+    ],
+    "he": [
+     "היתר שהייה",
+     "היתר השהייה"
+    ]
+   }
+  },
+  {
+   "id": "schools",
+   "href": "/insights/best-international-schools-zurich-zug-schwyz",
+   "terms": {
+    "en": [
+     "international schools",
+     "school campuses"
+    ],
+    "de": [
+     "internationale Schulen",
+     "internationalen Schulen",
+     "Schulstandorte"
+    ],
+    "fr": [
+     "écoles internationales",
+     "campus scolaires"
+    ],
+    "es": [
+     "colegios internacionales",
+     "escuelas internacionales",
+     "campus escolares"
+    ],
+    "nl": [
+     "internationale scholen",
+     "schoolcampussen"
+    ],
+    "it": [
+     "scuole internazionali",
+     "campus scolastici"
+    ],
+    "pt": [
+     "escolas internacionais",
+     "campi escolares"
+    ],
+    "da": [
+     "internationale skoler",
+     "skolecampusser"
+    ],
+    "no": [
+     "internasjonale skoler",
+     "skolecampuser"
+    ],
+    "ro": [
+     "școli internaționale",
+     "școlile internaționale",
+     "campusuri școlare"
+    ],
+    "tr": [
+     "uluslararası okul",
+     "uluslararası okullar",
+     "okul kampüslerini"
+    ],
+    "ru": [
+     "международные школы",
+     "международных школ",
+     "международной школы",
+     "школьные кампусы"
+    ],
+    "hi": [
+     "अंतरराष्ट्रीय स्कूल",
+     "स्कूल परिसरों"
+    ],
+    "zh": [
+     "国际学校",
+     "学校校区"
+    ],
+    "ko": [
+     "국제학교",
+     "학교 캠퍼스"
+    ],
+    "ar": [
+     "المدارس الدولية",
+     "مدارس دولية",
+     "التعليم الدولي",
+     "الأحرام المدرسية"
+    ],
+    "fa": [
+     "مدارس بین‌المللی",
+     "گزینه‌های مدرسه"
+    ],
+    "he": [
+     "בתי ספר בינלאומיים",
+     "בית ספר בינלאומי",
+     "אפשרויות לימוד"
+    ]
+   }
+  },
+  {
+   "id": "property",
+   "href": "/insights/lex-koller-swiss-real-estate",
+   "terms": {
+    "en": [
+     "property purchase",
+     "Lex Koller"
+    ],
+    "de": [
+     "Immobilienkauf",
+     "Lex Koller"
+    ],
+    "fr": [
+     "achat immobilier",
+     "achat d’un bien",
+     "Lex Koller"
+    ],
+    "es": [
+     "compra de una vivienda",
+     "compra de inmuebles",
+     "compra de un inmueble",
+     "Lex Koller"
+    ],
+    "nl": [
+     "aankoop van vastgoed",
+     "vastgoedaankoop",
+     "woningaankoop",
+     "Lex Koller"
+    ],
+    "it": [
+     "acquisto di un immobile",
+     "acquisto immobiliare",
+     "Lex Koller"
+    ],
+    "pt": [
+     "compra de imóvel",
+     "compra de um imóvel",
+     "Lex Koller"
+    ],
+    "da": [
+     "boligkøb",
+     "ejendomskøb",
+     "Lex Koller"
+    ],
+    "no": [
+     "boligkjøp",
+     "eiendomskjøp",
+     "Lex Koller"
+    ],
+    "ro": [
+     "achiziția unei proprietăți",
+     "cumpărarea unei proprietăți",
+     "achiziție imobiliară",
+     "Lex Koller"
+    ],
+    "tr": [
+     "mülk satın alma",
+     "gayrimenkul alımı",
+     "mülk alımı",
+     "Lex Koller",
+     "Taşınmaz alımı",
+     "konut alımı"
+    ],
+    "ru": [
+     "покупка недвижимости",
+     "покупки недвижимости",
+     "покупку недвижимости",
+     "Lex Koller"
+    ],
+    "hi": [
+     "संपत्ति ख़रीद",
+     "संपत्ति खरीद",
+     "Lex Koller",
+     "संपत्ति की खरीद",
+     "मकान खरीद"
+    ],
+    "zh": [
+     "购买房产",
+     "购房",
+     "Lex Koller"
+    ],
+    "ko": [
+     "부동산 매입",
+     "부동산 구매",
+     "Lex Koller"
+    ],
+    "ar": [
+     "شراء عقار",
+     "شراء العقارات",
+     "Lex Koller"
+    ],
+    "fa": [
+     "خرید ملک",
+     "Lex Koller"
+    ],
+    "he": [
+     "רכישת נכס",
+     "רכישת נדל״ן",
+     "Lex Koller"
+    ]
+   }
+  },
+  {
+   "id": "cantons",
+   "href": "/cantons",
+   "terms": {
+    "en": [
+     "Zurich, Zug and Schwyz"
+    ],
+    "de": [
+     "Zürich, Zug und Schwyz"
+    ],
+    "fr": [
+     "Zurich, Zoug et Schwytz"
+    ],
+    "es": [
+     "Zúrich, Zug y Schwyz"
+    ],
+    "nl": [
+     "Zürich, Zug en Schwyz"
+    ],
+    "it": [
+     "Zurigo, Zugo e Svitto"
+    ],
+    "pt": [
+     "Zurique, Zug e Schwyz"
+    ],
+    "da": [
+     "Zürich, Zug og Schwyz"
+    ],
+    "no": [
+     "Zürich, Zug og Schwyz"
+    ],
+    "ro": [
+     "Zurich, Zug și Schwyz",
+     "Zürich, Zug și Schwyz"
+    ],
+    "tr": [
+     "Zürih, Zug ve Schwyz"
+    ],
+    "ru": [
+     "Цюрих, Цуг и Швиц"
+    ],
+    "hi": [
+     "ज़्यूरिख, ज़ुग और श्वित्स"
+    ],
+    "zh": [
+     "苏黎世、楚格和施维茨"
+    ],
+    "ko": [
+     "취리히, 추크, 슈비츠"
+    ],
+    "ar": [
+     "زيورخ وزوغ وشفيتس"
+    ],
+    "fa": [
+     "زوریخ، تسوگ و شویتس"
+    ],
+    "he": [
+     "ציריך, צוג ו-Schwyz"
+    ]
+   }
+  },
+  {
+   "id": "checklist",
+   "href": "/relocation-checklist",
+   "terms": {
+    "en": [
+     "relocation checklist",
+     "arrival checklist"
+    ]
+   }
+  },
+  {
+   "id": "budget",
+   "href": "/relocation-budget",
+   "terms": {
+    "en": [
+     "budget planner"
+    ]
+   }
+  },
+  {
+   "id": "first30",
+   "href": "/guides/first-30-days-in-switzerland",
+   "terms": {
+    "en": [
+     "first-30-days guide",
+     "30-day arrival guide"
+    ]
+   }
+  },
+  {
+   "id": "howto",
+   "href": "/guides/how-to-move-to-switzerland",
+   "terms": {
+    "en": [
+     "how to move to Switzerland"
+    ]
+   }
+  },
+  {
+   "id": "goldenvisa",
+   "href": "/guides/switzerland-golden-visa-residence-by-investment",
+   "terms": {
+    "en": [
+     "golden visa"
+    ]
+   }
+  },
+  {
+   "id": "publicSchools",
+   "href": "/guides/public-vs-international-schools",
+   "terms": {
+    "en": [
+     "public school",
+     "public education"
+    ]
+   }
+  }
+ ]
+}

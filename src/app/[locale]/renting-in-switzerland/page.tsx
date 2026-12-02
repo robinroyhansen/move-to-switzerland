@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { PracticalResources } from '@/components/PracticalResources';
 import { AuthorByline, ArticleFooter } from '@/components/ArticleAuthor';
+import { RelatedArticles } from '@/components/RelatedArticles';
 import { author, authorSchema } from '@/lib/author';
 
 const url = 'https://move-to-switzerland.com/en/renting-in-switzerland';
@@ -91,6 +92,7 @@ export default async function RentingPage({ params }: { params: Promise<{ locale
             <Link href="/en/contact" className="btn btn-primary mt-6">Request a private assessment</Link>
             <p className="mt-6 text-sm leading-7 text-charcoal/80">This guide combines official guidance with our suggested preparation steps. It is general information; the actual lease, your circumstances and applicable rules need individual review. No guarantee of a rental offer or residence approval is implied.</p>
             <ArticleFooter locale="en" />
+            <RelatedArticles locale="en" path="/renting-in-switzerland" />
           </section>
         </div>
       </div>

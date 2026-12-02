@@ -1,11 +1,17 @@
 import type { GuideSection } from '@/lib/relocation-guides';
+import { LinkedText } from '@/components/LinkedText';
+import { linkArticleTexts } from '@/lib/internal-links';
 
-export function GuideSections({ sections, prefix = '' }: { sections: GuideSection[]; prefix?: string }) {
+/** linkFrom: the page's own path; when set, the first mention of a topic with its own guide links to it. */
+export function GuideSections({ sections, prefix = '', linkFrom }: { sections: GuideSection[]; prefix?: string; linkFrom?: string }) {
+  const paragraphs = sections.flatMap(section => section.paragraphs);
+  const linked = linkFrom ? linkArticleTexts(paragraphs, 'en', linkFrom) : undefined;
+  let index = 0;
   return <div className="space-y-14">
     {sections.map(section => <section key={section.id} id={`${prefix}${section.id}`} className="scroll-mt-28" aria-labelledby={`${prefix}${section.id}-heading`}>
       <h2 id={`${prefix}${section.id}-heading`} className="mb-5 max-w-[32ch] font-serif text-3xl font-semibold leading-tight text-navy sm:text-4xl">{section.title}</h2>
       <div className="max-w-[72ch] space-y-5 text-base leading-8 text-charcoal/80">
-        {section.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+        {section.paragraphs.map(paragraph => { const segments = linked?.[index++]; return <p key={paragraph}>{segments ? <LinkedText segments={segments} /> : paragraph}</p>; })}
       </div>
       {section.table && <div className="mt-7 overflow-x-auto rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy" role="region" aria-label={section.table.caption} tabIndex={0}>
         <table className="w-full min-w-[38rem] border-collapse text-left text-sm leading-7">

@@ -8,6 +8,7 @@ import { ArticleFooter, AuthorByline } from '@/components/ArticleAuthor';
 import { ConsultationCta } from '@/components/ConsultationCta';
 import { CountryFlag } from '@/components/CountryFlag';
 import { PlanningLinks } from '@/components/PlanningLinks';
+import { RelatedArticles } from '@/components/RelatedArticles';
 import { ScrollReveal } from '@/components/ScrollReveal';
 import { insightSlugs } from '@/content/insights';
 import {
@@ -249,6 +250,7 @@ function Article({ locale, c, experience }: { locale: string; c: TopCountriesCon
               </div>
             </Section>
             <ArticleFooter locale={locale} />
+            <RelatedArticles locale={locale} path={article.path} />
 
             <div className="mt-16 border-t border-navy/10 pt-10">
               <h3 className="mb-4 font-serif text-lg font-semibold text-navy">{t('relatedServices')}</h3>

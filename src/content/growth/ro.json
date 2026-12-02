@@ -10,5 +10,6 @@
   "editorialLabel": "Despre echipa care a pregătit acest ghid",
   "analyticsText": "Cu acordul dumneavoastră, PostHog măsoară vizitele, sursele de trafic, utilizarea listei și solicitările trimise. Nu trimitem nume, adrese de e-mail, numere de telefon sau mesaje către PostHog. Înregistrarea sesiunilor și captarea automată a interacțiunilor cu formularele sunt dezactivate. Datele sunt trimise în cloudul UE al PostHog. Puteți retrage acordul din setările cookie din subsol.",
   "disclaimer": "Acest articol oferă informații generale, nu consultanță juridică sau fiscală. Pentru situația dumneavoastră, {contact}.",
-  "disclaimerContact": "contactați-ne"
+  "disclaimerContact": "contactați-ne",
+  "relatedArticles": "Articole conexe"
 }

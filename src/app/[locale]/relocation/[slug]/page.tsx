@@ -10,6 +10,9 @@ import { FAQSchema, ServiceSchema, getAreaCountries } from '@/components/Structu
 import { locales } from '@/i18n/config';
 import { PlanningLinks } from '@/components/PlanningLinks';
 import { AuthorByline, ArticleFooter } from '@/components/ArticleAuthor';
+import { LinkedText } from '@/components/LinkedText';
+import { RelatedArticles } from '@/components/RelatedArticles';
+import { linkArticleTexts } from '@/lib/internal-links';
 import { authorSchema } from '@/lib/author';
 import {
   getConversionCopy,
@@ -80,6 +83,9 @@ export default async function RelocationPathPage({ params }: Props) {
       answer: path.proofPoints.slice(1).join(' ') || path.description,
     },
   ]).filter((item) => item.question && item.answer);
+  const linked = linkArticleTexts([...path.workstreams, ...faqItems.map((item) => item.answer)], locale, `/relocation/${path.slug}`);
+  const linkedWorkstreams = linked.slice(0, path.workstreams.length);
+  const linkedAnswers = linked.slice(path.workstreams.length);
 
   return (
     <>
@@ -202,7 +208,7 @@ export default async function RelocationPathPage({ params }: Props) {
                 <span className="text-xs font-medium uppercase tracking-label text-gold">
                   {copy.relocationPage.workstream} {String(index + 1).padStart(2, '0')}
                 </span>
-                <p className="mt-4 text-base font-medium leading-relaxed text-charcoal/80">{workstream}</p>
+                <p className="mt-4 text-base font-medium leading-relaxed text-charcoal/80"><LinkedText segments={linkedWorkstreams[index]} /></p>
               </div>
             ))}
           </div>
@@ -249,7 +255,7 @@ export default async function RelocationPathPage({ params }: Props) {
                   {item.question}
                 </h3>
                 <p className="text-sm font-light leading-relaxed text-charcoal/80">
-                  {item.answer}
+                  <LinkedText segments={linkedAnswers[index]} />
                 </p>
               </div>
             ))}
@@ -298,6 +304,7 @@ export default async function RelocationPathPage({ params }: Props) {
       <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
           <ArticleFooter locale={locale} />
+          <RelatedArticles locale={locale} path={`/relocation/${path.slug}`} />
         </div>
         <PlanningLinks locale={locale} guides={['swiss-residency-permits-guide', 'relocating-to-switzerland-timeline']} services={['residency', 'assetStructuring', 'lumpSum']} destinations />
       </section>

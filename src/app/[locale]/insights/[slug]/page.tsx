@@ -17,6 +17,9 @@ import { SourceNotes } from '@/components/SourceNotes';
 import { PlanningLinks } from '@/components/PlanningLinks';
 import { getGrowthCopy, type GrowthCopy } from '@/lib/growth-copy';
 import { AuthorByline, ArticleFooter } from '@/components/ArticleAuthor';
+import { LinkedText } from '@/components/LinkedText';
+import { RelatedArticles } from '@/components/RelatedArticles';
+import { linkArticleTexts } from '@/lib/internal-links';
 import { author, authorSchema } from '@/lib/author';
 
 type Props = {
@@ -105,6 +108,8 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
     }
     sections.push(section);
   }
+
+  const linkedSections = linkArticleTexts(sections.map((section) => section.content), locale, `/insights/${slug}`);
 
   // Related services
   const relatedServices = meta.relatedServices;
@@ -241,7 +246,7 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
                     </h3>
                   )}
                   <p className="max-w-[72ch] text-charcoal/80 leading-relaxed text-base whitespace-pre-line">
-                    {section.content}
+                    <LinkedText segments={linkedSections[i]} />
                   </p>
                 </div>
               </ScrollReveal>
@@ -249,6 +254,7 @@ function ArticleInner({ locale, slug, copy, growth }: { locale: string; slug: In
             {locale === 'en' && localKnowledgeSlugs.has(slug) && <LocalKnowledge topic={slug} />}
             {sources && <SourceNotes copy={copy} sources={sources} locale={locale} updated updatedDate={getInsightRevisionDate(locale)} />}
             <ArticleFooter locale={locale} />
+            <RelatedArticles locale={locale} path={`/insights/${slug}`} />
 
             {/* Related Services */}
             {relatedServices.length > 0 && (
