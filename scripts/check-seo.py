@@ -112,7 +112,9 @@ def check_page(url):
             assert authored and all(s['author']['@type'] == 'Person' and s['author']['url'] == f'{SITE}/{locale}/about#robin-roy-krigslund-hansen' for s in authored), 'author must be Robin (Person)'
         for schema in page.schemas:
             if schema.get('@type') == 'Article' and schema.get('citation'):
-                if '/insights/' in path:
+                if path.endswith('/insights/top-20-countries-moving-to-switzerland'):
+                    expected_date = '2026-12-02'
+                elif '/insights/' in path:
                     expected_date = '2026-09-10' if path.startswith('/en/') else '2026-09-11'
                 elif path.startswith('/en/guides/'):
                     expected_date = GUIDE_DATES[path.rsplit('/', 1)[1]]
