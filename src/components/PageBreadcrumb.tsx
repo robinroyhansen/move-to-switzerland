@@ -5,7 +5,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { BreadcrumbSchema } from './BreadcrumbSchema';
 import { serviceSlugToKey } from '@/lib/services';
 import { insightSlugs, type InsightSlug } from '@/content/insights';
-import { englishOnlyInsights } from '@/content/insights/english-only';
+import { topCountriesTitles } from '@/content/insights/top-countries/titles';
 
 const siteUrl = 'https://move-to-switzerland.com';
 
@@ -53,7 +53,7 @@ export function PageBreadcrumb() {
       name = t(`insights.articles.${segments[1]}.title`);
     }
 
-    if (!name) name = englishOnlyInsights.find((article) => article.path === currentPath)?.title;
+    if (!name && currentPath === '/insights/top-20-countries-moving-to-switzerland') name = topCountriesTitles[locale as keyof typeof topCountriesTitles] ?? topCountriesTitles.en;
 
     if (!name && segments[0] === 'relocation') {
       const key = `conversionCopy.relocationPaths.${segments[1]}.title`;

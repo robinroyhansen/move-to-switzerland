@@ -7,7 +7,7 @@ import { locales, swissArrivalLocales } from '@/i18n/config';
 import { serviceSlugs } from '@/lib/services';
 import { relocationPathSlugs, getRelocationPath } from '@/lib/conversion-copy';
 import { insightSlugs } from '@/content/insights';
-import { englishOnlyInsights } from '@/content/insights/english-only';
+import { topCountriesInsight } from '@/content/insights/top-countries';
 
 const baseUrl = 'https://move-to-switzerland.com';
 const swissArrivalBaseUrl = 'https://swissarrival.com';
@@ -15,7 +15,7 @@ const staticPages = ['', '/services', '/why-switzerland', '/cantons', '/case-stu
 const swissArrivalHosts = new Set(['swissarrival.com', 'www.swissarrival.com']);
 const servicePages = Object.values(serviceSlugs).map((slug) => `/services/${slug}`);
 const relocationPages = relocationPathSlugs.map((slug) => `/relocation/${slug}`);
-const insightPages = insightSlugs.map((slug) => `/insights/${slug}`);
+const insightPages = [topCountriesInsight.path, ...insightSlugs.map((slug) => `/insights/${slug}`)];
 const allPages = [...staticPages, ...servicePages, ...relocationPages, ...insightPages];
 
 export const dynamic = 'force-dynamic';
@@ -57,10 +57,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   for (const resource of englishResources) {
     const url = `${baseUrl}/en${resource.path}`;
-    entries.push({ url, alternates: { languages: { en: url } } });
-  }
-  for (const article of englishOnlyInsights) {
-    const url = `${baseUrl}/en${article.path}`;
     entries.push({ url, alternates: { languages: { en: url } } });
   }
   for (const guide of guides) {

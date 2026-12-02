@@ -2,7 +2,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import Image from 'next/image';
 import { Link } from '@/i18n/routing';
 import { insightSlugs, insights } from '@/content/insights';
-import { englishOnlyInsights } from '@/content/insights/english-only';
+import { getTopCountriesContent, topCountriesInsight } from '@/content/insights/top-countries';
 import { ScrollReveal } from '@/components/ScrollReveal';
 
 const categoryColors: Record<string, string> = {
@@ -29,7 +29,19 @@ export function InsightsContent() {
     excerpt: t(`articles.${slug}.excerpt`),
     dateLabel: t(`articles.${slug}.date`),
   }));
-  const articles = locale === 'en' ? [...englishOnlyInsights, ...translated] : translated;
+  const top = getTopCountriesContent(locale);
+  const latest = {
+    path: topCountriesInsight.path,
+    image: topCountriesInsight.image,
+    imageAlt: top.imageAlt,
+    category: topCountriesInsight.category,
+    categoryLabel: top.categoryLabel,
+    readTime: top.readTime,
+    title: top.title,
+    excerpt: top.excerpt,
+    dateLabel: new Intl.DateTimeFormat(`${locale === 'no' ? 'nb' : locale === 'en' ? 'en-US' : locale}-u-ca-gregory-nu-latn`, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(topCountriesInsight.date)),
+  };
+  const articles = [latest, ...translated];
 
   return (
     <>

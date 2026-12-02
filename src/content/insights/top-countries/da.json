@@ -1,0 +1,111 @@
+{
+  "seoTitle": "Top 20 lande, der vil flytte til Schweiz (2026)",
+  "description": "Israel, USA og Norge fører: de 20 lande med størst interesse for at flytte til Schweiz, målt på andel af Google-søgninger, juni til november 2026.",
+  "title": "Hvem vil flytte til Schweiz lige nu? De 20 største lande",
+  "excerpt": "Israel, USA og Norge fører blandt de lande, hvor folk lige nu undersøger en flytning til Schweiz. Se top 20 efter andel af Google-søgninger.",
+  "imageAlt": "Zürichs gamle bydel og floden Limmat i skumringen",
+  "categoryLabel": "Flytning",
+  "readTime": "4 min. læsning",
+  "updatedLabel": "Senest opdateret",
+  "flagAlt": "{country}s flag",
+  "countries": {
+    "IL": "Israel", "US": "USA", "NO": "Norge", "DE": "Tyskland", "DK": "Danmark",
+    "RO": "Rumænien", "NL": "Holland", "ES": "Spanien", "GB": "Storbritannien", "IN": "Indien",
+    "IT": "Italien", "TR": "Tyrkiet", "FR": "Frankrig", "BR": "Brasilien", "SA": "Saudi-Arabien",
+    "RU": "Rusland", "BE": "Belgien", "HK": "Hongkong", "CA": "Canada", "KR": "Sydkorea"
+  },
+  "intro": [
+    "Israel, USA og Norge fører listen over lande, hvor folk lige nu undersøger en flytning til Schweiz. I de seneste seks måneder stod disse 20 lande for 73 % af alle Google-søgninger uden for Schweiz, der viste vores flytteguider.",
+    "Interessen for at flytte til Schweiz er langt større end tidligere. På verdensplan har Google-søgninger efter \"move to switzerland\" de seneste fem år ligget 300 % over de fem år før, ifølge Google Trends. Vi mærker det også selv: Antallet af henvendelser, vi får, stiger markant hver måned, og vores website har hver måned besøgende fra 70 til 90 lande. Herunder kan du se, hvor interessen kommer fra i dag."
+  ],
+  "chartTitle": "Andel af søgninger uden for Schweiz, top 20 lande",
+  "tableCaption": "Andel af alle Google-søgninger uden for Schweiz, 1. juni til 30. november 2026.",
+  "colCountry": "Land",
+  "colShare": "Andel af søgninger",
+  "sections": [
+    {
+      "id": "top-20",
+      "heading": "De 20 største lande",
+      "table": true,
+      "paragraphs": [
+        "De øvrige 154 lande deler de resterende 26,7 %. Iran (1,2 %), Singapore (1,1 %) og De Forenede Arabiske Emirater (1,0 %) er lige uden for listen.",
+        "Vi hører også fra mange, der bor i De Forenede Arabiske Emirater, især i Dubai. Mange af dem kontakter os, mens de er uden for Emiraterne, så de er underrepræsenteret i tabellen ovenfor."
+      ]
+    },
+    {
+      "heading": "Det skiller sig ud",
+      "paragraphs": [
+        "**Israel ligger klart først.** Mere end hver tiende søgning fra udlandet kom fra Israel, foran det langt større USA. Israelere har ikke fri bevægelighed til Schweiz, så de fleste flytninger starter med en schweizisk arbejdsgiver, et eget selskab eller familiebånd.",
+        "**Omkring en tredjedel kommer fra lande med fri bevægelighed.** Norge og de otte EU-lande i top 20 står tilsammen for 34,8 % af alle søgninger. Deres borgere kan flytte til Schweiz med en arbejdskontrakt under [aftalen om fri bevægelighed med EU og EFTA](https://www.sem.admin.ch/en/eu-efta-citizens-living-and-working-in-switzerland). Norge (5,6 %) og Danmark (4,7 %) ligger begge over langt større lande som Frankrig og Italien. Rumænien (4,4 %) er det højest placerede land fra Østeuropa.",
+        "**De resterende 38,5 % kommer fra lande uden for EU og EFTA.** USA, Israel, Storbritannien, Indien, Tyrkiet, Brasilien, Saudi-Arabien, Rusland, Hongkong, Canada og Sydkorea udgør resten af listen. Fra disse lande lukker Schweiz primært [kvalificeret arbejdskraft](https://www.sem.admin.ch/en/non-eu-efta-nationals) ind, hvor arbejdsgiveren kan vise, at der ikke kunne findes en egnet kandidat i Schweiz eller EU. Siden Brexit gælder det også Storbritannien.",
+        "**Golfen og Asien er på vej frem.** Saudi-Arabien, Hongkong og Sydkorea er alle i top 20, og Singapore og De Forenede Arabiske Emirater følger lige efter. Vores guide til at [købe bolig i Schweiz som udlænding](/da/insights/lex-koller-swiss-real-estate) er i sin arabiske udgave en af sidens mest besøgte sider."
+      ]
+    },
+    {
+      "heading": "Det handler ikke kun om skat",
+      "paragraphs": [
+        "Lavere skat er kun en del af historien. Nogle af dem, der kontakter os, kom første gang til Schweiz som besøgende og besluttede at blive. Andre søger frem for alt tryghed og stabilitet for sig selv og deres familie."
+      ]
+    },
+    {
+      "heading": "Interessen toppede i 2025 og 2026",
+      "paragraphs": [
+        "Ifølge Google Trends steg søgningerne efter \"move to switzerland\" på verdensplan støt fra 2022 og nåede deres højeste niveau i sommeren 2025. De holdt sig tæt på toppen frem til midten af 2026 med endnu et højdepunkt omkring juni 2026. Over de seneste fem år lå de 300 % højere end i de fem år før.",
+        "Inden for Schweiz voksede samme søgning endnu hurtigere: 800 % over de foregående fem år, med toppen omkring årsskiftet til 2026. Mange af disse søgninger kommer formentlig fra folk, der allerede er i Schweiz på et kort ophold, eller som hjælper familie og kolleger med at planlægge deres flytning.",
+        "De seneste uger er markant roligere i begge kurver. De nyeste uger i Google Trends er ofte ufuldstændige, så det er for tidligt at kalde det et vendepunkt."
+      ]
+    },
+    {
+      "heading": "Hvor i Schweiz søgningerne kommer fra",
+      "paragraphs": [
+        "Inden for Schweiz er interessen størst i kantonen Zug, efterfulgt af Zürich, Genève, Basel-Stadt og kantonen Schwyz. Alle fem huser mange internationale virksomheder, og Zug og Schwyz har nogle af landets laveste skatter. De er populære blandt nytilflyttere, der søger job, bolig og [internationale skoler](/da/insights/best-international-schools-zurich-zug-schwyz)."
+      ]
+    },
+    {
+      "heading": "Hvis du overvejer at flytte",
+      "paragraphs": [
+        "Dit første spørgsmål er, hvilken tilladelse du kan få, og det afhænger af dit pas. Borgere fra EU- og EFTA-lande som Tyskland, Danmark, Rumænien eller Norge kan flytte med en arbejdskontrakt eller dokumentation for egne midler. Alle andre, fra USA til Israel og Indien, har som regel brug for en schweizisk arbejdsgiver, der søger for dem."
+      ],
+      "items": [
+        "[Sådan flytter du til Schweiz, trin for trin (på engelsk)](/en/guides/how-to-move-to-switzerland)",
+        "[Schweiziske opholdstilladelser forklaret](/da/insights/swiss-residency-permits-guide)",
+        "Landeguider: [fra USA](/da/relocation/from-usa), [fra Storbritannien](/da/relocation/from-uk), [fra Tyskland](/da/relocation/from-germany), [fra Norge](/da/relocation/from-norway), [fra Danmark](/da/relocation/from-denmark)"
+      ]
+    },
+    {
+      "heading": "Om tallene",
+      "items": [
+        "**Kilde:** Google Search Console for move-to-switzerland.com, 1. juni til 30. november 2026. Hver andel er et lands visninger i søgeresultaterne (eksponeringer) delt med alle visninger fra 174 lande uden for Schweiz. Søgninger fra Schweiz er ikke medregnet.",
+        "**Land, ikke nationalitet:** Google registrerer, hvor den søgende befinder sig, ikke vedkommendes pas. En brite, der bor i Spanien, tæller som Spanien.",
+        "**Sprog:** Sitet udgives på mange sprog, blandt andet hebraisk, rumænsk, norsk, arabisk og tyrkisk. Det gør det mere synligt i de lande, hvilket øger deres andele.",
+        "**Trends:** Google Trends, søgeord \"move to switzerland\", de seneste fem år, hele verden og Schweiz, set den 2. december 2026. Trends viser relativ interesse (0 til 100), ikke søgevolumener."
+      ]
+    }
+  ],
+  "sourcesHeading": "Officielle kilder om tilladelser",
+  "sources": [
+    { "title": "SEM: EU/EFTA-borgere – bo og arbejde i Schweiz (på engelsk)", "url": "https://www.sem.admin.ch/en/eu-efta-citizens-living-and-working-in-switzerland" },
+    { "title": "SEM: Borgere fra lande uden for EU/EFTA (på engelsk)", "url": "https://www.sem.admin.ch/en/non-eu-efta-nationals" },
+    { "title": "ch.ch: Arbejde i Schweiz som udlænding (på engelsk)", "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/working-in-switzerland/" },
+    { "title": "ch.ch: Tilladelser til at bo i Schweiz (på engelsk)", "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/permits-for-living-in-switzerland/" }
+  ],
+  "faqHeading": "Ofte stillede spørgsmål",
+  "faq": [
+    {
+      "q": "Kan jeg flytte til Schweiz uden et job?",
+      "a": "Er du borger i et EU- eller EFTA-land, ja: Du kan bo i Schweiz uden at arbejde, hvis du har tilstrækkelige økonomiske midler og en passende syge- og ulykkesforsikring. Borgere fra andre lande, der ikke skal arbejde, skal søge hos den kantonale myndighed, før de ankommer, og formue, et boligkøb eller et selskab giver ikke i sig selv ret til at bo her."
+    },
+    {
+      "q": "Hvilken tilladelse får jeg?",
+      "a": "De fleste, der flytter til Schweiz for at bo og arbejde, får en B-opholdstilladelse, mens kortere ophold kan give en L-tilladelse til kortvarigt ophold. En C-etableringstilladelse kan følge efter fem eller ti år, afhængigt af nationalitet, gældende aftaler og integration. Den præcise kategori afhænger af din nationalitet, formålet med opholdet og myndighedens afgørelse."
+    },
+    {
+      "q": "Skal EU-borgere have visum?",
+      "a": "Nej. EU- og EFTA-borgere kan opholde sig i Schweiz i op til 90 dage inden for seks måneder uden tilladelse. Ved længere ophold melder de sig hos myndigheden der, hvor de skal bo, på grundlag af arbejde, selvstændig virksomhed eller tilstrækkelige midler."
+    },
+    {
+      "q": "Hvor lang tid tager det?",
+      "a": "Der er ingen fast national sagsbehandlingstid: Den afhænger af din nationalitet, formålet med opholdet og kantonen. EU- og EFTA-borgere melder sig efter ankomsten, mens ansøgningen for folk fra andre lande, ofte indgivet af den schweiziske arbejdsgiver, afgøres før flytningen. Fastlæg flyttedatoen til sidst, når tilladelse, skolestart og bolig passer sammen."
+    }
+  ]
+}

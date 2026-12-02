@@ -1,0 +1,111 @@
+{
+  "seoTitle": "Top 20 Countries Looking to Move to Switzerland (2026)",
+  "description": "Israel, the United States and Norway lead. See the top 20 countries looking to move to Switzerland, by share of Google searches, June to November 2026.",
+  "title": "Who wants to move to Switzerland right now? The top 20 countries",
+  "excerpt": "Israel, the United States and Norway lead the countries looking into a move to Switzerland right now. See the top 20 by share of Google searches.",
+  "imageAlt": "Zurich old town and the Limmat river at dusk",
+  "categoryLabel": "Relocation",
+  "readTime": "4 min read",
+  "updatedLabel": "Last updated",
+  "flagAlt": "Flag of {country}",
+  "countries": {
+    "IL": "Israel", "US": "United States", "NO": "Norway", "DE": "Germany", "DK": "Denmark",
+    "RO": "Romania", "NL": "Netherlands", "ES": "Spain", "GB": "United Kingdom", "IN": "India",
+    "IT": "Italy", "TR": "Turkey", "FR": "France", "BR": "Brazil", "SA": "Saudi Arabia",
+    "RU": "Russia", "BE": "Belgium", "HK": "Hong Kong", "CA": "Canada", "KR": "South Korea"
+  },
+  "intro": [
+    "Israel, the United States and Norway lead the countries looking into a move to Switzerland right now. Over the last six months, the top 20 countries made up 73% of all Google searches from outside Switzerland that showed our relocation guides.",
+    "Interest in moving to Switzerland is far higher than it used to be. Worldwide, Google searches for \"move to switzerland\" over the past five years are 300% above the five years before, according to Google Trends. We feel it ourselves too: the number of inquiries we receive goes up significantly every month, and our website has visitors from 70 to 90 countries each month. Below is where that interest comes from today."
+  ],
+  "chartTitle": "Share of searches from outside Switzerland, top 20 countries",
+  "tableCaption": "Share of all Google searches from outside Switzerland, 1 June to 30 November 2026.",
+  "colCountry": "Country",
+  "colShare": "Share of searches",
+  "sections": [
+    {
+      "id": "top-20",
+      "heading": "The top 20 countries",
+      "table": true,
+      "paragraphs": [
+        "The other 154 countries share the remaining 26.7%. Iran (1.2%), Singapore (1.1%) and the United Arab Emirates (1.0%) just miss the list.",
+        "We also hear from many people who live in the United Arab Emirates, especially Dubai. Many of them contact us while they are outside the UAE, so they are underrepresented in the table above."
+      ]
+    },
+    {
+      "heading": "What stands out",
+      "paragraphs": [
+        "**Israel is clearly first.** More than one in ten searches from abroad came from Israel, ahead of the much larger United States. Israelis have no free movement to Switzerland, so most moves start with a Swiss employer, a company of their own or a family tie.",
+        "**About a third comes from countries with free movement.** Norway and the eight EU countries in the top 20 add up to 34.8% of all searches. Their citizens can move to Switzerland with a job contract under the [free movement agreement with the EU and EFTA](https://www.sem.admin.ch/en/eu-efta-citizens-living-and-working-in-switzerland). Norway (5.6%) and Denmark (4.7%) both rank above much larger countries such as France and Italy. Romania (4.4%) is the highest-ranked country from Eastern Europe.",
+        "**The other 38.5% comes from outside the EU and EFTA.** The United States, Israel, the United Kingdom, India, Turkey, Brazil, Saudi Arabia, Russia, Hong Kong, Canada and South Korea make up the rest of the list. For these countries Switzerland admits mainly [qualified workers](https://www.sem.admin.ch/en/non-eu-efta-nationals) whose employer shows that no suitable candidate was found in Switzerland or the EU. Since Brexit, that includes the United Kingdom.",
+        "**The Gulf and Asia are rising names.** Saudi Arabia, Hong Kong and South Korea all make the top 20, and Singapore and the United Arab Emirates follow right behind. Our guide to [buying property in Switzerland as a foreigner](/en/insights/lex-koller-swiss-real-estate) is, in its Arabic version, one of the site's most-seen pages."
+      ]
+    },
+    {
+      "heading": "It is not only about tax",
+      "paragraphs": [
+        "Lower taxes are only part of the story. Some of the people who contact us came to Switzerland for the first time as visitors and decided to stay. Others are looking above all for safety and stability for themselves and their families."
+      ]
+    },
+    {
+      "heading": "Interest peaked in 2025 and 2026",
+      "paragraphs": [
+        "Worldwide searches for \"move to switzerland\" rose steadily from 2022 and reached their highest level in summer 2025, according to Google Trends. They stayed close to that peak until mid-2026, with a second high point around June 2026. Over the past five years they were 300% higher than in the five years before.",
+        "Inside Switzerland the same search grew even faster: 800% above the previous five years, with its peak around the turn of 2026. Many of these searches likely come from people already in Switzerland on a short stay, or helping family and colleagues plan their move.",
+        "The most recent weeks are much quieter in both charts. Google Trends' latest weeks are often incomplete, so it is too early to call this a turning point."
+      ]
+    },
+    {
+      "heading": "Where in Switzerland the searches come from",
+      "paragraphs": [
+        "Within Switzerland, interest is highest in the Canton of Zug, followed by Zurich, Geneva, Basel-Stadt and the Canton of Schwyz. All five are home to many international companies, and Zug and Schwyz have some of the lowest taxes in the country. They are popular with newcomers looking for jobs, homes and [international schools](/en/insights/best-international-schools-zurich-zug-schwyz)."
+      ]
+    },
+    {
+      "heading": "If you are thinking about the move",
+      "paragraphs": [
+        "Your first question is which permit you can get, and that depends on your passport. Citizens of EU and EFTA countries, such as Germany, Denmark, Romania or Norway, can move with a job contract or proof of their own means. Everyone else, from the United States to Israel and India, usually needs a Swiss employer to apply for them."
+      ],
+      "items": [
+        "[How to move to Switzerland, step by step](/en/guides/how-to-move-to-switzerland)",
+        "[Swiss residency permits explained](/en/insights/swiss-residency-permits-guide)",
+        "Country guides: [from the USA](/en/relocation/from-usa), [from the UK](/en/relocation/from-uk), [from Germany](/en/relocation/from-germany), [from Norway](/en/relocation/from-norway), [from Denmark](/en/relocation/from-denmark)"
+      ]
+    },
+    {
+      "heading": "About the numbers",
+      "items": [
+        "**Source:** Google Search Console for move-to-switzerland.com, 1 June to 30 November 2026. Each share is a country's search appearances (impressions) divided by all appearances from 174 countries outside Switzerland. Searches from Switzerland are left out.",
+        "**Country, not nationality:** Google records where the searcher is, not their passport. A Briton living in Spain counts as Spain.",
+        "**Languages:** the site is published in many languages, including Hebrew, Romanian, Norwegian, Arabic and Turkish. That makes it more visible in those countries, which lifts their shares.",
+        "**Trends:** Google Trends, search term \"move to switzerland\", past five years, worldwide and Switzerland, as seen on 2 December 2026. Trends shows relative interest (0 to 100), not search volumes."
+      ]
+    }
+  ],
+  "sourcesHeading": "Official sources on permits",
+  "sources": [
+    { "title": "SEM: EU/EFTA citizens – living and working in Switzerland", "url": "https://www.sem.admin.ch/en/eu-efta-citizens-living-and-working-in-switzerland" },
+    { "title": "SEM: Non-EU/EFTA nationals", "url": "https://www.sem.admin.ch/en/non-eu-efta-nationals" },
+    { "title": "ch.ch: Working in Switzerland as a foreign national", "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/working-in-switzerland/" },
+    { "title": "ch.ch: Permits for living in Switzerland", "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/permits-for-living-in-switzerland/" }
+  ],
+  "faqHeading": "Frequently asked questions",
+  "faq": [
+    {
+      "q": "Can I move to Switzerland without a job?",
+      "a": "If you are a citizen of an EU or EFTA country, yes: you can live in Switzerland without working if you have sufficient financial resources and adequate health and accident insurance. Citizens of other countries who do not intend to work must apply to the cantonal authority before they arrive, and wealth, a property purchase or a company registration does not by itself give a right to live here."
+    },
+    {
+      "q": "Which permit will I get?",
+      "a": "Most people who move to live and work in Switzerland receive a B residence permit, while shorter stays can lead to an L short-stay permit. A C settlement permit may follow after five or ten years, depending on nationality, applicable agreements and integration. The exact category depends on your nationality, the purpose of your stay and the authority's decision."
+    },
+    {
+      "q": "Do EU citizens need a visa?",
+      "a": "No. EU and EFTA citizens can stay in Switzerland for up to 90 days within six months without a permit. For a longer stay, they register with the authority where they will live, on the basis of work, self-employment or sufficient means."
+    },
+    {
+      "q": "How long does it take?",
+      "a": "There is no national processing time: it depends on your nationality, the purpose of your stay and the canton. EU and EFTA citizens register after they arrive, while for people from other countries the application, often filed by the Swiss employer, is decided before the move. Fix your moving date last, once the permit, school start and housing line up."
+    }
+  ]
+}

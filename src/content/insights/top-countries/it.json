@@ -1,0 +1,111 @@
+{
+  "seoTitle": "I 20 Paesi che vogliono trasferirsi in Svizzera (2026)",
+  "description": "Israele, Stati Uniti e Norvegia in testa: i 20 Paesi più interessati a trasferirsi in Svizzera, in base alla quota di ricerche Google nel 2026.",
+  "title": "Chi vuole trasferirsi in Svizzera oggi? I primi 20 Paesi",
+  "excerpt": "Israele, Stati Uniti e Norvegia guidano i Paesi da cui oggi si valuta un trasferimento in Svizzera. La top 20 per quota di ricerche Google.",
+  "imageAlt": "Il centro storico di Zurigo e il fiume Limmat al tramonto",
+  "categoryLabel": "Trasferimento",
+  "readTime": "4 min di lettura",
+  "updatedLabel": "Ultimo aggiornamento",
+  "flagAlt": "Bandiera: {country}",
+  "countries": {
+    "IL": "Israele", "US": "Stati Uniti", "NO": "Norvegia", "DE": "Germania", "DK": "Danimarca",
+    "RO": "Romania", "NL": "Paesi Bassi", "ES": "Spagna", "GB": "Regno Unito", "IN": "India",
+    "IT": "Italia", "TR": "Turchia", "FR": "Francia", "BR": "Brasile", "SA": "Arabia Saudita",
+    "RU": "Russia", "BE": "Belgio", "HK": "Hong Kong", "CA": "Canada", "KR": "Corea del Sud"
+  },
+  "intro": [
+    "Israele, Stati Uniti e Norvegia guidano la classifica dei Paesi da cui oggi si valuta un trasferimento in Svizzera. Negli ultimi sei mesi questi 20 Paesi hanno rappresentato il 73% di tutte le ricerche Google effettuate fuori dalla Svizzera in cui sono comparse le nostre guide al trasferimento.",
+    "L'interesse per un trasferimento in Svizzera è molto più alto di un tempo. Secondo Google Trends, negli ultimi cinque anni le ricerche Google per \"move to switzerland\" in tutto il mondo sono state superiori del 300% rispetto ai cinque anni precedenti. Lo notiamo anche noi: il numero di richieste che riceviamo cresce sensibilmente ogni mese e il nostro sito ha ogni mese visitatori da 70 a 90 Paesi. Ecco da dove arriva oggi questo interesse."
+  ],
+  "chartTitle": "Quota di ricerche effettuate fuori dalla Svizzera, primi 20 Paesi",
+  "tableCaption": "Quota sul totale delle ricerche Google effettuate fuori dalla Svizzera, dal 1° giugno al 30 novembre 2026.",
+  "colCountry": "Paese",
+  "colShare": "Quota di ricerche",
+  "sections": [
+    {
+      "id": "top-20",
+      "heading": "I primi 20 Paesi",
+      "table": true,
+      "paragraphs": [
+        "Gli altri 154 Paesi si dividono il restante 26,7%. Iran (1,2%), Singapore (1,1%) ed Emirati Arabi Uniti (1,0%) restano appena fuori dalla lista.",
+        "Ci contattano anche molte persone che vivono negli Emirati Arabi Uniti, soprattutto a Dubai. Molte di loro ci scrivono mentre si trovano fuori dagli Emirati, per questo sono sottorappresentate nella tabella."
+      ]
+    },
+    {
+      "heading": "Cosa emerge",
+      "paragraphs": [
+        "**Israele è nettamente primo.** Più di una ricerca su dieci dall'estero è arrivata da Israele, davanti agli Stati Uniti, un Paese molto più grande. Gli israeliani non godono della libera circolazione con la Svizzera, quindi la maggior parte dei trasferimenti parte da un datore di lavoro svizzero, da un'azienda propria o da legami familiari.",
+        "**Circa un terzo arriva da Paesi con libera circolazione.** Norvegia e gli otto Paesi UE della top 20 sommano il 34,8% di tutte le ricerche. I loro cittadini possono trasferirsi in Svizzera con un contratto di lavoro in base all'[accordo sulla libera circolazione con l'UE e l'AELS](https://www.sem.admin.ch/en/eu-efta-citizens-living-and-working-in-switzerland). Norvegia (5,6%) e Danimarca (4,7%) si piazzano entrambe davanti a Paesi molto più grandi come Francia e Italia. La Romania (4,4%) è il Paese dell'Europa orientale meglio classificato.",
+        "**Il restante 38,5% arriva da fuori l'UE e l'AELS.** Stati Uniti, Israele, Regno Unito, India, Turchia, Brasile, Arabia Saudita, Russia, Hong Kong, Canada e Corea del Sud completano la lista. Da questi Paesi la Svizzera ammette soprattutto [lavoratori qualificati](https://www.sem.admin.ch/en/non-eu-efta-nationals) il cui datore di lavoro dimostra di non aver trovato un candidato idoneo in Svizzera o nell'UE. Dopo la Brexit, questo vale anche per il Regno Unito.",
+        "**Golfo e Asia in crescita.** Arabia Saudita, Hong Kong e Corea del Sud entrano tutte nella top 20, e Singapore ed Emirati Arabi Uniti seguono subito dietro. La nostra guida all'[acquisto di immobili in Svizzera da stranieri](/it/insights/lex-koller-swiss-real-estate) è, nella versione araba, una delle pagine più viste del sito."
+      ]
+    },
+    {
+      "heading": "Non è solo una questione di tasse",
+      "paragraphs": [
+        "Le tasse più basse sono solo una parte della storia. Alcune delle persone che ci contattano sono arrivate in Svizzera per la prima volta come visitatori e hanno deciso di restare. Altre cercano soprattutto sicurezza e stabilità per sé e per la propria famiglia."
+      ]
+    },
+    {
+      "heading": "L'interesse ha toccato il massimo nel 2025 e nel 2026",
+      "paragraphs": [
+        "Secondo Google Trends, le ricerche mondiali per \"move to switzerland\" sono cresciute costantemente dal 2022 e hanno raggiunto il livello più alto nell'estate 2025. Sono rimaste vicine a quel picco fino a metà 2026, con un secondo massimo intorno a giugno 2026. Negli ultimi cinque anni sono state superiori del 300% rispetto ai cinque anni precedenti.",
+        "In Svizzera la stessa ricerca è cresciuta ancora più in fretta: +800% rispetto ai cinque anni precedenti, con il picco intorno al passaggio al 2026. Molte di queste ricerche vengono probabilmente da persone già in Svizzera per un breve soggiorno, o che aiutano familiari e colleghi a pianificare il trasferimento.",
+        "Le ultime settimane sono molto più tranquille in entrambi i grafici. Le settimane più recenti di Google Trends sono spesso incomplete, quindi è presto per parlare di inversione di tendenza."
+      ]
+    },
+    {
+      "heading": "Da dove arrivano le ricerche in Svizzera",
+      "paragraphs": [
+        "In Svizzera l'interesse è più alto nel Cantone di Zugo, seguito da Zurigo, Ginevra, Basilea Città e dal Cantone di Svitto. Tutti e cinque ospitano molte aziende internazionali, e Zugo e Svitto hanno alcune delle tasse più basse del Paese. Sono apprezzati dai nuovi arrivati che cercano lavoro, casa e [scuole internazionali](/it/insights/best-international-schools-zurich-zug-schwyz)."
+      ]
+    },
+    {
+      "heading": "Se state pensando al trasferimento",
+      "paragraphs": [
+        "La prima domanda è quale permesso potete ottenere, e dipende dal vostro passaporto. I cittadini dei Paesi UE e AELS, come Germania, Danimarca, Romania o Norvegia, possono trasferirsi con un contratto di lavoro o dimostrando di disporre di mezzi propri. Tutti gli altri, dagli Stati Uniti a Israele e all'India, hanno di solito bisogno di un datore di lavoro svizzero che presenti la domanda per loro."
+      ],
+      "items": [
+        "[Trasferirsi in Svizzera, passo dopo passo (in inglese)](/en/guides/how-to-move-to-switzerland)",
+        "[I permessi di soggiorno svizzeri spiegati](/it/insights/swiss-residency-permits-guide)",
+        "Guide per Paese: [dagli Stati Uniti](/it/relocation/from-usa), [dal Regno Unito](/it/relocation/from-uk), [dalla Germania](/it/relocation/from-germany), [dalla Norvegia](/it/relocation/from-norway), [dalla Danimarca](/it/relocation/from-denmark)"
+      ]
+    },
+    {
+      "heading": "Sui numeri",
+      "items": [
+        "**Fonte:** Google Search Console per move-to-switzerland.com, dal 1° giugno al 30 novembre 2026. Ogni quota è il numero di apparizioni nelle ricerche (impressioni) di un Paese diviso per tutte le apparizioni da 174 Paesi fuori dalla Svizzera. Le ricerche dalla Svizzera sono escluse.",
+        "**Paese, non nazionalità:** Google registra dove si trova chi cerca, non il suo passaporto. Una cittadina britannica che vive in Spagna conta per la Spagna.",
+        "**Lingue:** il sito è pubblicato in molte lingue, tra cui ebraico, rumeno, norvegese, arabo e turco. Questo lo rende più visibile in quei Paesi e ne aumenta la quota.",
+        "**Tendenze:** Google Trends, termine di ricerca \"move to switzerland\", ultimi cinque anni, mondo e Svizzera, consultato il 2 dicembre 2026. Trends mostra l'interesse relativo (da 0 a 100), non i volumi di ricerca."
+      ]
+    }
+  ],
+  "sourcesHeading": "Fonti ufficiali sui permessi",
+  "sources": [
+    { "title": "SEM: cittadini UE/AELS – vivere e lavorare in Svizzera (in inglese)", "url": "https://www.sem.admin.ch/en/eu-efta-citizens-living-and-working-in-switzerland" },
+    { "title": "SEM: cittadini di Stati non UE/AELS (in inglese)", "url": "https://www.sem.admin.ch/en/non-eu-efta-nationals" },
+    { "title": "ch.ch: Lavorare in Svizzera come straniero", "url": "https://www.ch.ch/it/lavoro/lavorare-in-svizzera-come-straniero/" },
+    { "title": "ch.ch: Permessi di soggiorno in Svizzera", "url": "https://www.ch.ch/it/stranieri-in-svizzera/entrare-e-soggiornare-in-svizzera/permesso-di-soggiorno/" }
+  ],
+  "faqHeading": "Domande frequenti",
+  "faq": [
+    {
+      "q": "Posso trasferirmi in Svizzera senza un lavoro?",
+      "a": "Se siete cittadini di un Paese UE o AELS, sì: potete vivere in Svizzera senza lavorare se disponete di mezzi finanziari sufficienti e di un'adeguata assicurazione malattia e infortuni. I cittadini di altri Paesi che non intendono lavorare devono presentare domanda all'autorità cantonale prima di arrivare, e patrimonio, acquisto di un immobile o costituzione di una società non danno di per sé il diritto di vivere qui."
+    },
+    {
+      "q": "Quale permesso otterrò?",
+      "a": "La maggior parte di chi si trasferisce per vivere e lavorare in Svizzera riceve un permesso di dimora B, mentre i soggiorni più brevi possono portare a un permesso di soggiorno di breve durata L. Un permesso di domicilio C può seguire dopo cinque o dieci anni, a seconda di nazionalità, accordi applicabili e integrazione. La categoria esatta dipende dalla vostra nazionalità, dallo scopo del soggiorno e dalla decisione dell'autorità."
+    },
+    {
+      "q": "I cittadini UE hanno bisogno di un visto?",
+      "a": "No. I cittadini UE e AELS possono soggiornare in Svizzera fino a 90 giorni nell'arco di sei mesi senza permesso. Per un soggiorno più lungo si annunciano all'autorità del luogo in cui vivranno, sulla base di un lavoro, di un'attività indipendente o di mezzi sufficienti."
+    },
+    {
+      "q": "Quanto tempo ci vuole?",
+      "a": "Non esiste un termine nazionale: dipende dalla vostra nazionalità, dallo scopo del soggiorno e dal Cantone. I cittadini UE e AELS si annunciano dopo l'arrivo, mentre per le persone di altri Paesi la domanda, spesso presentata dal datore di lavoro svizzero, viene decisa prima del trasferimento. Fissate la data del trasloco per ultima, quando permesso, inizio della scuola e alloggio sono allineati."
+    }
+  ]
+}
